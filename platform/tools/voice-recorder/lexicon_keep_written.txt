@@ -1,0 +1,32 @@
+# Loanwords the owner wants said exactly as written (the /lexicon page writes this file).
+# One written stem per line; they are not asked again and get no respelling.
+kollektiv
+kod
+mobil
+komitə
+konfrans
+doktor
+polis
+profilaktika
+ofis
+promokod
+optimal
+telefon
+orqanizasiya
+ortoped
+onkoloq
+bonus
+tomoqrafiya
+korpus
+model
+kofe
+motor
+motosikl
+şokolad
+profil
+poçtalyon
+poçt
+monitorinq
+nominal
+obyekt
+loqistika

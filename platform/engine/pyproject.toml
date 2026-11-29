@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azcall-engine"
+version = "0.6.4"
+description = "Speaker-aware Azerbaijani telephony transcription pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "av>=16.0,<19",  # faster-whisper 1.2.x passes metadata_errors, removed in PyAV 19
+  "certifi>=2025.0",
+  "cryptography>=45,<47",
+  "fastapi>=0.116,<1",
+  "numpy>=2.0",
+  "python-multipart>=0.0.20,<1",
+  "requests>=2.32,<3",
+  "faster-whisper>=1.2.1",
+  "google-genai==2.20.0",
+  "sherpa-onnx>=1.13.6",
+  "webrtcvad-wheels>=2.0.14",
+  "uvicorn>=0.35,<1",
+  "websockets>=15,<17",
+]
+
+[project.optional-dependencies]
+test = [
+  "httpx2>=2,<3",
+]
+gpu-windows = [
+  "nvidia-cublas-cu12>=12,<13",
+  "nvidia-cudnn-cu12>=9,<10",
+]
+model-conversion = [
+  "torch>=2.6",
+  "transformers>=4.46,<5",
+]
+sortformer = [
+  "nemo_toolkit[asr]==3.0.0",
+]
+
+[project.scripts]
+azcall = "azcall.cli:main"
+azcall-api = "azcall.service_cli:main"
+azcall-eval = "azcall.evaluation_cli:main"
+azcall-eval-batch = "azcall.evaluation_batch_cli:main"
+azcall-worker = "azcall.worker_cli:main"
+azcall-consensus = "azcall.consensus_cli:main"
+azcall-role-consensus = "azcall.role_consensus_cli:main"
+azcall-annotation-packet = "azcall.annotation_packet_cli:main"
+azcall-review = "azcall.review_cli:main"
+azcall-review-eval = "azcall.review_evaluation_cli:main"
+azcall-prepare-model = "azcall.model_prepare:main"
+azcall-bootstrap-models = "azcall.model_bootstrap:main"
+azcall-voiceprint = "azcall.voiceprint_cli:main"
+azcall-stt-benchmark = "azcall.stt_benchmark_cli:main"
+azcall-openrouter-stt = "azcall.openrouter_stt_cli:main"
+azcall-openrouter-audio-chat = "azcall.openrouter_audio_chat_cli:main"
+azcall-gemini-transcribe = "azcall.gemini_transcribe_cli:main"
+azcall-gemini-live-transcribe = "azcall.gemini_live_transcribe_cli:main"
+azcall-gemini-audio-adjudicator = "azcall.gemini_audio_adjudicator_cli:main"
+azcall-gemini-numeric-verifier = "azcall.gemini_numeric_verifier_cli:main"
+azcall-audio-disagreement-selector = "azcall.disagreement_audio_selector_cli:main"
+azcall-numeric-disagreement-router = "azcall.numeric_disagreement_router_cli:main"
+azcall-role-sequence-transfer = "azcall.role_sequence_transfer_cli:main"
+azcall-lexical-confusion-corrector = "azcall.lexical_confusion_corrector_cli:main"
+azcall-elevenlabs-stt = "azcall.elevenlabs_stt_cli:main"
+azcall-azure-stt = "azcall.azure_openai_stt_cli:main"
+azcall-elevenlabs-realtime-stt = "azcall.elevenlabs_realtime_stt_cli:main"
+azcall-soniox-stt = "azcall.soniox_stt_cli:main"
+azcall-modulate-stt = "azcall.modulate_stt_cli:main"
+azcall-gladia-stt = "azcall.gladia_stt_cli:main"
+azcall-assemblyai-stt = "azcall.assemblyai_stt_cli:main"
+azcall-revai-stt = "azcall.revai_stt_cli:main"
+azcall-hybrid-stt = "azcall.hybrid_stt_cli:main"
+azcall-role-audit = "azcall.role_audit_cli:main"
+azcall-transcript-adjudicator = "azcall.transcript_adjudicator_cli:main"
+azcall-ensemble-stt = "azcall.ensemble_stt_cli:main"
+azcall-ensemble-report = "azcall.ensemble_report_cli:main"
+azcall-stt-candidate-audit = "azcall.stt_candidate_audit_cli:main"
+azcall-production-ensemble = "azcall.production_ensemble_cli:main"
+azcall-production-batch = "azcall.production_batch_cli:main"
+azcall-prepare-fleurs-training = "azcall.fleurs_training_data_cli:main"
+azcall-build-public-telephony = "azcall.public_telephony_training_cli:main"
+azcall-train-public-telephony = "azcall.public_telephony_train_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["azcall*"]

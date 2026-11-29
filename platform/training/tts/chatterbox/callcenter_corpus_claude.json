@@ -1,0 +1,3502 @@
+[
+ {
+  "role": "operator",
+  "text": "Salam, Kapital Bankın çağrı mərkəzidir, adım Lalədir, sizə necə kömək edə bilərəm?",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Lalə xanım, kartım bloklanıb, bankomatdan pul çıxarmaq istəyəndə kartı qəbul eləmədi.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, indi yoxlayaq, zəhmət olmasa kartın son 4 rəqəmini deyin.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Son rəqəmləri 4821-dir, kart mənim adımadır, Əliyev Rəşad.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkür edirəm, Rəşad bəy, görürəm ki, PİN kod 3 dəfə səhv yığılıb.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay allah, deyəsən təzə kodla köhnəni qarışdırmışam, indi neynəyim?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Blok 24 saatdan sonra avtomatik açılacaq, yəni sabah saat 10:15-dən sonra kart işləyəcək.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sabaha qədər gözləyə bilmərəm axı, bu gün kirayəni ödəməliyəm!",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, onda mobil tətbiqdən köçürmə edə bilərsiniz, orada blok təsir etmir.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Doğrudan? Bilmirdim, yaxşı ki dediniz, çox sağ olun.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, başqa sualınız varsa, buyurun, qulağım sizdədir.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, bir də kredit barədə soruşmaq istəyirdim, faizlər indi neçədir?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Nağd kredit üzrə illik faiz 14 faizdən başlayır, müddət isə 59 aya qədərdir.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "5000 manat götürsəm, 24 aya aylıq ödəniş təxminən nə qədər olar?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Təxmini hesabla ayda 241 manat 30 qəpik çıxır, sığorta da daxil olmaqla.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hmm, bir az çoxdur, amma yenə də fikirləşərəm.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, tələsməyin, istəsəniz online müraciət də edə bilərsiniz, cavab 15 dəqiqəyə gəlir.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Online müraciətdə arayış lazımdır, yoxsa sadəcə şəxsiyyət vəsiqəsi bəs edir?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Əməkhaqqı kartınız bizdədirsə, arayış lazım deyil, vəsiqə kifayətdir.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox gözəl, onda bu axşam evdən rahat müraciət edərəm.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Bank xidmətləri mərkəzi, adım Tuncaydır, sizi diqqətlə dinləyirəm.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Tuncay, hissəli ödənişlə soyuducu almışdım, amma ödəniş düzgün bölünməyib.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Narahatlığa görə üzr istəyirəm, alış hansı tarixdə olub, xatırlayırsınız?",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "3 oktyabrda olub, Bakı Elektronikadan, məbləğ 1200 manat idi.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Gördüm, alış 12 aya bölünməliydi, amma sistem 6 ay kimi qeydə alıb.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bax buna görə hesabımdan 200 manat tutulub, mən də başa düşmürdüm niyə!",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, bu bizim səhvimizdir, indi düzəliş üçün müraciət açıram.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Artıq tutulan pulu geri qaytaracaqsınız, yoxsa növbəti aya keçəcək?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Fərq, yəni 100 manat, 3 iş günü ərzində kartınıza geri qayıdacaq.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs müraciətin nömrəsi nədir ki, sonra özüm yoxlaya bilim?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Müraciət nömrəniz 784512-dir, bir azdan SMS ilə də göndərəcəyik.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sağ olun, nəhayət kimsə məsələni normal həll etdi.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Bunu eşitmək çox xoşdur, yeni soyuducunun keyfini çıxarın!",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Türkiyəyə pul köçürmək istəyirəm, bunun komissiyası nə qədərdir?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, SWIFT köçürmə üçün komissiya 0.3 faizdir, minimum isə 20 manat.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs pul neçə günə çatır, oğlum orada tələbədir, təcili lazımdır.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Adətən 1-2 iş günü çəkir, amma sürətli köçürmə sistemimiz də var.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "O sürətli köçürmə necə işləyir, bir az ətraflı izah edərsiniz?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Tətbiqdə alıcının kart nömrəsini yazırsınız, pul bir neçə dəqiqəyə çatır.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Limit var? Mən 3000 lirə göndərmək istəyirəm.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Gündəlik limit 5000 manat ekvivalentidir, sizin məbləğ rahat keçər.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, elə indi edirəm, xətdə qalın, birdən alınmasa.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, xətdə gözləyirəm, tələsmədən edin, alınmasa birlikdə baxarıq.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay qız, xəta verir, yazır ki, əməliyyat rədd edildi.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Bir saniyə baxım, görürəm ki, kartınızda xarici əməliyyatlar bağlıdır.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mən heç vaxt bağlamamışam, bəs necə olub bu?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Təhlükəsizlik üçün yeni kartlarda bu funksiya default bağlı gəlir, indi aktivləşdirirəm.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, indi keçdi, çox sağ olun, oğlum sevinəcək!",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Nigar danışır, buyurun, sizə necə kömək edim?",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, çantamı oğurlayıblar, kart da içində idi, təcili bloklamaq lazımdır!",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Çox təəssüf, dərhal bloklayıram, adınızı və doğum tarixinizi deyin.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Adım Məmmədova Səbinədir, doğum tarixim 17 mart 1988-ci ildir.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Kart artıq bloklandı, Səbinə xanım, son əməliyyat saat 13:40-da olub, siz edibsiniz?",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, mən o vaxt metroda idim, nə qədər pul xərcləyiblər?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Gənclik ərazisindəki marketdə 86 manat 50 qəpiklik ödəniş edilib.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, bunu geri qaytarmaq mümkündür, yoxsa pul getdi?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Mübahisəli əməliyyat üçün ərizə yazırıq, baxılma müddəti 30 gündür.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs yeni kartı haradan götürə bilərəm?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Yeni kartı dastavka ilə ünvanınıza göndərə bilərik, xidmət pulsuzdur.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ünvanım Nərimanov rayonu, Təbriz küçəsi 45, mənzil 12-dir.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, kart 5 iş günü ərzində kuryerlə çatdırılacaq.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kuryer gəlməmişdən qabaq zəng edəcək? Mən gündüzlər işdə oluram.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, kuryer əvvəlcə 050 123 45 67 nömrəsinə zəng edib vaxtı razılaşdıracaq.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Düzdür, nömrə mənimdir, çox sağ olun, ürəyim bir az rahatlandı.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Bir də xatırladım ki, yeni kartla ilk ay bütün alışlara 5 faiz keşbek var.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Oo, bu yaxşı xəbərdir, heç olmasa bir skidka olsun.",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Polisə də müraciət etməyi məsləhət görürəm, arayış ərizəyə əlavə olunsa, proses sürətlənər.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, elə bu gün gedəcəm, başqa nə etməliyəm?",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Hələlik bu qədər, mobil tətbiqdə şifrəni də dəyişsəniz, daha yaxşı olar.",
+  "domain": "bank"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq dəyişərəm, köməyiniz üçün minnətdaram, xoş günlər!",
+  "domain": "bank"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, mobil operatorun çağrı mərkəzi, adım Leylidir, sizə necə kömək edə bilərəm?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Leyli xanım, bir problemim var, iki gündür evdə internet işləmir.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, narahat olmayın, indi yoxlayaq, nömrənizi deyə bilərsiniz?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, nömrəm 055 412 37 89-dur, mənim adıma qeydiyyatdadır.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkür edirəm, zəhmət olmasa doğum tarixinizi də deyin, təhlükəsizlik üçün soruşuram.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mənim doğum tarixim 14 mart 1988-ci ildir, buyurun.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Çox sağ olun, gördüm, sizin ərazidə, Yasamalda, hal-hazırda texniki işlər gedir.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay allah, yenə? Keçən ay da eyni problem olmuşdu axı!",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, üzr istəyirik, bu dəfə kabel zədələnib, ustalar artıq yerindədir.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs nə vaxt düzələcək, mən evdən işləyirəm, online görüşlərim var.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Proqnoza görə, bu gün saat 18:00-a qədər internet bərpa olunmalıdır.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs bu iki günün pulunu kim qaytaracaq mənə?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, kəsinti müddəti üçün hesabınıza avtomatik kompensasiya yazılacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nə qədər olacaq o kompensasiya, təxmini deyə bilərsiniz?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Aylıq abunə haqqınız 30 manatdır, iki gün üçün təxminən 2 manat geri qayıdacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, az da olsa, yenə yaxşıdır, sağ olun.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Müraciətinizi qeydə aldım, nömrəsi 784512-dir, lazım olsa bu nömrə ilə zəng edin.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir dənə də sualım var, mobil tarifimi dəyişmək istəyirəm.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, hazırda hansı tarifdən istifadə edirsiniz, bilirsiniz?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Deyəsən Smart 15-dir, ayda 15 gigabayt verir, amma mənə heç çatmır.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Sizə Smart 40 tarifini təklif edə bilərəm, 40 gigabayt internet, ayda 22 manat.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, bahadır bir az, skidka-zad yoxdur?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Var, bu ay online keçid edənlərə ilk üç ay 20 faiz endirim tətbiq olunur.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Onda super, keçirin, amma köhnə paketimdə qalan gigabaytlar yanmasın.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Qalan 3 gigabayt 500 meqabayt yeni tarifə köçürüləcək, heç nə itməyəcək.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, bəs balansdan pul nə vaxt çıxılacaq?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Keçid bu gecə saat 00:00-da aktiv olacaq, ödəniş də həmin vaxt balansdan çıxılacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Balansımda indi nə qədər pul var, baxa bilərsiniz?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, hazırda balansınızda 12 manat 70 qəpik var.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay, çatmayacaq ki, gərək artırım, yoxsa?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, ən azı 17 manat 60 qəpik olmalıdır, endirimli məbləğ odur.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kartla mobil tətbiqdən artırsam, pul dərhal düşəcək?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, mobil tətbiqlə ödəniş bir neçə saniyəyə hesabınıza köçür.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bir də, gələn həftə Türkiyəyə gedirəm, roaming necə işləyir?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Gözəl, xoş səfər olsun! Türkiyə üçün xüsusi roaming paketlərimiz var.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nə qədərdir, çox baha olmasın, keçən dəfə 50 manat yazdı mənə.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Həftəlik paket 5 gigabayt internet və 60 dəqiqə danışıqla cəmi 15 manatdır.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Oho, bu yaxşıdır, nə vaxtdan aktiv etmək olar?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Səfərdən bir gün əvvəl aktiv edin, paket Türkiyə şəbəkəsinə qoşulan kimi başlayacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Necə aktiv edim, kod-zad var, yoxsa tətbiqdən?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Ulduz 150 ulduz 7 qəfəs yığıb zəng düyməsini basın, yaxud tətbiqdə roaming bölməsinə keçin.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs orada roaming avtomatik qoşulacaq, yoxsa özüm nəsə açmalıyam?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Telefonun ayarlarında data roaming funksiyasını mütləq yandırın, yoxsa internet işləməyəcək.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Aydındır, bunu bilmirdim, ona görə keçən dəfə işləməmişdi yəqin.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Ola bilər, çox müştərimiz bu ayarı unudur, narahat olmayın.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Paket bitəndən sonra pul avtomatik çıxılmayacaq ki?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Xeyr, paket bitəndə sizə SMS gələcək, razılığınız olmadan heç nə çıxılmayacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox gözəl, bax bu xoşuma gəldi, sağ olun.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, başqa sualınız varmı, bəlkə nəsə yoxlayım?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, ötən ay fakturamda 8 manat artıq məbləğ vardı, nədir o?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bir saniyə, baxıram, 20 oktyabrda abunə xidməti üçün ödəniş tutulub.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hansı abunə? Mən heç nəyə abunə olmamışam axı!",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Musiqi xidmətidir, deyəsən hansısa saytda təsadüfən təsdiq düyməsinə basmısınız.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox ey, belə şey olmayıb, mən bunu qəbul etmirəm!",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Anlayıram, xidməti indi deaktiv edirəm və pulun qaytarılması üçün müraciət açıram.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Pul nə vaxt geri qayıdacaq, uzun çəkməsin.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Müraciətə 3 iş günü ərzində baxılır, məbləğ birbaşa balansınıza qayıdacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Gələcəkdə belə şeylər olmasın deyə, nə etmək olar?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Nömrənizə ödənişli abunələr üçün qadağa qoya bilərəm, istəyirsiniz?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, mütləq qoyun, bir də belə sürpriz istəmirəm.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Hazırdır, qadağa aktivləşdi, bundan sonra heç bir ödənişli abunə qoşulmayacaq.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Leyli xanım, çox sağ olun, səbirlə hamısını izah etdiniz.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Mən təşəkkür edirəm, axşam internetlə bağlı problem qalsa, yenidən zəng edin.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq, sizin qısa nömrəniz yenə 196-dır, düz deyirəm?",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, 196, gecə-gündüz işləyirik, həm də WhatsApp-dan 050 222 19 60 nömrəsinə yaza bilərsiniz.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Lap yaxşı, WhatsApp daha rahatdır mənim üçün.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Bir də xatırladım, 1 dekabrdan şəbəkədə 5G sınağı başlayır, Yasamal da daxildir.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Doğrudan? Bu çox gözəl xəbərdir, səbirsizliklə gözləyirəm!",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Zəngin sonunda qısa sorğu olacaq, xidmətimizi 1-dən 5-ə qədər qiymətləndirin, zəhmət olmasa.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əlbəttə, 5 verəcəyəm, sizə xoş günlər arzulayıram.",
+  "domain": "mobil operator və internet"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Sürətli Dastavka xidmətidir, adım Leyladır, sizə necə kömək edə bilərəm?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, mənim zakazım hələ də gəlməyib, nə baş verdiyini öyrənmək istəyirəm.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, indi yoxlayaram, sifariş nömrənizi deyə bilərsiniz?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, nömrə 458213-dür, 10 noyabrda online sifariş vermişdim.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, sistemdə baxıram, səhifə bir az gec açılır.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, gözləyirəm, amma artıq 3 gündür bu məsələ ilə məşğulam.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Tapdım, sifarişiniz anbardan çıxıb, hazırda kuryerin əlindədir.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs nə vaxt gətirəcəklər, mənə dəqiq saat lazımdır, işdəyəm axı.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Kuryer bu gün saat 15:00 ilə 18:00 arasında sizə çatmalıdır.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Axı dünən də eyni şeyi demişdiniz, heç kim gəlmədi!",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Çox üzr istəyirəm, dünən yolda texniki problem olub, kuryer marşrutu tamamlaya bilməyib.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Heç olmasa bir zəng edərdilər, bütün günü evdə gözlədim.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, bu bizim səhvimizdir, şikayətinizi mütləq qeydə alıram.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs kuryerin nömrəsini verə bilərsiniz, özüm danışım?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, kuryerin adı Elvindir, nömrəsi 055 312 47 89.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox sağ olun, bir də soruşum, dastavka pulunu geri qaytaracaqsınız?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Gecikməyə görə 5 manat 50 qəpik çatdırılma haqqı hesabınıza geri qaytarılacaq.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bu artıq başqa söhbətdir, əla, təşəkkür edirəm!",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Bundan əlavə, növbəti sifarişinizə 10 faiz skidka kodu da göndərəcəyik.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kod SMS ilə gələcək, yoxsa e-poçtla?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "SMS ilə gələcək, 24 saat ərzində telefonunuza düşəcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Oldu, başa düşdüm, sağ olun, gününüz xeyir.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Sizə də xeyirli gün, bizi seçdiyiniz üçün təşəkkür edirik.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, çatdırılma xidmətidir, operator Rəşad danışır, sizi eşidirəm.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, ünvanımı dəyişmək istəyirəm, sifariş hələ yola çıxmayıb, deyəsən.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Yaxşı, sifariş nömrəsini və telefon nömrənizi deyin, zəhmət olmasa.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sifariş 772045-dir, telefonum isə 050 641 22 08.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkürlər, sifarişiniz hələ anbardadır, ünvanı dəyişmək mümkündür.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nə yaxşı! Köhnə ünvan Nərimanov rayonu idi, indi işə göndərmək istəyirəm.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Yeni ünvanı tam şəkildə deyin, küçə, bina və ofis nömrəsi ilə.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nizami küçəsi 87, ikinci mərtəbə, ofis 14.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Yazdım, Nizami küçəsi 87, ofis 14, düzdür?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, düzdür, bir də giriş qapısında mühafizəçi var, ona xəbər verin.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Kuryer üçün qeyd əlavə etdim, mühafizəyə çatanda sizə zəng edəcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ünvan dəyişdiyinə görə əlavə pul tutulacaq?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Xeyr, eyni şəhər daxilində ünvan dəyişikliyi tamamilə pulsuzdur.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs çatdırılma tarixi dəyişmir ki, yenə də həmin gün gətirəcəklər?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyişmir, sifarişiniz 15 noyabr, cümə günü gətiriləcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "İş saatım 18:00-da bitir, ondan əvvəl gətirsinlər, xahiş edirəm.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, kuryer saat 10:00 ilə 17:00 arasında gələcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, çox rahat oldu, sağ olun, Rəşad.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, başqa sualınız olsa, həmişə zəng edə bilərsiniz.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Alo, salam, bu dastavka xidmətidir? Mənə səhv bağlama gətiriblər!",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, bəli, bura çatdırılma xidmətidir, nə baş verdiyini ətraflı danışın.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mən qara rəngli çanta sifariş etmişdim, gələn qutudan ayaqqabı çıxdı.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Bu çox xoşagəlməz haldır, səmimi üzr istəyirik, sifariş nömrəniz neçədir?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nömrə 309561-dir, məbləğ də 89 manat 90 qəpik idi.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Görürəm, anbarda etiketlər qarışıb, sizin çantanız başqa ünvana gedib.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ciddi? Yəni indi kimsə mənim çantamı alıb?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Hələ yox, o bağlama geri qaytarılıb, sabah sizə yenidən göndərəcəyik.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs bu ayaqqabını neyləyim, özüm aparım?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Xeyr, siz heç yerə getməyin, kuryer çantanı gətirəndə ayaqqabını götürəcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs kuryer sabah saat neçədə gələcək, bilmək olar?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Sabah, yəni 21 noyabr, səhər saat 11:30 radələrində gözləyin.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bu dəfə də gecikməsin, yoxsa sifarişi ləğv edəcəyəm.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Söz veririk ki, sifarişiniz prioritet statusla göndəriləcək.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sağ olun, ümid edirəm, bu dəfə hər şey qaydasında olacaq.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, adım Ayseldir, xəttdəyəm, sizə necə kömək edə bilərəm?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, saytda sifarişimin statusu çatdırıldı yazılıb, amma mən heç nə almamışam.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, bəzən sistem səhv göstərir, indi dəqiqləşdirəcəyik.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sifariş nömrəsi 640118-dir, Yasamal rayonu, Şərifzadə küçəsi 12 ünvanına idi.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Kuryerin qeydinə görə bağlama saat 13:45-də qonşunuza təhvil verilib.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Qonşuya? Mənə heç kim xəbər verməyib, bu necə olur?",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Qonşunuz 23-cü mənzildə yaşayır, kuryer onun imzasını da alıb.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, yəqin Səbinə xanımdır, indi gedib soruşaram.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Əgər bağlama orada olmasa, zəhmət olmasa, 1 saat ərzində bizə yenidən zəng edin.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq zəng edərəm, amma gələn dəfə əvvəlcə mənə zəng etsinlər.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, profilinizə yalnız şəxsən təhvil qeydi əlavə etdim.",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bax bu çox yaxşıdır, köməyinizə görə təşəkkür edirəm!",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Xahiş edirəm, xoş alış-veriş, gününüz uğurlu keçsin!",
+  "domain": "kuryer və çatdırılma"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, elektronika mağazasının çağrı mərkəzidir, adım Nərmindir, sizə necə kömək edə bilərəm?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Nərmin xanım, mən iki həftə əvvəl sizdən telefon almışdım, problem var.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşdüm, zəhmət olmasa sifariş nömrənizi deyə bilərsiniz?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, sifariş nömrəsi 458213-dür, 3 oktyabrda online zakaz vermişdim.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə, sistemdə yoxlayıram, hə, tapdım, Samsung Galaxy A54, düzdür?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Düzdür, amma telefon özü-özünə sönür, batareya da çox tez qurtarır.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Çox təəssüf, narahatçılığa görə üzr istəyirik.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Telefonun 12 ay rəsmi zəmanəti var, istəsəniz servisə təhvil verə bilərsiniz.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Servis nə qədər çəkəcək? Mən telefonsuz qala bilmərəm axı!",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Adətən diaqnostika 3 iş günü, təmir isə maksimum 14 gün çəkir.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "14 gün? Bu çox uzundur, bəlkə elə dəyişdirək?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Əgər zavod qüsuru təsdiqlənsə, qanuna görə yenisi ilə dəyişdirilə bilər.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təmir müddətində sizə müvəqqəti əvəzedici telefon da verə bilərik.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, bu yaxşıdır, heç olmasa zəng edə bilərəm.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hansı filiala gəlim? Mən Nərimanovda yaşayıram.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Sizə ən yaxın filial Təbriz küçəsi 42 ünvanındadır, Gənclik Mall-un lap yanında.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs orada saat neçəyə kimi işləyirsiz?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Hər gün 10:00-dan 22:00-a kimi açığıq, bazar günü də daxil.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çeki itirmişəm ey, bu problem olmaz ki?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, online zakaz olduğu üçün çek elektron formada sistemdə var.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, çox sağ olun, bu məni çox sevindirdi!",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də sual verim, indi noutbuklara skidka var?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, 30 noyabra qədər seçilmiş noutbuklara 20 faizə qədər endirim var.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Lenovo IdeaPad-lar da bu kampaniyaya düşür, yoxsa yox?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, məsələn, IdeaPad Slim 3 əvvəl 1299 manat idi, indi 1049 manata satılır.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, pis deyil! Kreditlə almaq olar?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, 12 aya faizsiz taksit var, ayda təxminən 87 manat 42 qəpik ödəyəcəksiniz.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "İlkin ödəniş lazımdır, yoxsa sıfırdan başlamaq olar?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "İlkin ödəniş tələb olunmur, yalnız şəxsiyyət vəsiqəsi kifayətdir.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Dastavka pulsuzdur, yoxsa onu ayrıca ödəməliyəm?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bakı daxilində 50 manatdan yuxarı sifarişlərdə dastavka tamamilə pulsuzdur.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs sifarişi neçə günə gətirərsiz, təxminən?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bu gün saat 16:00-dan əvvəl sifariş versəniz, sabah çatdırılacaq.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, amma noutbuk xoşuma gəlməsə, geri qaytara bilərəm?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, istifadə olunmayıbsa və qutusu salamatdırsa, 14 gün ərzində qaytara bilərsiniz.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Qutunu açsam, artıq qaytarmaq olmur?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Açmaq olar, sadəcə cızıq, zədə olmamalıdır və bütün aksesuarlar yerində olmalıdır.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Başa düşdüm, onda zakazı elə sizin vasitənizlə verə bilərəm?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təbii ki, əlaqə nömrənizi deyin, zəhmət olmasa.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nömrəm 055 317 82 64-dür, adım da Rəşaddır.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkürlər, Rəşad bəy, çatdırılma ünvanınızı da qeyd edək.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Atatürk prospekti 28, mənzil 15, dördüncü mərtəbə.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, sifarişinizin nömrəsi 772940-dır, SMS ilə də göndərəcəyik.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kuryer gəlməmişdən əvvəl mənə zəng edəcək, yoxsa yox?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, kuryer çıxmazdan təxminən 1 saat əvvəl sizə zəng edəcək.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir dəqiqə, sizdə əlavə zəmanət də var deyəsən, o nədir?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, əlavə 2 il zəmanət paketi var, qiyməti cəmi 79 manatdır.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hmm, bilmirəm, o pula dəyərmi görəsən?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Noutbuk üçün məsləhət görürəm, çünki ana plata təmiri çox baha başa gəlir.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, inandırdınız, onu da əlavə edin.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Əla, ümumi məbləğ 1128 manat olur, taksitlə ayda 94 manat düşür.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Gözləyin, mənə dedilər ki, bonus kartla əlavə endirim olur, doğrudur?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Doğrudur, bonus kartınız varsa, yığılmış balları ümumi məbləğdən çıxa bilərsiniz.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kartım var, amma nömrəsini yadımda saxlamamışam.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Problem deyil, kart telefon nömrənizə bağlıdır, sistem özü tapdı.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Kartınızda 1240 bal var, bu da 12 manat 40 qəpik edir.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Az da olsa, yenə yaxşıdır, çıxın ondan.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Oldu, yekun məbləğ 1115 manat 60 qəpikdir.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bəs telefon məsələsi necə olsun? Onu unutmayaq.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Unutmamışam, istəsəniz, kuryer noutbuku gətirəndə telefonu da servisə götürə bilər.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Doğrudan? Bu lap əla olardı, filiala getməyə vaxtım yoxdur.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Onda qeyd edirəm, kuryer sizə qəbul aktı imzalatdıracaq.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs telefondakı şəkillər, kontaktlar silinməyəcək ki?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təmir zamanı məlumatlar silinə bilər, ona görə əvvəlcədən backup etməyinizi məsləhət görürəm.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay allah, yaxşı ki dediniz, bu axşam hamısını köçürərəm.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Daha hansısa sualınız var, Rəşad bəy?",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, hər şey aydındır, çox səbirli və köməkçi oldunuz.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Xoş sözlərə görə sağ olun, sizə xidmət etmək xoş idi.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Zəngdən sonra xidmətimizi qiymətləndirmək üçün qısa SMS sorğusu gələcək.",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq qiymətləndirərəm, sağ olun, gününüz xoş keçsin!",
+  "domain": "elektronika mağazası (Kontakt kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Azərişıq çağrı mərkəzi, adım Leyladır, sizə necə kömək edə bilərəm?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, xanım, bizim binada səhərdən işıq yoxdur, nə vaxt verəcəksiniz?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Narahatlığa görə üzr istəyirəm, ünvanınızı deyə bilərsiniz?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nərimanov rayonu, Təbriz küçəsi 45, mənzil 12, doqquzuncu mərtəbə.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, sistemdə yoxlayıram, xətti tutmayın zəhmət olmasa.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Həmin ərazidə transformatorda qəza olub, briqada artıq yerindədir.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs təxminən nə vaxt düzələcək, uşaqlar evdə qaranlıqda oturub axı!",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Ustaların dediyinə görə, saat 16:30-a qədər işıq bərpa olunmalıdır.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, ümid edirəm doğrudan da düzələr, çünki soyuducuda ət var.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Əgər 17:00-dan sonra da işıq gəlməsə, yenidən 199 nömrəsinə zəng edin.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir sual da verim, mənim borcum nə qədərdir, bilmək olar?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, abonent kodunuzu deyin, dərhal baxım.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kodum 1048 2376 59, Əliyev Rauf adınadır.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Rauf bəy, sizin cari borcunuz 38 manat 60 qəpikdir.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Necə yəni 38 manat? Keçən ay cəmi 15 manat gəlmişdi!",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, oktyabr ayında istehlak 312 kilovat olub, ona görə məbləğ artıb.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ola bilməz, biz o ay iki həftə kənddə idik, ev boş qalmışdı.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Onda sayğacın yoxlanması üçün müraciət yaza bilərəm, usta gəlib baxar.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, yazın, mütləq yazın, çünki bu, açıq-aşkar səhvdir.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Müraciətiniz qeydə alındı, nömrəsi 58214-dür, yazıb saxlayın.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Usta nə vaxt gələcək, mən gün ərzində işdə oluram axı.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Usta 20 noyabr, saat 10:00 ilə 13:00 arası gələcək, uyğundur?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, o gün olmaz, şənbə gününə salmaq mümkündür?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, 23 noyabr şənbəyə köçürdüm, usta gəlməzdən qabaq zəng vuracaq.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox sağ olun, nömrəm 050 412 37 89-dur, ona zəng etsinlər.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, başqa sualınız varmı, Rauf bəy?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, hələlik bu qədər, kömək etdiyiniz üçün təşəkkür edirəm.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Buyurun, xoş gün arzulayıram, işığınız tezliklə gəlsin.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Azəriqaz qaynar xətti, Elvin danışır, sizi dinləyirəm.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, qardaş, qazımızı kəsiblər, heç bir xəbərdarlıq da etməyiblər!",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, indi aydınlaşdırarıq, abonent nömrənizi deyin zəhmət olmasa.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nömrə 7730 1185, Xətai rayonu, Babək prospekti 18.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Sistemdə görünür ki, üç aydır ödəniş olmayıb, borc 94 manat 20 qəpikdir.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, mən elə bilirdim avtomatik ödəniş qoşulub, kartdan çıxılır.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Təəssüf ki, avqust ayında kartınızın müddəti bitib, ödəniş dayanıb.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs indi neyləyim, uşaqlar soyuqda qalıb, yemək də bişirə bilmirik.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Borcu ödəyən kimi, 24 saat ərzində qaz yenidən qoşulacaq.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Online ödəsəm olar, yoxsa mütləq bankoya getməliyəm?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Online da olar, ya e-gov saytından, ya da mobil tətbiqdən ödəyə bilərsiniz.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, indicə ödəyirəm, bir dəqiqə xətdə qalın.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hazırdır, ödədim, çekdə əməliyyat nömrəsi 445019 yazılıb.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Gördüm, ödəniş daxil olub, qoşulma sifarişi verirəm.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də deyin, qoşulmaya görə əlavə pul tutulacaq?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, təkrar qoşulma xidməti 5 manatdır, növbəti hesaba əlavə olunacaq.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hmm, olsun, təki tez qoşsunlar, sağ olun.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Usta gələndə evdə yetkin biri olmalıdır, sayğaca baxacaq.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Anam evdədir, problem yoxdur, biz gözləyəcəyik.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Azərsu çağrı mərkəzi, Günel eşidir, buyurun.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, xanım, səhər saat 7-dən krandan su gəlmir, nə olub?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Hansı ünvandan narahat edirsiniz, deyə bilərsiniz?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yasamal, Şərifzadə küçəsi 112, ikinci blok.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "O ərazidə magistral boru partlayıb, təmir işləri gedir, üzr istəyirik.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yenə? Bu ay artıq üçüncü dəfədir, bezdik daha!",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, şikayətinizi rəhbərliyə də ötürəcəm, söz verirəm.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Heç olmasa nə vaxt verəcəksiniz, onu dəqiq deyin.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Planlaşdırılmış bərpa vaxtı bu axşam saat 21:00-dır.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs bu müddətdə sisterna göndərmək mümkündür, binada qocalar var.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, su daşıyan maşın sifariş edirəm, iki saata gələcək.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox yaxşı, bu xəbər məni sevindirdi, təşəkkürlər!",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də, sayğacı dəyişmək istəyirəm, köhnəsi düz işləmir.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Yeni sayğacın quraşdırılması 45 manatdır, sayğacın özü daxil olmaqla.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay xanım, 45 manat çoxdur, heç skidka filan yoxdur?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Pensiyaçılar üçün 20 faiz endirim var, ailədə pensiyaçı varmı?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, atam pensiyadadır, abonent də onun adınadır.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Onda məbləğ 36 manat olacaq, pensiya vəsiqəsini hazır saxlayın.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Usta hansı gün gələ bilər, mən əvvəlcədən işdən icazə alım.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Ən yaxın boş vaxt 5 dekabr, saat 14:30-dur, qeyd edim?",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, qeyd edin, o gün evdə olacam.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Sifarişiniz qəbul olundu, nömrəsi AS-30871, SMS ilə də göndəriləcək.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sağ olun, Günel xanım, çox mehriban danışdınız, uğurlar sizə.",
+  "domain": "kommunal xidmətlər"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Etibar Sığorta çağrı mərkəzidir, adım Lalədir, sizə necə kömək edə bilərəm?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Lalə xanım, dünən axşam maşınım qəzaya düşüb, nə etməliyəm, bilmirəm.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Çox təəssüf edirəm, əvvəlcə onu soruşum, özünüz yaxşısınız, xəsarət alan var?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Şükür, hamı salamatdır, sadəcə maşının arxa bamperi tamam əzilib.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Yaxşı ki, ciddi bir şey olmayıb, zəhmət olmasa, maşının dövlət nömrəsini deyin.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nömrəsi 10-AB-456-dır, Toyota Corolla, 2019-cu il buraxılışıdır.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, sistemdə yoxlayıram, sizin adınıza iki polis görünür.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, biri icbari sığortadır, o biri də KASKO-dur, keçən il götürmüşdüm.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Doğrudur, KASKO polisiniz 15 mart 2025-ci ilə qədər qüvvədədir.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, deməli, bu hadisə KASKO ilə ödənəcək, düz başa düşmüşəm?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, amma əvvəlcə hadisənin necə baş verdiyini mənə qısaca danışın.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nərimanovda, Təbriz küçəsində işıqforda dayanmışdım, arxadan bir Prius gəlib vurdu.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Hadisə saat neçədə olub, yadınızdadırsa, dəqiq deyin, xahiş edirəm.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Təxminən 19:45 idi, işdən evə qayıdırdım, tıxac da çox idi.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Yol polisini çağırmısınız, yoxsa Avropa protokolunu özünüz doldurmusunuz?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Polis gəldi, protokol yazdı, mənə də bir surətini verdilər.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Çox yaxşı, o protokol bizim üçün ən vacib sənəddir, onu itirməyin.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs o biri sürücünün, yəni günahkarın, sığortası olmalıdır axı, hə?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Əgər onun icbari sığortası varsa, ziyanı onun sığorta şirkətindən də tələb etmək olar.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Onun polisi başqa şirkətdən idi, nömrəsini telefonuma yazmışam.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Onda iki variant var: ya öz KASKO-nuzla, ya da onun icbari polisi ilə.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hansı daha sərfəlidir, açığı, mənim bu işlərdən heç başım çıxmır.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "KASKO ilə daha tez olur, sonra o şirkətdən pulu biz özümüz tələb edirik.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Onda KASKO ilə gedək, gözləmək istəmirəm, maşın mənə hər gün lazımdır.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşdüm, indi sizin üçün hadisə üzrə müraciət açıram, bir az gözləyin.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bu françiza məsələsi necədir, mən öz cibimdən nə qədər ödəməliyəm?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Müqavilənizdə françiza 200 manatdır, amma günahkar başqası olduğu üçün tutulmayacaq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, bu lap yaxşı xəbərdir, mən elə bilirdim, hər halda ödəyəcəm.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Müraciətiniz qeydə alındı, nömrəsi 2024-58731-dir, zəhmət olmasa, yazın.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir dəqiqə, qələm götürüm, 2024-58731, düz yazmışam?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, tamamilə düzdür, sonrakı bütün zənglərdə bu nömrəni deyəcəksiniz.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs ekspert nə vaxt gəlib maşına baxacaq, evə özü gəlir?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Ekspertimiz sabah, 14 noyabrda, saat 11:00-da sizinlə əlaqə saxlayacaq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sabah işdəyəm, axşama yaxın olmaz, məsələn, 17:30-dan sonra?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd edirəm, ekspertə deyərəm ki, sizə 17:30-dan sonra zəng etsin.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Baxış harada olacaq, maşını sizin ofisə gətirməliyəm, yoxsa necə?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "İstəsəniz, Şərifzadə küçəsi 112 ünvanında yerləşən baxış mərkəzimizə gələ bilərsiniz.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, ora çox uzaqdır, mən Əhmədlidə yaşayıram, qoy evə gəlsinlər.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Heç problem yoxdur, səyyar ekspert xidmətimiz var və tamamilə pulsuzdur.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hansı sənədləri hazırlamalıyam ki, sonra qaçhaqaç olmasın?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Şəxsiyyət vəsiqəsi, sürücülük vəsiqəsi, texniki pasport və polis protokolu lazımdır.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Texniki pasportun surəti olar, yoxsa mütləq orijinal olmalıdır?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Baxış zamanı orijinalı göstərəcəksiniz, surətini isə biz özümüz çıxaracağıq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ödəniş nə qədər müddətə olur, çünki təmir üçün pul tez lazım olacaq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Sənədlər tam olandan sonra ödəniş 10 iş günü ərzində həyata keçirilir.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "On gün? Bir az çoxdur, daha tez olmur heç?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Anlayıram, amma bu, qanunla müəyyən olunmuş müddətdir, çalışacağıq tez bitirək.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs pulu kartıma köçürürsünüz, yoxsa birbaşa servisə verirsiniz?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Ya sizin bank hesabınıza, ya da müqavilə bağladığımız servisə ödəyirik.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Müqaviləli servislər hansılardır, mənim tanıdığım yaxşı ustam var axı.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Bakıda 12 servislə işləyirik, siyahını SMS ilə 050 321 45 67 nömrənizə göndərirəm.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, o nömrə mənimdir, göndərin, sonra rahat baxaram.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Öz ustanızda təmir etdirsəniz, ödəniş ekspertin qiymətləndirməsinə əsasən olacaq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Təxmini deyə bilərsiniz, belə bir bamper təxminən neçəyə başa gələr?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Dəqiq rəqəmi ekspert deyəcək, amma adətən 600 ilə 900 manat arası olur.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Servisdə mənə dedilər ki, rəngləmə ilə birlikdə 1250 manat edəcək.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Orijinal hissə ilə olarsa, bu mümkündür, ekspert bunu mütləq nəzərə alacaq.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir sual da verim, bu hadisədən sonra gələn il sığortam bahalaşacaq?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Günahkar siz olmadığınız üçün bonus-malus əmsalınız dəyişməyəcək, narahat olmayın.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı ki, yoxsa onsuz da hər il qiymətlər artır.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Hətta polisi yeniləyəndə sizə 10 faiz skidka da təklif edə bilərik.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Doğrudan? Bunu heç bilmirdim, çox sağ olun, xoş sürpriz oldu!",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Bundan başqa, təmir müddətində əvəzedici maşın xidmətindən də istifadə edə bilərsiniz.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay can, bu lap əla oldu, bəs bunun ayrıca pulu var?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Sizin paketdə 5 günə qədər pulsuzdur, sonra gündəlik 35 manat ödəniş olur.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs bütün bunları online izləmək olur, ya hər dəfə zəng etməliyəm?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Mobil tətbiqimizdə müraciət nömrəsi ilə statusu istənilən vaxt görə bilərsiniz.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox gözəl, onda tətbiqi yükləyərəm, başqa bir şey lazım deyil ki?",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Hələlik yox, sabah ekspertin zəngini gözləyin, başqa sualınız varsa, buyurun.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, hər şey aydındır, çox sağ olun, səbirlə izah etdiyiniz üçün minnətdaram.",
+  "domain": "sığorta"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Şəfa klinikasının qeydiyyat xidmətidir, adım Nərgizdir, sizə necə kömək edə bilərəm?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, nevroloqa növbə yazdırmaq istəyirdim, bu həftə boş vaxt var?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, cədvələ baxım, həkim Əliyevanın qəbulunu yoxlayıram.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Cümə axşamı, 14 noyabr, saat 11:30-a bir boş yer qalıb.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay xanım, səhər işdəyəm axı, axşama heç nə yoxdur?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Axşam saatlarında yalnız 18 noyabr, bazar ertəsi, saat 17:45 var.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, o mənə uyğundur, yazın zəhmət olmasa.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Adınızı, soyadınızı və doğum tarixinizi deyə bilərsiniz?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Rəşad Məmmədov, 3 mart 1987-ci ildə anadan olmuşam.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Əlaqə nömrənizi də qeyd edim, hansı nömrədən zəng edirsiniz?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bu nömrədən, 055 412 78 90, WhatsApp da elə bu nömrədədir.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Qəbulun qiyməti 40 manatdır, ilk müraciət olduğu üçün 10 faiz skidka var.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, deməli 36 manat ödəyəcəm, kartla ödəmək olar?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, həm kartla, həm nağd, həm də online ödəniş qəbul edirik.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də soruşum, qan analizimin nəticəsi hazırdır, ya yox?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Analiz nömrənizi deyin, zəhmət olmasa, sistemdə yoxlayım.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kağızda yazılıb, A-20458, ötən çərşənbə vermişdim.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Təəssüf ki, hormon analizləriniz hələ laboratoriyadadır, sabah saat 15:00-dan sonra hazır olacaq.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Necə yəni hələ hazır deyil? Mənə 3 günə hazır olacaq deyilmişdi axı!",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, gecikməyə görə çox üzr istəyirik, reagentlər gec gəlib çıxıb.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı da, amma bu artıq ikinci dəfədir belə olur.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Narazılığınızı qeyd edirəm, nəticə hazır olan kimi sizə SMS göndəriləcək.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nəticəni klinikaya gəlib götürməliyəm, yoxsa elektron göndərə bilərsiniz?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Şəxsi kabinetinizə yüklənəcək, həm də e-poçtunuza PDF formatında göndərəcəyik.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs şəxsi kabinetə necə girim, heç vaxt girməmişəm ora?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Saytımıza daxil olun, telefon nömrənizi yazın, sizə 4 rəqəmli kod gələcək.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Aha, başa düşdüm, onda sabah özüm baxaram.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, başqa sualınız varmı, kömək edə biləcəyim bir şey?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, sağ olun, çox kömək etdiniz, hələlik.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Sağlam olun, 18 noyabrda sizi gözləyirik, 15 dəqiqə tez gəlsəniz yaxşı olar.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Şəfa klinikası, operator Elvin danışır, sizi eşidirəm.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, uşağımın hərarəti 38 dərəcəyə qalxıb, pediatr evə gələ bilər?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Keçmiş olsun, bəli, evə çağırış xidmətimiz var, ünvanınızı deyin.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nərimanov rayonu, Təbriz küçəsi 45, mənzil 12, dördüncü mərtəbə.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Evə çağırışın qiyməti 60 manatdır, həkim təxminən 1 saata gələcək.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir saat çox deyil? Uşaq yaman halsız görünür, qorxuram.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, narahat olmayın, ən yaxın həkimi sizə yönəldirəm.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Əgər hərarət 39-u keçsə və ya qıcolma olsa, dərhal 103-ə zəng edin.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, bir də, həkim gələndə analiz götürə bilər?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, ümumi qan analizini yerində götürür, əlavə 12 manat 50 qəpik olacaq.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Oldu, onda analizi də yazın, nəticə nə vaxt çıxar?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Ümumi qan analizi adətən 24 saata hazır olur.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox sağ olun, siz məni bir az sakitləşdirdiniz.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, uşağınıza şəfa arzulayıram, həkim yola düşəndə sizə zəng edəcək.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, mən sabahkı növbəmi ləğv etmək istəyirəm, özüm xəstələnmişəm.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, əlbəttə, qeydiyyat nömrənizi və ya adınızı deyə bilərsiniz?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Növbə nömrəsi 7731-dir, kardioloqa yazılmışdım, Səbinə Hüseynova.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Tapdım, 21 noyabr, saat 09:15, doktor Quliyev, düzdür?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, düzdür, onu gələn həftəyə keçirmək mümkündür?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "27 noyabrda saat 10:00 və 13:20 boşdur, hansı sizə rahatdır?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Saat 13:20 yaxşıdır, nahar fasiləsində gələrəm.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyişdim, yeni növbəniz 27 noyabr, saat 13:20-dir.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mənim Paşa Sığortadan sığortam var, o da burda keçər?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, müqaviləmiz var, kardioloq qəbulunun 80 faizini sığorta qarşılayır.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Deməli mən özüm nə qədər ödəməliyəm?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Qəbul 50 manatdır, sizin payınıza cəmi 10 manat düşür.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, nə yaxşı, mən elə bilirdim hamısını özüm verəcəm!",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Sığorta kartınızı və şəxsiyyət vəsiqənizi gətirməyi unutmayın, xahiş edirəm.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "EKQ-ni də həmin gün etdirmək olar, ya ayrıca yazılmalıyam?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Həkim lazım bilsə, qəbul zamanı edəcək, ayrıca növbəyə ehtiyac yoxdur.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs analizə ac qarına gəlməliyəm, yoxsa fərqi yoxdur?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Xolesterin analizi verəcəksinizsə, son 8-12 saat ərzində heç nə yeməyin.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Aydındır, onda səhər su içmək olar?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, qazsız su içə bilərsiniz, amma çay və qəhvə olmaz.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də laboratoriya şənbə günləri işləyir?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Şənbə günləri 08:00-dan 14:00-a qədər açığıq, bazar günü isə istirahətdir.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Klinikanın dəqiq ünvanını bir də deyə bilərsiniz, köhnə yerdəsiniz?",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Yox, keçən ay köçmüşük, indi Yasamal rayonu, Şərifzadə küçəsi 112-dəyik.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı ki dediniz, yoxsa köhnə ünvana gedəcəkdim, çox təşəkkür edirəm!",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Xahiş edirəm, sağlam olun, sualınız olsa, 012 555 44 33 nömrəsinə zəng edin.",
+  "domain": "klinika və tibbi qeydiyyat"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Səma Tur çağrı mərkəzi, adım Nigardır, sizə necə kömək edə bilərəm?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Nigar xanım, mənim İstanbula biletim var, tarixini dəyişmək istəyirəm.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, zəhmət olmasa bron nömrənizi deyin, sistemdə yoxlayım.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bron nömrəsi AZ 48217-dir, adım da Elvin Məmmədovdur.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, baxıram... Hə, tapdım, uçuşunuz 18 noyabr saat 07:45-dədir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Düzdür, amma iş çıxdı, mən onu 22 noyabra keçirmək istəyirəm.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "22 noyabrda iki reys var, biri səhər 09:10-da, o biri axşam 19:30-da.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Səhər reysi mənə daha rahatdır, onu götürək.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Yaxşı, sadəcə nəzərə alın ki, dəyişiklik haqqı 40 manatdır, üstəgəl tarif fərqi var.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Necə yəni tarif fərqi? Biletə onsuz da az pul verməmişəm!",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, narahat olmayın, fərq cəmi 23 manat 50 qəpikdir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yəni ümumilikdə 63 manat 50 qəpik ödəməliyəm, eləmi?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, tam düzdür, ödənişi online kartla edə bilərsiniz.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay xanım, bir az bahadır, heç bir skidka yoxdur?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Təəssüf ki, bu tarifdə endirim yoxdur, amma bonus kartınız varsa, 10 faiz geri qayıdır.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bonus kartım var, nömrəsi yadımda deyil, telefonla tapa bilərsiniz?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, qeydiyyatdakı telefon nömrənizi deyin, zəhmət olmasa.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "055 314 27 89, kart bu nömrəyə bağlı olmalıdır.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Hə, gördüm, kartınızda 1250 bal var, onu da istifadə edə bilərsiniz.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, bu lap yaxşı oldu, çox sağ olun!",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyişiklik təsdiqləndi, yeni bilet e-poçtunuza 5 dəqiqəyə gələcək.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir sualım da var, baqaj limiti neçə kiloqramdır?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Sizin tarifdə 20 kiloqram baqaj və 8 kiloqram əl yükü daxildir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mən qohumlara hədiyyə aparıram, deyəsən 20 kilo çatmayacaq.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Əlavə 10 kiloqramı indi alsanız, 35 manat olur, hava limanında isə daha baha çıxır.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs hava limanında alsam, nə qədər tutacaqlar?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Orada hər kiloqram üçün təxminən 8 manat tələb edirlər.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, onda indidən alım, mənasız yerə pul verməyim.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Düzgün qərardır, əlavə baqajı biletinizə artıq əlavə etdim.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs əl yükündə noutbuk aparmaq olar, problem olmaz?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Olar, sadəcə təhlükəsizlik yoxlamasında onu çantadan çıxarmağınızı xahiş edəcəklər.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Aydındır, bir də otel məsələsi var, onu da sizdən soruşmaq istəyirdim.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Buyurun, otel bronlaşdırması ilə də məşğul oluruq.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sultanəhmət tərəflərdə dörd ulduzlu bir otel lazımdır, 4 gecəlik.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Sizə Blue Garden otelini təklif edə bilərəm, gecəsi 95 manatdır, səhər yeməyi daxil.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ümumi məbləğ nə qədər olacaq, vergilərlə birlikdə?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Dörd gecə üçün 380 manat, üstəgəl şəhər vergisi 12 manat edir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Otel aeroportdan uzaqdırmı, transfer xidmətiniz var?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Təxminən 45 dəqiqəlik yoldur, transfer isə 30 manata təşkil olunur.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Transferi də yazın, yorğun halda taksi axtarmaq heç istəmirəm.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Oldu, sürücü sizi 22 noyabr saat 11:20-də çıxışda gözləyəcək.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sürücü məni necə tanıyacaq, əlində adım yazılmış lövhə olacaq?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, lövhə olacaq, maşının nömrəsini də sizə SMS ilə göndərəcəyik.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox gözəl, otelə giriş saat neçədən başlayır?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Check-in saat 14:00-dan, çıxış isə 12:00-a qədərdir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mən tez çatacağam, otaq hazır olmasa nə edəcəm?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, əşyalarınızı resepşında saxlaya bilərsiniz, bu xidmət pulsuzdur.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs birdən bronu ləğv etsəm, pul geri qayıdır?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Girişdən 48 saat əvvələ qədər ləğv etsəniz, məbləğin 100 faizi qaytarılır.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs ondan sonra ləğv etsəm, nə qədər tutulur?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Onda birinci gecənin haqqı, yəni 95 manat tutulacaq.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Anladım, hər şeyi bir yerdə hesablayın, ümumi neçə edir?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Bilet dəyişikliyi, baqaj, otel və transfer birlikdə 520 manat 50 qəpik edir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bonus balları çıxandan sonra nə qədər qalır?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "1250 bal 12 manat 50 qəpik edir, deməli 508 manat ödəyəcəksiniz.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, ödəniş linkini mənə göndərin, indi ödəyim.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Linki 055 314 27 89 nömrəsinə göndərdim, 30 dəqiqə ərzində aktivdir.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Gəldi, amma açılmır, xəta verir, bu nə məsələdir?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Üzr istəyirəm, sistemdə qısa nasazlıq ola bilər, linki yenidən göndərirəm.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, indi açıldı, ödədim, təsdiq mesajı da gəldi.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Əla, ödəniş uğurla qəbul olundu, sifariş nömrəniz 77314-dür.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Sənədləri e-poçta göndərəcəksiniz, yoxsa ofisdən götürməliyəm?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Hamısı elektron göndəriləcək, istəsəniz Nizami küçəsi 58 ünvanındakı ofisimizdən çap halında da götürə bilərsiniz.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, elektron variant bəsdir, lazım olsa telefonda göstərərəm.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Tövsiyə edirəm ki, reysdən 3 saat əvvəl hava limanında olasınız.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq, bir də soruşum, online qeydiyyat nə vaxt açılır?",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Online qeydiyyat uçuşdan 24 saat əvvəl, yəni 21 noyabr saat 09:10-da açılır.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox sağ olun, Nigar xanım, hər şeyi səbirlə izah etdiniz!",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, başqa sualınız olsa, 012 404 55 66 nömrəsinə zəng edin.",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq zəng edərəm, sizə də uğurlar, sağ olun!",
+  "domain": "aviabilet və turizm"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, Avto Servis Plus çağrı mərkəzi, adım Leyladır, sizə necə kömək edə bilərəm?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, maşınıma texniki baxış etdirmək istəyirəm, yazılmaq olar?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, olar, maşının markası və modeli nədir, deyə bilərsiniz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Toyota Corolla-dır, 2016-cı il buraxılışı, yürüşü də təxminən 145 min kilometrdir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Çox gözəl, son dəfə yağ dəyişməni nə vaxt etdirmisiniz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Düzü, yadımda deyil, deyəsən 3 ay əvvəl olub, bəlkə də çox.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Problem deyil, baxış zamanı ustalarımız hamısını yoxlayacaq.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Baxışın qiyməti neçəyədir, əvvəlcədən bilmək istəyirəm.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Tam kompyuter diaqnostikası ilə birlikdə baxış 40 manatdır.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir az bahadır axı, keçən dəfə başqa yerdə 25 manata etmişdim.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, amma bizdə bu ay bütün baxışlara 15 faiz skidka var.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, bu başqa məsələ, onda neçə manat olur?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Endirimlə 34 manat edir, ödənişi kartla da edə bilərsiniz.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yaxşı, razıyam, bəs hansı günlər boşdur sizdə?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, zəhmət olmasa, cədvələ baxıram.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "18 noyabr, çərşənbə günü saat 10:00 və 14:30 boşdur.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "14:30 mənə daha rahatdır, işdən tez çıxa bilərəm.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Oldu, sizi 18 noyabr saat 14:30-a yazıram, adınızı deyə bilərsiniz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Adım Rəşaddır, soyadım da Məmmədovdur, yazın zəhmət olmasa.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Rəşad bəy, əlaqə nömrənizi də deyin, zəhmət olmasa.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Nömrəm 055 234 67 89, WhatsApp da bu nömrədədir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkür edirəm, bir gün əvvəl sizə xatırlatma mesajı göndərəcəyik.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də sualım var, ön əyləc bəndlərini də dəyişmək lazımdır deyəsən.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Nə hiss edirsiniz, əyləcə basanda səs gəlir?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, cırıltı gəlir, xüsusən səhərlər, çox əsəbiləşdirir məni.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Yəqin ki, bəndlər yeyilib, ehtiyat hissəsi bizdə mövcuddur.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəndlər orijinal hissədir, yoxsa Çin istehsalı?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Həm orijinal, həm də keyfiyyətli analoq variantlarımız var, seçim sizindir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Qiymətləri arasında fərq nə qədərdir, təxmini deyə bilərsiniz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Orijinal dəst 120 manat, analoq isə 68 manat 50 qəpikdir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ay aman, orijinal lap bahadır ki!",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Haqlısınız, amma orijinal təxminən iki dəfə uzun xidmət edir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Quraşdırma işinə ayrıca pul götürürsünüz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, ön bəndlərin quraşdırılması 30 manatdır.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Onda analoqu götürəcəm, hər halda maşın köhnədir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Anladım, sizin üçün hissəni rezerv edirəm, zakaz nömrəniz 4785-dir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bunu harasa yazım, sonra lazım olar?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, servisə gələndə sadəcə bu nömrəni deyin, kifayətdir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Servisiniz harada yerləşir, dəqiq ünvanı deyin.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Ünvanımız Nərimanov rayonu, Təbriz küçəsi 112-dir, Gənclik metrosuna yaxın.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Maşını qoymağa yer var orada, park problemi olmur?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, servisin həyətində 20 maşınlıq dayanacaq var.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "İş nə qədər vaxt aparacaq, gözləməli olacam?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Baxış və bəndlərin dəyişdirilməsi təxminən 2 saat çəkir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Gözləmə zalınız var, yoxsa bayırda dayanacam?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Gözləmə zalımız var, pulsuz çay, qəhvə və wi-fi təklif edirik.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, bu çox xoşuma gəldi, sağ olun!",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs yağ dəyişməni də elətdirsəm, ümumi məbləğ nə qədər olar?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Yağ və filtr birlikdə 75 manatdır, işçilik isə 10 manat.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Hamısını toplasaq, ümumi məbləğ 217 manat 50 qəpik olur.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir az çox oldu, heç olmasa yağa da skidka olmaz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Təəssüf ki, yağa endirim yoxdur, amma növbəti baxışa 10 faizlik kupon verəcəyik.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hmm, yaxşı, nə edək, maşın da lazımdır axı.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Ödənişi hissə-hissə etmək istəsəniz, taksit imkanımız da var.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, sağ olun, nağd ödəyəcəm, elə rahatdır.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir şey də soruşum, dastavka kimi maşını evdən götürə bilərsiniz?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, evakuator xidmətimiz var, şəhər daxili 35 manatdır.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, onda özüm gətirərəm, ehtiyac yoxdur.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Necə istəyirsiniz, sadəcə texpasportu da özünüzlə götürməyi unutmayın.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əgər bir az gecikərəmsə, növbəm yanacaq?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "15 dəqiqəyə qədər gecikmə problem deyil, amma mümkünsə xəbər verin.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Gecikəcəm deyə zəng etsəm, hansı nömrəyə zəng edim?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Birbaşa servisin nömrəsinə zəng edin: 012 498 33 21.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Online yazılmaq imkanı da varmı, saytınızdan?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Var, saytımızda onlayn qeydiyyat bölməsi var, 24 saat işləyir.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bunu bilmirdim, növbəti dəfə mütləq oradan yazılaram.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Rəşad bəy, başqa sualınız varmı, kömək edə biləcəyim?",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, hər şey aydındır, köməyiniz üçün çox sağ olun.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, sizi 18 noyabrda gözləyirik, yollarınız açıq olsun!",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "müştəri",
+  "text": "Çox sağ olun, salamat qalın, görüşənədək, xudahafiz.",
+  "domain": "avtomobil servisi"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, ASAN Xidmət çağrı mərkəzi, adım Leyladır, sizə necə kömək edə bilərəm?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, Leyla xanım, şəxsiyyət vəsiqəmin vaxtı keçib, yenisini necə alım?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, əvvəlcə online növbə götürməlisiniz, sonra mərkəzə yaxınlaşırsınız.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Online növbəni hardan götürüm, saytın adını deyə bilərsiz?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Əlbəttə, asan.gov.az saytına daxil olun, sonra Növbə bölməsini seçin.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Baxdım, amma 3 nömrəli mərkəzdə ən yaxın növbə 18 noyabrdır, çox gecdir axı!",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Başa düşürəm, 5 nömrəli mərkəzdə bəlkə daha tez yer olar, yoxlayaq?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, yoxlayın, zəhmət olmasa, mənə Yasamala yaxın olsa yaxşıdır.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bir dəqiqə gözləyin, 14 noyabr, saat 10:30-a boş yer var.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Əla, o mənə tam uyğundur, həmin vaxtı götürürəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Yaxşı, telefon nömrənizi deyin, sizə təsdiq mesajı göndərək.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yazın, nömrəm 050 214 36 78-dir, WhatsApp da var.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkür edirəm, növbə kodunuz A-245-dir, mesajda da görəcəksiniz.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəs özümlə hansı sənədləri götürməliyəm, köhnə vəsiqə bəs edər?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Köhnə vəsiqə, doğum haqqında şəhadətnamə və dövlət rüsumunun ödənişi lazımdır.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Rüsum nə qədərdir, təxminən deyə bilərsiz?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Adi qaydada 10 iş günü ərzində hazırlanır, rüsum da 5 manatdır.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Təcili lazım olsa, neçə günə hazır olar?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Sürətləndirilmiş qaydada 1 iş gününə hazırlanır, amma qiymət 20 manat olur.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Vay, fərq çoxdur, yaxşı, mən adi qaydada edərəm onda.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Çox yaxşı, bundan başqa hansısa sualınız varmı sizin?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Yox, hər şey aydın oldu, çox sağ olun, Leyla xanım.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, sizə xoş günlər arzulayıram, sağ olun.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, çağrı mərkəzi, operator Rəşad, sizi eşidirəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, mən pasport sifariş etmişdim, hələ də hazır deyil, nə məsələdir?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Gecikməyə görə üzr istəyirəm, müraciət nömrənizi deyə bilərsiniz?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Müraciət nömrəsi 7745123-dür, 2 oktyabrda vermişəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təşəkkürlər, bir saniyə gözləyin, sistemdə yoxlayıram indi.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Artıq bir aydan çoxdur gözləyirəm, səfərim var axı!",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Görürəm, pasportunuz hazırdır, dünən saat 16:00-da mərkəzə çatdırılıb.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ciddi? Bəs mənə niyə heç bir mesaj gəlmədi?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Ola bilər nömrədə səhv olub, sistemdə sonu 45 67 olan nömrə görünür.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Hə, o köhnə nömrəmdir, artıq işlətmirəm onu.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Anladım, istəsəniz yeni nömrənizi elə indi yeniləyə bilərəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bəli, zəhmət olmasa, yeni nömrəm 055 987 12 34-dür.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Yeniləndi, pasportu 1 nömrəli mərkəzdən növbəsiz ala bilərsiniz.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mərkəz saat neçəyə qədər işləyir, işdən sonra çata bilərəm?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Həftə içi 09:00-dan 20:00-a qədər işləyir, şənbə günü də açıqdır.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Super, onda bu axşam gedib özüm götürərəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Mütləq vəsiqənizi də götürün, onsuz pasport təhvil verilmir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Oldu, yadda saxladım, çox sağ olun, çox kömək etdiniz.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Salam, ASAN çağrı mərkəzi, mənim adım Nərgizdir, buyurun.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Salam, nikah şəhadətnaməsinin dublikatını almaq istəyirəm, bu mümkündür?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, mümkündür, şəhadətnamə itib, yoxsa zədələnib?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Köçəndə itirmişik, heç yerdə tapa bilmirik, bilmirəm neyləyim.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Narahat olmayın, ərizə yazırsınız, dublikat 3 iş günü ərzində verilir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bunu mütləq ərim etməlidir, yoxsa mən də gedə bilərəm?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Ər-arvaddan biri şəxsən müraciət etsə, bu kifayətdir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Dastavka xidməti də var, yoxsa mütləq özüm gəlməliyəm?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, kuryer xidməti var, Bakı daxilində qiyməti 6 manat 50 qəpikdir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Pis deyil, ünvanım Nərimanov rayonu, Təbriz küçəsi 42, mənzil 17-dir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Qeyd etdim, amma kuryer yalnız sənəd hazır olandan sonra göndərilir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Ödənişi kartla edə bilərəm, yoxsa ancaq nağd olmalıdır?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Həm kartla, həm də nağd ödəmək olar, siz necə rahatsınız.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Kartla edərəm, bəs skidka filan olmur, təqaüdçüyəm axı?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təəssüf ki, bu xidmət üçün heç bir güzəşt nəzərdə tutulmayıb.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Eh, nə deyim, yaxşı, onda belə də razıyam.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Başqa nə ilə sizə kömək edə bilərəm?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir də nəvəm üçün doğum şəhadətnaməsi lazımdır, uşaq 2 həftəlikdir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Təbriklər! Doğum şəhadətnaməsi ilk dəfə tamamilə pulsuz verilir.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Necə yəni pulsuz, heç rüsum-filan ödəmirik?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Bəli, ilk dəfə verilən doğum şəhadətnaməsi üçün heç bir ödəniş tutulmur.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bu ki lap əla xəbərdir, sağ olun, gəlinə deyərəm.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Valideynlər doğum evindən arayışla 1 ay ərzində müraciət etməlidirlər.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Bir ay keçsə, cərimə olur, ya nə?",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Cərimə yoxdur, amma gecikdirməyin, sonra əlavə arayış istənə bilər.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Başa düşdüm, onda bu həftə gedərlər, gecikdirmərik.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Çox gözəl, hər hansı sualınız olsa, 108 nömrəsinə zəng edə bilərsiniz.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "müştəri",
+  "text": "Mütləq, sizə də çox təşəkkür edirəm, səbirlə izah etdiniz.",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ },
+ {
+  "role": "operator",
+  "text": "Dəyməz, sağlıqla qalın, ailənizə də uğurlar arzulayıram!",
+  "domain": "dövlət xidmətləri (ASAN kimi)"
+ }
+]

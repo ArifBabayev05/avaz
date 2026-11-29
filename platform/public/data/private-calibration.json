@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "dataset": "Owner-reviewed targeted call-center hard set",
+    "evaluation_scope": "targeted_cross_model_disagreement_clips",
+    "model": "Production API 0.5.1 six-provider text + guarded speaker-role propagation v1",
+    "clip_count": 30,
+    "scored_audio_sec": 191.54,
+    "coarse_timing_excluded_sec": 89.864,
+    "precise_overlap_timing_call_count": 2,
+    "reference_words": 754,
+    "reference_evaluation_tokens": 803,
+    "gold_standard": "owner_reviewed_single_annotator",
+    "status": "diagnostic_only"
+  },
+  "metrics": {
+    "micro_word_accuracy": 0.696139477,
+    "micro_speaker_attributed_accuracy": 0.68,
+    "micro_numeric_accuracy": 0.7596,
+    "median_word_accuracy": 0.6358,
+    "median_speaker_attributed_accuracy": 0.631,
+    "micro_non_overlap_word_accuracy": 0.6626794258,
+    "median_non_overlap_word_accuracy": 0.6548,
+    "micro_clear_speech_word_accuracy": 0.6674698795,
+    "median_clear_speech_word_accuracy": 0.6548,
+    "median_non_overlap_role_accuracy": 0.8959,
+    "mean_overlap_word_accuracy": 0.436,
+    "mean_precise_overlap_recall": 1.0,
+    "mean_numeric_accuracy": 0.7818
+  }
+}

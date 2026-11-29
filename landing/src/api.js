@@ -1,0 +1,4 @@
+export const API = new URLSearchParams(location.search).get('api') || 'https://azcall-studio.babayevv-arif05.workers.dev';
+export const visitorId = localStorage.avaz_visitor_id ||= crypto.randomUUID();
+export async function post(path, body) { const r=await fetch(API+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)}); if(!r.ok){let e={};try{e=await r.json()}catch{}throw new Error(e.error||'Sorğu alınmadı. Bir az sonra yenidən yoxlayın.')} return r.status===204?null:r.json() }
+export function track(event,meta={}){const body={visitor_id:visitorId,event,page:location.pathname,referrer:document.referrer,meta,screen:{w:innerWidth,h:innerHeight,dpr:devicePixelRatio},lang:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone};const raw=JSON.stringify(body);if(navigator.sendBeacon)navigator.sendBeacon(API+'/v1/track',new Blob([raw],{type:'text/plain'}));else post('/v1/track',body).catch(()=>{})}

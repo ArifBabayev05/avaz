@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "procurement_required_not_authorized_not_purchased",
+  "objective": "Obtain independently licensed conversational Azerbaijani telephone supervision for the next acoustic candidate",
+  "prepared_procurement_request": "engine/experiments/king-asr-901-procurement-request-v1.md",
+  "preferred_dataset": {
+    "vendor": "DataOcean AI",
+    "dataset_id": "King-ASR-901",
+    "name": "Azerbaijani Conversational Speech Recognition Corpus (Telephone)",
+    "url": "https://dataoceanai.com/datasets/asr/azerbaijani-conversational-speech-recognition-corpus-telephone/",
+    "advertised_duration_hours": 50,
+    "advertised_speaker_count": 53,
+    "advertised_male_speakers": 27,
+    "advertised_female_speakers": 26,
+    "advertised_sample_rate_hz": 8000,
+    "advertised_bit_depth": 16,
+    "advertised_environment": "quiet office/home telephone",
+    "advertised_transcript_word_accuracy": 0.95,
+    "domain_fit": "high",
+    "price": "quote_required",
+    "license_status": "commercial_training_and_derivative_model_rights_must_be_confirmed_in_writing",
+    "consent_and_data_rights_status": "vendor_documentation_required"
+  },
+  "secondary_dataset": {
+    "vendor": "Macgence",
+    "name": "General conversation speech dataset of meeting sector in Azerbaijani (Latin)",
+    "url": "https://data.macgence.com/general-conversation-speech-datasets/general-conversation-speech-dataset-of-meeting-sector-in-azerbaijani-latin",
+    "advertised_duration_hours": 100,
+    "advertised_commercial_use": true,
+    "domain_fit": "medium_not_telephone",
+    "price": "quote_required",
+    "license_status": "contract_and_data_rights_must_be_reviewed"
+  },
+  "acceptance_requirements": [
+    "A written license permits commercial ASR model training, derivative checkpoints and production inference",
+    "Speaker consent and vendor data rights are documented",
+    "Audio and transcript file inventories include stable speaker/session identifiers",
+    "At least 45 hours remain usable after format, duration and transcript validation",
+    "No source speaker or session crosses train, validation and test splits",
+    "Private targeted and representative packet source IDs and exact audio hashes have zero overlap",
+    "A vendor-independent sample audit confirms transcript word accuracy before full training"
+  ],
+  "ingest_contract": {
+    "builder": "python -m azcall.public_telephony_training_cli",
+    "input_format": "JSONL",
+    "required_fields": [
+      "source_group_id",
+      "audio_path",
+      "text"
+    ],
+    "recommended_fields": [
+      "example_id",
+      "audio_sha256",
+      "label_origin",
+      "split",
+      "gold_used"
+    ],
+    "gold_used_must_equal": false,
+    "protected_packets": [
+      "work/gold-review-targeted-v05-private",
+      "work/gold-review-representative-v05-private"
+    ]
+  },
+  "promotion_policy": "A licensed-corpus checkpoint remains diagnostic until it beats production on complete independently adjudicated representative text, speaker-role, numeric, overlap and tail gates"
+}

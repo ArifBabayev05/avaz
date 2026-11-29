@@ -1,0 +1,50 @@
+{
+  "metric_status": "private_owner_gold_exact_audio_subset",
+  "evaluation_scope": "Only exact file or decoded-PCM matches to calls with owner-reviewed Gold clips",
+  "matched_audio_count": 2,
+  "unmatched_audio_count": 16,
+  "clips_evaluated": 8,
+  "reference_words": 296,
+  "overall_word_accuracy": 66.22,
+  "overall_wer": 33.78,
+  "speaker_attributed_word_accuracy": 62.84,
+  "matched_calls": [
+    {
+      "id": "OPERATOR_2-CALL_7",
+      "clip_count": 4,
+      "reference_words": 131,
+      "word_accuracy": 68.7,
+      "match_method": "exact_file_sha256"
+    },
+    {
+      "id": "OPERATOR_3-CALL_2",
+      "clip_count": 4,
+      "reference_words": 165,
+      "word_accuracy": 64.24,
+      "match_method": "exact_file_sha256"
+    }
+  ],
+  "unmatched_calls": [
+    "OPERATOR_1-CALL_1",
+    "OPERATOR_1-CALL_2",
+    "OPERATOR_1-CALL_3",
+    "OPERATOR_1-CALL_4",
+    "OPERATOR_1-CALL_5",
+    "OPERATOR_1-CALL_7",
+    "OPERATOR_2-CALL_1",
+    "OPERATOR_2-CALL_2",
+    "OPERATOR_2-CALL_3",
+    "OPERATOR_2-CALL_4",
+    "OPERATOR_2-CALL_6",
+    "OPERATOR_3-CALL_1",
+    "OPERATOR_3-CALL_3",
+    "OPERATOR_3-CALL_4",
+    "OPERATOR_3-CALL_5",
+    "OPERATOR_3-CALL_6"
+  ],
+  "previous_gold_reused": true,
+  "additional_annotation_required": false,
+  "unmatched_calls_policy": "AI-draft regression only; excluded from owner-Gold accuracy",
+  "gold_text_publicly_exposed": false,
+  "production_claim_allowed": false
+}

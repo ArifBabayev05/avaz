@@ -1,0 +1,68 @@
+{
+  "voices": [
+    {"id": "male", "name": "Avaz · kişi", "desc": "Seçilmiş kişi səsi"},
+    {"id": "female", "name": "Avaz · qadın", "desc": "Seçilmiş qadın səsi"}
+  ],
+  "scenarios": [
+    {
+      "id": "ecommerce",
+      "title": "E-ticarət",
+      "lines": [
+        {
+          "voice": "male",
+          "label": "Avaz 5 · step 1250",
+          "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+          "src": "/samples/selected-avaz5-d03.wav",
+          "duration": 5.14
+        },
+        {
+          "voice": "female",
+          "label": "Qadın 02",
+          "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+          "src": "/samples/selected-female1-d03.wav",
+          "duration": 6.04
+        }
+      ]
+    },
+    {
+      "id": "clinic",
+      "title": "Klinika",
+      "lines": [
+        {
+          "voice": "male",
+          "label": "Avaz 5 · step 1250",
+          "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda Nizami küçəsindəki filialımızda.",
+          "src": "/samples/selected-avaz5-l05.wav",
+          "duration": 12.82
+        },
+        {
+          "voice": "male",
+          "label": "Avaz 4 · pace-matched DPO",
+          "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda Nizami küçəsindəki filialımızda.",
+          "src": "/samples/selected-v4pm-l05.wav",
+          "duration": 12.78
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "title": "Bank",
+      "lines": [
+        {
+          "voice": "male",
+          "label": "Original owner reference",
+          "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+          "src": "/samples/selected-ref-d08.wav",
+          "duration": 6.28
+        },
+        {
+          "voice": "male",
+          "label": "Hybrid reference",
+          "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+          "src": "/samples/selected-hybrid-d08.wav",
+          "duration": 6.32
+        }
+      ]
+    }
+  ]
+}

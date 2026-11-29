@@ -1,0 +1,30 @@
+{
+  "version": "owner-question-prosody-v1",
+  "instructions": "Yalnız böyük hərflərlə göstərilən cümləni oxuyun. Kontekst səsləndirilmir. Adi söhbətdə necə deyərdinizsə, elə danışın; hər sualın sonunu süni şəkildə qaldırmayın.",
+  "prompts": [
+    {"id":"oq-01","group":"pair-documents","type":"DECL","split":"train","text":"Sənədləri mühasibə göndərmisiniz.","context":"Bunu artıq bilirsiniz və qarşı tərəfə məlumat verirsiniz."},
+    {"id":"oq-02","group":"pair-documents","type":"Q_YN","split":"train","text":"Sənədləri mühasibə göndərmisiniz?","context":"Göndərilib-göndərilmədiyini bilmirsiniz. Həqiqətən cavab gözləyirsiniz."},
+    {"id":"oq-03","group":"pair-guests","type":"DECL","split":"validation","text":"Qonaqlar bazar ertəsi gələcəklər.","context":"Gəliş günü artıq məlumdur. Sadəcə xəbər verirsiniz."},
+    {"id":"oq-04","group":"pair-guests","type":"Q_YN","split":"validation","text":"Qonaqlar bazar ertəsi gələcəklər?","context":"Gəliş gününü dəqiqləşdirmək istəyirsiniz."},
+    {"id":"oq-05","group":"pair-key","type":"DECL","split":"train","text":"Ehtiyat açarı çantaya qoymusunuz.","context":"Açarın çantada olduğunu bilirsiniz və bunu deyirsiniz."},
+    {"id":"oq-06","group":"pair-key","type":"Q_YN","split":"train","text":"Ehtiyat açarı çantaya qoymusunuz?","context":"Açarı axtarırsınız. Qarşı tərəfdən soruşursunuz."},
+    {"id":"oq-07","group":"pair-address","type":"DECL","split":"train","text":"Yeni ünvanı sürücüyə bildirmisiniz.","context":"Ünvanın deyildiyini artıq bilirsiniz. Sakit şəkildə məlumat verirsiniz."},
+    {"id":"oq-08","group":"pair-address","type":"Q_YN","split":"train","text":"Yeni ünvanı sürücüyə bildirmisiniz?","context":"Sürücünün yeni ünvanı bilib-bilmədiyini yoxlayırsınız."},
+    {"id":"oq-09","group":"wh-training","type":"Q_WH","split":"train","text":"Təlimin ikinci hissəsi nə vaxt başlayacaq?","context":"Dəqiq başlama vaxtını öyrənmək istəyirsiniz."},
+    {"id":"oq-10","group":"wh-colours","type":"Q_WH","split":"train","text":"Bu rənglərdən hansını daha çox bəyənirsiniz?","context":"Qarşı tərəfin seçimini soruşursunuz."},
+    {"id":"oq-11","group":"wh-sound","type":"Q_WH","split":"validation","text":"Səs niyə birdən zəiflədi?","context":"Səs indicə azaldı. Səbəbini soruşursunuz."},
+    {"id":"oq-12","group":"wh-parcel","type":"Q_WH","split":"train","text":"Bağlamanı mənim əvəzimə kim götürə bilər?","context":"Bağlamanı özünüz götürə bilmirsiniz. Birini tapmağa çalışırsınız."},
+    {"id":"oq-13","group":"alt-conversation","type":"Q_ALT","split":"train","text":"Söhbətə buradan davam edək, yoxsa əvvəldən başlayaq?","context":"İki variant təklif edirsiniz və birinin seçilməsini gözləyirsiniz."},
+    {"id":"oq-14","group":"alt-window","type":"Q_ALT","split":"validation","text":"Pəncərəni açıq saxlayaq, yoxsa bağlayaq?","context":"Açıq saxlamaq və bağlamaq arasında seçim soruşursunuz."},
+    {"id":"oq-15","group":"alt-product","type":"Q_ALT","split":"train","text":"Məhsulun qırmızı rəngini istəyirsiniz, yoxsa göy rəngini?","context":"Müştəriyə iki rəng arasından seçim etdirirsiniz."},
+    {"id":"oq-16","group":"alt-bag","type":"Q_ALT","split":"train","text":"Çantanı özünüz aparacaqsınız, yoxsa sizə kömək edim?","context":"Səmimi şəkildə kömək təklif edirsiniz."},
+    {"id":"oq-17","group":"tag-document","type":"Q_TAG","split":"train","text":"Giriş üçün başqa sənəd lazım deyil, elə deyil?","context":"Başqa sənəd lazım olmadığını düşünürsünüz, amma təsdiq istəyirsiniz."},
+    {"id":"oq-18","group":"tag-solution","type":"Q_TAG","split":"train","text":"Dünən danışdığımız məsələ həll olunub, düzdür?","context":"Məsələnin həll olunduğunu eşitmisiniz. Təsdiqləyirsiniz."},
+    {"id":"oq-19","group":"tag-meeting","type":"Q_TAG","split":"validation","text":"Bu dəfə görüş yerini dəyişmirik, hə?","context":"Planın əvvəlki kimi qaldığını dəqiqləşdirirsiniz."},
+    {"id":"oq-20","group":"tag-installation","type":"Q_TAG","split":"train","text":"Paketə quraşdırılma xidməti də daxildir, deyilmi?","context":"Xidmətin paketə daxil olduğunu düşünürsünüz. Təsdiq gözləyirsiniz."},
+    {"id":"oq-21","group":"echo-answer","type":"Q_ECHO","split":"diagnostic_only","text":"Cavab hələ də gəlməyib?","context":"Cavabın çoxdan gələcəyini gözləyirdiniz. Gəlmədiyini eşidib təəccüblənirsiniz. Şişirtmədən deyin."},
+    {"id":"oq-22","group":"echo-files","type":"Q_ECHO","split":"diagnostic_only","text":"Bütün fayllar silinib?","context":"Bayaq sizə faylların silindiyini dedilər. Eşitdiyinizə inanmırsınız, yenidən soruşursunuz."},
+    {"id":"oq-23","group":"echo-price","type":"Q_ECHO","split":"diagnostic_only","text":"Qiymət bir gecədə dəyişib?","context":"Qiymətin belə tez dəyişdiyini gözləmirdiniz. Yeni xəbərə təəccüblə reaksiya verirsiniz."},
+    {"id":"oq-24","group":"echo-contact","type":"Q_ECHO","split":"diagnostic_only","text":"Siz həmin adamla artıq danışmısınız?","context":"Danışığın sabah olacağını düşünürdünüz. Artıq baş tutduğunu eşidib bir daha soruşursunuz."}
+  ]
+}

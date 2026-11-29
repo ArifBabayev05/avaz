@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/studio/",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/"
+    },
+    {
+      "source": "/studio",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/"
+    },
+    {
+      "source": "/studio/:path*",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/:path*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/api/:path*"
+    },
+    {
+      "source": "/live/:path*",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/live/:path*"
+    },
+    {
+      "source": "/live",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/live"
+    },
+    {
+      "source": "/login",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/login"
+    },
+    {
+      "source": "/logout",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/logout"
+    },
+    {
+      "source": "/assets/studio.js",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/assets/studio.js"
+    },
+    {
+      "source": "/assets/studio.css",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/assets/studio.css"
+    },
+    {
+      "source": "/assets/logo.svg",
+      "destination": "https://azcall-studio.babayevv-arif05.workers.dev/assets/logo.svg"
+    }
+  ]
+}

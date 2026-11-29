@@ -1,0 +1,138 @@
+{
+  "metric_status": "proxy_reference_not_human_gold",
+  "evaluation_scope": "sounds_2 supplied AI transcripts; model selection and regression only",
+  "calls_evaluated": 18,
+  "total_ref_words": 4636,
+  "total_speech_segments": 512,
+  "overall_role_accuracy": 86.91,
+  "overall_word_accuracy": 78.02,
+  "overall_wer": 21.98,
+  "per_call": [
+    {
+      "id": "OPERATOR_1-CALL_1",
+      "operator": "Operator 1",
+      "role_acc": 78.0,
+      "word_acc": 75.93,
+      "ref_words": 241
+    },
+    {
+      "id": "OPERATOR_1-CALL_2",
+      "operator": "Operator 1",
+      "role_acc": 91.67,
+      "word_acc": 82.68,
+      "ref_words": 583
+    },
+    {
+      "id": "OPERATOR_1-CALL_3",
+      "operator": "Operator 1",
+      "role_acc": 88.24,
+      "word_acc": 80.53,
+      "ref_words": 113
+    },
+    {
+      "id": "OPERATOR_1-CALL_4",
+      "operator": "Operator 1",
+      "role_acc": 82.14,
+      "word_acc": 80.21,
+      "ref_words": 192
+    },
+    {
+      "id": "OPERATOR_1-CALL_5",
+      "operator": "Operator 1",
+      "role_acc": 87.5,
+      "word_acc": 86.24,
+      "ref_words": 109
+    },
+    {
+      "id": "OPERATOR_1-CALL_7",
+      "operator": "Operator 1",
+      "role_acc": 100.0,
+      "word_acc": 86.74,
+      "ref_words": 181
+    },
+    {
+      "id": "OPERATOR_2-CALL_1",
+      "operator": "Operator 2",
+      "role_acc": 92.59,
+      "word_acc": 80.39,
+      "ref_words": 204
+    },
+    {
+      "id": "OPERATOR_2-CALL_2",
+      "operator": "Operator 2",
+      "role_acc": 89.47,
+      "word_acc": 63.64,
+      "ref_words": 143
+    },
+    {
+      "id": "OPERATOR_2-CALL_3",
+      "operator": "Operator 2",
+      "role_acc": 79.63,
+      "word_acc": 75.56,
+      "ref_words": 491
+    },
+    {
+      "id": "OPERATOR_2-CALL_4",
+      "operator": "Operator 2",
+      "role_acc": 96.97,
+      "word_acc": 73.09,
+      "ref_words": 249
+    },
+    {
+      "id": "OPERATOR_2-CALL_6",
+      "operator": "Operator 2",
+      "role_acc": 80.0,
+      "word_acc": 81.82,
+      "ref_words": 165
+    },
+    {
+      "id": "OPERATOR_2-CALL_7",
+      "operator": "Operator 2",
+      "role_acc": 85.42,
+      "word_acc": 70.76,
+      "ref_words": 472
+    },
+    {
+      "id": "OPERATOR_3-CALL_1",
+      "operator": "Operator 3",
+      "role_acc": 100.0,
+      "word_acc": 75.14,
+      "ref_words": 173
+    },
+    {
+      "id": "OPERATOR_3-CALL_2",
+      "operator": "Operator 3",
+      "role_acc": 97.14,
+      "word_acc": 82.56,
+      "ref_words": 281
+    },
+    {
+      "id": "OPERATOR_3-CALL_3",
+      "operator": "Operator 3",
+      "role_acc": 88.0,
+      "word_acc": 81.32,
+      "ref_words": 257
+    },
+    {
+      "id": "OPERATOR_3-CALL_4",
+      "operator": "Operator 3",
+      "role_acc": 83.33,
+      "word_acc": 83.52,
+      "ref_words": 182
+    },
+    {
+      "id": "OPERATOR_3-CALL_5",
+      "operator": "Operator 3",
+      "role_acc": 78.26,
+      "word_acc": 84.42,
+      "ref_words": 308
+    },
+    {
+      "id": "OPERATOR_3-CALL_6",
+      "operator": "Operator 3",
+      "role_acc": 81.48,
+      "word_acc": 67.12,
+      "ref_words": 292
+    }
+  ]
+}

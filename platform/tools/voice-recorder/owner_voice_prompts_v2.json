@@ -1,0 +1,3790 @@
+{
+ "version": "owner-voice-v2",
+ "instructions": "Yalnız böyük hərflərlə göstərilən mətni oxuyun, kontekst səsləndirilmir. Adi telefon söhbətində necə deyərdinizsə elə danışın: sakit, isti, təbii tempdə. Sual sonunu süni qaldırmayın, cüt cümlələrdə fərqi yalnız mənadan gələn intonasiya ilə verin. Səhv olsa yenidən yazın.",
+ "prompts": [
+  {
+   "id": "ov2-001",
+   "group": "pair-bank-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizin kartınız artıq bloklanıb.",
+   "context": "Operator itmiş kartla bağlı zəng edən müştəriyə kartın bloklandığını sakit tonla xəbər verir."
+  },
+  {
+   "id": "ov2-002",
+   "group": "pair-bank-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizin kartınız artıq bloklanıb?",
+   "context": "Operator müştərinin kartı özü bloklayıb-bloklamadığını bilmir və səmimi şəkildə soruşur."
+  },
+  {
+   "id": "ov2-003",
+   "group": "pair-bank-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ödəniş bu gün hesabınıza daxil olub.",
+   "context": "Operator sistemə baxıb müştəriyə pulun hesaba gəldiyini təsdiqləyir."
+  },
+  {
+   "id": "ov2-004",
+   "group": "pair-bank-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ödəniş bu gün hesabınıza daxil olub?",
+   "context": "Operator sistemdə məlumatı görmür və müştəridən pulun gəlib-gəlmədiyini soruşur."
+  },
+  {
+   "id": "ov2-005",
+   "group": "pair-bank-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kredit borcunuz tam ödənilib.",
+   "context": "Operator müştəriyə kreditin bağlandığını məmnun tonla bildirir."
+  },
+  {
+   "id": "ov2-006",
+   "group": "pair-bank-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kredit borcunuz tam ödənilib?",
+   "context": "Operator müştərinin özünün borcu bağlayıb-bağlamadığını dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-007",
+   "group": "pair-bank-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Yeni kartınız filiala çatdırılıb.",
+   "context": "Operator müştəriyə kartın filialda hazır olduğunu xəbər verir."
+  },
+  {
+   "id": "ov2-008",
+   "group": "pair-bank-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Yeni kartınız filiala çatdırılıb?",
+   "context": "Operator filialdan xəbər tutan müştəridən kartın gəlib-gəlmədiyini soruşur."
+  },
+  {
+   "id": "ov2-009",
+   "group": "pair-bank-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Mobil tətbiqə daxil ola bilirsiniz.",
+   "context": "Operator girişi bərpa etdikdən sonra müştəriyə artıq daxil ola biləcəyini deyir."
+  },
+  {
+   "id": "ov2-010",
+   "group": "pair-bank-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Mobil tətbiqə daxil ola bilirsiniz?",
+   "context": "Operator problemin həll olunub-olunmadığını yoxlamaq üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-011",
+   "group": "pair-bank-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Hesabınızdan iki yüz manat çıxılıb.",
+   "context": "Operator çıxarışa baxıb müştəriyə silinən məbləği bildirir."
+  },
+  {
+   "id": "ov2-012",
+   "group": "pair-bank-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Hesabınızdan iki yüz manat çıxılıb?",
+   "context": "Operator müştərinin şikayətini dəqiqləşdirmək üçün məbləğin düzgün olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-013",
+   "group": "pair-bank-7",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Kart limitiniz bu gün artırılıb.",
+   "context": "Operator müştəriyə limit artımı müraciətinin təsdiqləndiyini xəbər verir."
+  },
+  {
+   "id": "ov2-014",
+   "group": "pair-bank-7",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Kart limitiniz bu gün artırılıb?",
+   "context": "Operator müştərinin tətbiqdə limit dəyişikliyini görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-015",
+   "group": "pair-bank-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Pin kodunuzu bu həftə dəyişmisiniz.",
+   "context": "Operator sistemdəki qeydə əsasən müştəriyə pin kodun dəyişdirildiyini xatırladır."
+  },
+  {
+   "id": "ov2-016",
+   "group": "pair-bank-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Pin kodunuzu bu həftə dəyişmisiniz?",
+   "context": "Operator şübhəli əməliyyatı yoxlayarkən müştəridən pin kodu özünün dəyişib-dəyişmədiyini soruşur."
+  },
+  {
+   "id": "ov2-017",
+   "group": "pair-bank-9",
+   "type": "DECL",
+   "split": "train",
+   "text": "Faiz dərəcəsi bu aydan dəyişib.",
+   "context": "Operator müştəriyə yeni faiz şərtlərini izah etməyə başlayır."
+  },
+  {
+   "id": "ov2-018",
+   "group": "pair-bank-9",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Faiz dərəcəsi bu aydan dəyişib?",
+   "context": "Operator müştərinin gördüyü dəyişikliyi doğru başa düşüb-düşmədiyini soruşur."
+  },
+  {
+   "id": "ov2-019",
+   "group": "pair-clinic-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Həkimlə görüşünüz sabah saat onda təyin olunub.",
+   "context": "Klinika operatoru pasiyentə qəbul vaxtını təsdiqləyir."
+  },
+  {
+   "id": "ov2-020",
+   "group": "pair-clinic-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Həkimlə görüşünüz sabah saat onda təyin olunub?",
+   "context": "Operator sistemdə qeydi tapmır və pasiyentdən vaxtın belə olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-021",
+   "group": "pair-clinic-2",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Analiz nəticələriniz artıq hazırdır.",
+   "context": "Operator pasiyentə nəticələri götürə biləcəyini xəbər verir."
+  },
+  {
+   "id": "ov2-022",
+   "group": "pair-clinic-2",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Analiz nəticələriniz artıq hazırdır?",
+   "context": "Operator pasiyentin laboratoriyadan xəbər alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-023",
+   "group": "pair-clinic-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz artıq qeydiyyatdan keçmisiniz.",
+   "context": "Operator pasiyentə təkrar qeydiyyata ehtiyac olmadığını bildirir."
+  },
+  {
+   "id": "ov2-024",
+   "group": "pair-clinic-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz artıq qeydiyyatdan keçmisiniz?",
+   "context": "Operator pasiyentin əvvəllər qeydiyyatdan keçib-keçmədiyini bilmək üçün soruşur."
+  },
+  {
+   "id": "ov2-025",
+   "group": "pair-clinic-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sığorta kartınızı özünüzlə gətirəcəksiniz.",
+   "context": "Operator pasiyentə qəbula nə gətirməli olduğunu xatırladır."
+  },
+  {
+   "id": "ov2-026",
+   "group": "pair-clinic-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sığorta kartınızı özünüzlə gətirəcəksiniz?",
+   "context": "Operator ödəniş üsulunu dəqiqləşdirmək üçün pasiyentdən soruşur."
+  },
+  {
+   "id": "ov2-027",
+   "group": "pair-clinic-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Qəbulunuz cümə gününə keçirilib.",
+   "context": "Operator pasiyentə qəbulun başqa günə köçürüldüyünü xəbər verir."
+  },
+  {
+   "id": "ov2-028",
+   "group": "pair-clinic-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Qəbulunuz cümə gününə keçirilib?",
+   "context": "Operator pasiyentin dəyişiklik barədə mesaj alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-029",
+   "group": "pair-clinic-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Həkim resepti elektron poçtunuza göndərib.",
+   "context": "Operator pasiyentə reseptin poçta göndərildiyini bildirir."
+  },
+  {
+   "id": "ov2-030",
+   "group": "pair-clinic-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Həkim resepti elektron poçtunuza göndərib?",
+   "context": "Operator pasiyentin resepti alıb-almadığını yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-031",
+   "group": "pair-clinic-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Analizə ac qarına gəlməlisiniz.",
+   "context": "Operator pasiyentə qan analizi üçün hazırlıq qaydasını izah edir."
+  },
+  {
+   "id": "ov2-032",
+   "group": "pair-clinic-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Analizə ac qarına gəlməlisiniz?",
+   "context": "Operator pasiyentin həkimdən belə tapşırıq alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-033",
+   "group": "pair-clinic-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Uşaq həkimi bu gün işləyir.",
+   "context": "Operator valideynə pediatrın bu gün qəbul etdiyini bildirir."
+  },
+  {
+   "id": "ov2-034",
+   "group": "pair-clinic-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Uşaq həkimi bu gün işləyir?",
+   "context": "Operator valideynin qrafikdən xəbəri olub-olmadığını səmimi şəkildə soruşur."
+  },
+  {
+   "id": "ov2-035",
+   "group": "pair-delivery-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizin bağlamanız artıq yoldadır.",
+   "context": "Operator müştəriyə bağlamanın göndərildiyini sevindirici tonla xəbər verir."
+  },
+  {
+   "id": "ov2-036",
+   "group": "pair-delivery-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizin bağlamanız artıq yoldadır?",
+   "context": "Operator müştərinin izləmə səhifəsində bunu görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-037",
+   "group": "pair-delivery-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kuryer sizə artıq zəng edib.",
+   "context": "Operator sistemdəki qeydə görə müştəriyə kuryerin zəng etdiyini bildirir."
+  },
+  {
+   "id": "ov2-038",
+   "group": "pair-delivery-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kuryer sizə artıq zəng edib?",
+   "context": "Operator müştəridən kuryerin onunla əlaqə saxlayıb-saxlamadığını soruşur."
+  },
+  {
+   "id": "ov2-039",
+   "group": "pair-delivery-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifarişiniz bu axşam çatdırılacaq.",
+   "context": "Operator müştəriyə çatdırılma vaxtını təsdiqləyir."
+  },
+  {
+   "id": "ov2-040",
+   "group": "pair-delivery-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifarişiniz bu axşam çatdırılacaq?",
+   "context": "Operator müştərinin aldığı bildirişdə belə yazılıb-yazılmadığını soruşur."
+  },
+  {
+   "id": "ov2-041",
+   "group": "pair-delivery-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ünvanınız Nizami küçəsi, on beş nömrəli evdir.",
+   "context": "Operator sistemdəki çatdırılma ünvanını müştəriyə oxuyur."
+  },
+  {
+   "id": "ov2-042",
+   "group": "pair-delivery-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ünvanınız Nizami küçəsi, on beş nömrəli evdir?",
+   "context": "Operator ünvanın doğru olub-olmadığını müştəridən soruşaraq dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-043",
+   "group": "pair-delivery-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bağlama qonşunuza təhvil verilib.",
+   "context": "Operator müştəriyə kuryerin bağlamanı qonşuya verdiyini izah edir."
+  },
+  {
+   "id": "ov2-044",
+   "group": "pair-delivery-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bağlama qonşunuza təhvil verilib?",
+   "context": "Operator müştərinin qonşudan bağlamanı alıb-almadığını öyrənmək üçün soruşur."
+  },
+  {
+   "id": "ov2-045",
+   "group": "pair-delivery-6",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Bu sifariş üçün çatdırılma pulsuzdur.",
+   "context": "Operator müştəriyə əlavə ödəniş olmayacağını bildirir."
+  },
+  {
+   "id": "ov2-046",
+   "group": "pair-delivery-6",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Bu sifariş üçün çatdırılma pulsuzdur?",
+   "context": "Operator müştərinin saytda belə bir şərt görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-047",
+   "group": "pair-delivery-7",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Ödənişi kuryerə qapıda nağd edəcəksiniz.",
+   "context": "Operator müştəriyə seçdiyi ödəniş üsulunu xatırladır."
+  },
+  {
+   "id": "ov2-048",
+   "group": "pair-delivery-7",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Ödənişi kuryerə qapıda nağd edəcəksiniz?",
+   "context": "Operator ödəniş üsulunu qeyd etmək üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-049",
+   "group": "pair-delivery-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifariş nömrəniz sizə mesajla göndərilib.",
+   "context": "Operator müştəriyə nömrəni mesajlarında tapa biləcəyini deyir."
+  },
+  {
+   "id": "ov2-050",
+   "group": "pair-delivery-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifariş nömrəniz sizə mesajla göndərilib?",
+   "context": "Operator müştərinin mesajı alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-051",
+   "group": "pair-telecom-1",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Mobil internet paketiniz artıq bitib.",
+   "context": "Operator müştəriyə internetin niyə işləmədiyini izah edir."
+  },
+  {
+   "id": "ov2-052",
+   "group": "pair-telecom-1",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Mobil internet paketiniz artıq bitib?",
+   "context": "Operator müştərinin paket bitməsi barədə bildiriş alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-053",
+   "group": "pair-telecom-2",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Balansınızda beş manat qalıb.",
+   "context": "Operator müştəriyə cari balansı bildirir."
+  },
+  {
+   "id": "ov2-054",
+   "group": "pair-telecom-2",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Balansınızda beş manat qalıb?",
+   "context": "Operator müştərinin özünün yoxladığı balansı dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-055",
+   "group": "pair-telecom-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Yeni tarif ayın birindən qüvvəyə minəcək.",
+   "context": "Operator müştəriyə tarif dəyişikliyinin başlama tarixini bildirir."
+  },
+  {
+   "id": "ov2-056",
+   "group": "pair-telecom-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Yeni tarif ayın birindən qüvvəyə minəcək?",
+   "context": "Operator müştərinin ona belə məlumat verilib-verilmədiyini soruşur."
+  },
+  {
+   "id": "ov2-057",
+   "group": "pair-telecom-4",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Nömrə sizin adınıza qeydiyyatdadır.",
+   "context": "Operator yoxlamadan sonra müştəriyə nömrənin onun adına olduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-058",
+   "group": "pair-telecom-4",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Nömrə sizin adınıza qeydiyyatdadır?",
+   "context": "Operator əməliyyatdan əvvəl nömrənin kimin adına olduğunu müştəridən soruşur."
+  },
+  {
+   "id": "ov2-059",
+   "group": "pair-telecom-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Modemi artıq yenidən işə salmısınız.",
+   "context": "Operator sistemdə modemin yenidən qoşulduğunu görüb müştəriyə bildirir."
+  },
+  {
+   "id": "ov2-060",
+   "group": "pair-telecom-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Modemi artıq yenidən işə salmısınız?",
+   "context": "Operator texniki yoxlamadan əvvəl müştəridən modemi söndürüb yandırıb-yandırmadığını soruşur."
+  },
+  {
+   "id": "ov2-061",
+   "group": "pair-telecom-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ev internetiniz bu gün kəsilib.",
+   "context": "Operator müştəriyə xəttdə nasazlıq olduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-062",
+   "group": "pair-telecom-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ev internetiniz bu gün kəsilib?",
+   "context": "Operator problemin nə vaxt başladığını öyrənmək üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-063",
+   "group": "pair-telecom-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Usta sabah səhər gələ bilər.",
+   "context": "Operator müştəriyə ustanın mümkün gəliş vaxtını bildirir."
+  },
+  {
+   "id": "ov2-064",
+   "group": "pair-telecom-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Usta sabah səhər gələ bilər?",
+   "context": "Operator müştəridən bu vaxtın ona uyğun olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-065",
+   "group": "pair-telecom-8",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Rouminq xidməti nömrənizdə aktivləşdirilib.",
+   "context": "Operator səfərə çıxan müştəriyə rouminqin qoşulduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-066",
+   "group": "pair-telecom-8",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Rouminq xidməti nömrənizdə aktivləşdirilib?",
+   "context": "Operator müştərinin xidməti özü qoşub-qoşmadığını soruşur."
+  },
+  {
+   "id": "ov2-067",
+   "group": "pair-address-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Görüş on yeddi martda olacaq.",
+   "context": "Operator müştəriyə görüş tarixini təsdiqləyir."
+  },
+  {
+   "id": "ov2-068",
+   "group": "pair-address-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Görüş on yeddi martda olacaq?",
+   "context": "Operator müştərinin xatırladığı tarixin doğru olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-069",
+   "group": "pair-address-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Yeni ünvanınız Yasamal rayonundadır.",
+   "context": "Operator sistemdə yenilənmiş ünvanı müştəriyə oxuyur."
+  },
+  {
+   "id": "ov2-070",
+   "group": "pair-address-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Yeni ünvanınız Yasamal rayonundadır?",
+   "context": "Operator rayonu dəqiqləşdirmək üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-071",
+   "group": "pair-address-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Müqaviləniz otuz birinci dekabrda bitir.",
+   "context": "Operator müştəriyə müqavilənin bitmə tarixini xəbər verir."
+  },
+  {
+   "id": "ov2-072",
+   "group": "pair-address-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Müqaviləniz otuz birinci dekabrda bitir?",
+   "context": "Operator müştərinin sənədində bu tarixin yazılıb-yazılmadığını soruşur."
+  },
+  {
+   "id": "ov2-073",
+   "group": "pair-address-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizin poçt indeksiniz dəyişib.",
+   "context": "Operator müştəriyə ünvanındakı indeksin yeniləndiyini bildirir."
+  },
+  {
+   "id": "ov2-074",
+   "group": "pair-address-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizin poçt indeksiniz dəyişib?",
+   "context": "Operator ünvanı yeniləməzdən əvvəl müştəridən indeksin dəyişib-dəyişmədiyini soruşur."
+  },
+  {
+   "id": "ov2-075",
+   "group": "pair-address-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu ünvanda üç ildir yaşayırsınız.",
+   "context": "Operator müştərinin anketindəki məlumatı ona oxuyur."
+  },
+  {
+   "id": "ov2-076",
+   "group": "pair-address-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu ünvanda üç ildir yaşayırsınız?",
+   "context": "Operator anketi doldurarkən müştəridən yaşayış müddətini soruşur."
+  },
+  {
+   "id": "ov2-077",
+   "group": "pair-address-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Doğum tarixiniz on iki may min doqquz yüz səksən beşdir.",
+   "context": "Operator sistemdəki doğum tarixini müştəriyə oxuyur."
+  },
+  {
+   "id": "ov2-078",
+   "group": "pair-address-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Doğum tarixiniz on iki may min doqquz yüz səksən beşdir?",
+   "context": "Operator şəxsiyyəti təsdiqləmək üçün müştəridən doğum tarixini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-079",
+   "group": "pair-address-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ofisimiz şənbə günü də açıqdır.",
+   "context": "Operator müştəriyə həftəsonu da gələ biləcəyini bildirir."
+  },
+  {
+   "id": "ov2-080",
+   "group": "pair-address-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ofisimiz şənbə günü də açıqdır?",
+   "context": "Operator müştərinin saytda iş saatlarını görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-081",
+   "group": "pair-address-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Mənzilinizin nömrəsi qırx ikidir.",
+   "context": "Operator kuryer üçün qeyd olunan mənzil nömrəsini müştəriyə oxuyur."
+  },
+  {
+   "id": "ov2-082",
+   "group": "pair-address-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Mənzilinizin nömrəsi qırx ikidir?",
+   "context": "Operator mənzil nömrəsini düzgün eşidib-eşitmədiyini müştəridən soruşur."
+  },
+  {
+   "id": "ov2-083",
+   "group": "pair-retail-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu məhsul hazırda endirimdədir.",
+   "context": "Operator müştəriyə məhsulun ucuzlaşdığını xəbər verir."
+  },
+  {
+   "id": "ov2-084",
+   "group": "pair-retail-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu məhsul hazırda endirimdədir?",
+   "context": "Operator müştərinin endirim barədə reklam görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-085",
+   "group": "pair-retail-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Malı on dörd gün ərzində qaytara bilərsiniz.",
+   "context": "Operator müştəriyə qaytarma qaydasını izah edir."
+  },
+  {
+   "id": "ov2-086",
+   "group": "pair-retail-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Malı on dörd gün ərzində qaytara bilərsiniz?",
+   "context": "Operator müştərinin satıcıdan belə məlumat alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-087",
+   "group": "pair-retail-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Alış qəbzi sizdə qalıb.",
+   "context": "Operator müştəriyə qəbzin ona verildiyini xatırladır."
+  },
+  {
+   "id": "ov2-088",
+   "group": "pair-retail-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Alış qəbzi sizdə qalıb?",
+   "context": "Operator qaytarma üçün müştəridən qəbzin ondа olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-089",
+   "group": "pair-retail-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifariş etdiyiniz ölçü sizə uyğun gəlmədi.",
+   "context": "Operator müştərinin şikayətini təkrarlayaraq vəziyyəti xülasə edir."
+  },
+  {
+   "id": "ov2-090",
+   "group": "pair-retail-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifariş etdiyiniz ölçü sizə uyğun gəlmədi?",
+   "context": "Operator müştərinin qaytarma səbəbini öyrənmək üçün soruşur."
+  },
+  {
+   "id": "ov2-091",
+   "group": "pair-retail-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bonus kartınızda xal toplanıb.",
+   "context": "Operator müştəriyə xallardan istifadə edə biləcəyini bildirir."
+  },
+  {
+   "id": "ov2-092",
+   "group": "pair-retail-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bonus kartınızda xal toplanıb?",
+   "context": "Operator müştərinin xallarını yoxlayıb-yoxlamadığını soruşur."
+  },
+  {
+   "id": "ov2-093",
+   "group": "pair-retail-6",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Bu model hazırda anbarda var.",
+   "context": "Operator müştəriyə məhsulun mövcud olduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-094",
+   "group": "pair-retail-6",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Bu model hazırda anbarda var?",
+   "context": "Operator müştərinin saytda mövcudluq barədə qeyd görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-095",
+   "group": "pair-retail-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizə hədiyyə qablaşdırması da lazımdır.",
+   "context": "Operator müştərinin əvvəl dediyini xatırlayıb sifarişə qablaşdırmanı əlavə etdiyini bildirir."
+  },
+  {
+   "id": "ov2-096",
+   "group": "pair-retail-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizə hədiyyə qablaşdırması da lazımdır?",
+   "context": "Operator sifarişi tamamlamazdan əvvəl müştəridən qablaşdırma istəyib-istəmədiyini soruşur."
+  },
+  {
+   "id": "ov2-097",
+   "group": "pair-retail-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu cihazın zəmanət müddəti iki ildir.",
+   "context": "Operator müştəriyə zəmanət şərtlərini izah edir."
+  },
+  {
+   "id": "ov2-098",
+   "group": "pair-retail-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu cihazın zəmanət müddəti iki ildir?",
+   "context": "Operator müştərinin zəmanət talonunda nə yazıldığını dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-099",
+   "group": "pair-life-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz bizə dünən də zəng etmisiniz.",
+   "context": "Operator zəng tarixçəsinə baxıb müştəriyə əvvəlki müraciəti xatırladır."
+  },
+  {
+   "id": "ov2-100",
+   "group": "pair-life-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz bizə dünən də zəng etmisiniz?",
+   "context": "Operator müştərinin əvvəl müraciət edib-etmədiyini öyrənmək üçün soruşur."
+  },
+  {
+   "id": "ov2-101",
+   "group": "pair-life-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Səsim sizə yaxşı gəlir.",
+   "context": "Operator müştərinin dediyini təkrarlayaraq əlaqənin qaydasında olduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-102",
+   "group": "pair-life-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Səsim sizə yaxşı gəlir?",
+   "context": "Operator xəttdə səs-küy olduğu üçün müştəridən onu eşidib-eşitmədiyini soruşur."
+  },
+  {
+   "id": "ov2-103",
+   "group": "pair-life-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Verdiyim məlumatlar sizə aydındır.",
+   "context": "Operator müştərinin razılığından sonra söhbəti yekunlaşdıraraq bunu qeyd edir."
+  },
+  {
+   "id": "ov2-104",
+   "group": "pair-life-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Verdiyim məlumatlar sizə aydındır?",
+   "context": "Operator uzun izahdan sonra müştərinin hər şeyi başa düşüb-düşmədiyini soruşur."
+  },
+  {
+   "id": "ov2-105",
+   "group": "pair-life-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu nömrədən sizinlə əlaqə saxlaya bilərik.",
+   "context": "Operator müştərinin icazəsini qeyd edib bunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-106",
+   "group": "pair-life-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu nömrədən sizinlə əlaqə saxlaya bilərik?",
+   "context": "Operator müştəridən bu nömrəyə zəng etməyə icazə olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-107",
+   "group": "pair-life-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizə bir saatdan sonra yenidən zəng edəcəyik.",
+   "context": "Operator müştəriyə geri zəng vaxtını bildirir."
+  },
+  {
+   "id": "ov2-108",
+   "group": "pair-life-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizə bir saatdan sonra yenidən zəng edəcəyik?",
+   "context": "Operator müştəridən bu vaxtın ona uyğun olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-109",
+   "group": "pair-life-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Hesabınızda hər şey qaydasındadır.",
+   "context": "Operator yoxlamadan sonra müştərini sakitləşdirir."
+  },
+  {
+   "id": "ov2-110",
+   "group": "pair-life-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Hesabınızda hər şey qaydasındadır?",
+   "context": "Operator müştərinin başqa problem görüb-görmədiyini soruşur."
+  },
+  {
+   "id": "ov2-111",
+   "group": "pair-life-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Göndərdiyimiz mesajı artıq almısınız.",
+   "context": "Operator sistemdə çatdırılma təsdiqini görüb müştəriyə bildirir."
+  },
+  {
+   "id": "ov2-112",
+   "group": "pair-life-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Göndərdiyimiz mesajı artıq almısınız?",
+   "context": "Operator müştərinin mesajı alıb-almadığını soruşur."
+  },
+  {
+   "id": "ov2-113",
+   "group": "pair-life-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "İndi danışmaq üçün sizə rahatdır.",
+   "context": "Operator müştərinin razılığını təkrarlayıb söhbətə keçir."
+  },
+  {
+   "id": "ov2-114",
+   "group": "pair-life-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "İndi danışmaq üçün sizə rahatdır?",
+   "context": "Operator zəngin əvvəlində müştərinin danışmağa vaxtı olub-olmadığını nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-115",
+   "group": "pair-life-9",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Sifarişlə bağlı başqa sualınız qalmayıb.",
+   "context": "Operator müştərinin cavabından sonra söhbəti yekunlaşdırır."
+  },
+  {
+   "id": "ov2-116",
+   "group": "pair-life-9",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Sifarişlə bağlı başqa sualınız qalmayıb?",
+   "context": "Operator zəngi bitirməzdən əvvəl müştərinin başqa sualı olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-117",
+   "group": "pair-life-10",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ünvanı sistemdə düzgün yazmışam.",
+   "context": "Operator yoxladıqdan sonra müştəriyə ünvanın səhvsiz qeyd olunduğunu bildirir."
+  },
+  {
+   "id": "ov2-118",
+   "group": "pair-life-10",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ünvanı sistemdə düzgün yazmışam?",
+   "context": "Operator ünvanı oxuyub müştəridən onu düzgün qeyd edib-etmədiyini soruşur."
+  },
+  {
+   "id": "ov2-119",
+   "group": "pair-life-11",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sizi bir dəqiqəlik gözləməyə qoymalıyam.",
+   "context": "Operator müştəriyə məlumatı yoxlamaq üçün xətti qısa müddətə gözlətəcəyini bildirir."
+  },
+  {
+   "id": "ov2-120",
+   "group": "pair-life-11",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sizi bir dəqiqəlik gözləməyə qoymalıyam?",
+   "context": "Operator müştəridən xətti gözlətməyə icazə verib-vermədiyini nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-121",
+   "group": "pair-life-12",
+   "type": "DECL",
+   "split": "train",
+   "text": "Mobil nömrəniz sistemdə yenilənib.",
+   "context": "Operator müştəriyə yeni nömrənin qeyd olunduğunu təsdiqləyir."
+  },
+  {
+   "id": "ov2-122",
+   "group": "pair-life-12",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Mobil nömrəniz sistemdə yenilənib?",
+   "context": "Operator müştərinin nömrəni əvvəlcədən dəyişib-dəyişmədiyini soruşur."
+  },
+  {
+   "id": "ov2-123",
+   "group": "pair2-bank-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kartınız dünən axşam bankomat tərəfindən saxlanılıb.",
+   "context": "Operator yoxlamadan sonra müştəriyə kartın bankomatda qaldığını sakit tonla bildirir."
+  },
+  {
+   "id": "ov2-124",
+   "group": "pair2-bank-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kartınız dünən axşam bankomat tərəfindən saxlanılıb?",
+   "context": "Operator müştəridən kartın bankomatda qalıb-qalmadığını dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-125",
+   "group": "pair2-bank-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ödənişiniz hələ hesabınıza köçürülməyib.",
+   "context": "Operator sistemə baxıb pulun hələ daxil olmadığını təəssüflə bildirir."
+  },
+  {
+   "id": "ov2-126",
+   "group": "pair2-bank-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ödənişiniz hələ hesabınıza köçürülməyib?",
+   "context": "Operator müştərinin şikayətini başa düşmək üçün pulun gəlmədiyini təəccüblə soruşur."
+  },
+  {
+   "id": "ov2-127",
+   "group": "pair2-bank-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kredit müraciətinizə sabah saat ondan sonra baxılacaq.",
+   "context": "Operator müştəriyə müraciətin nə vaxt nəzərdən keçiriləcəyini əminliklə bildirir."
+  },
+  {
+   "id": "ov2-128",
+   "group": "pair2-bank-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kredit müraciətinizə sabah saat ondan sonra baxılacaq?",
+   "context": "Operator müştərinin eşitdiyi məlumatı təkrarlayaraq doğru olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-129",
+   "group": "pair2-bank-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz ötən ay iki dəfə gecikmə ilə ödəniş etmisiniz.",
+   "context": "Operator hesab tarixçəsinə baxıb gecikmələri neytral tonla qeyd edir."
+  },
+  {
+   "id": "ov2-130",
+   "group": "pair2-bank-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz ötən ay iki dəfə gecikmə ilə ödəniş etmisiniz?",
+   "context": "Operator sistemdəki qeydi müştəri ilə nəzakətlə yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-131",
+   "group": "pair2-bank-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Yeni kartınızı filiala özünüz gəlib götürmək istəmirsiniz.",
+   "context": "Operator müştərinin seçimini başa düşdüyünü göstərərək nəticəni yekunlaşdırır."
+  },
+  {
+   "id": "ov2-132",
+   "group": "pair2-bank-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Yeni kartınızı filiala özünüz gəlib götürmək istəmirsiniz?",
+   "context": "Operator müştəriyə alternativ variant təklif edərək nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-133",
+   "group": "pair2-bank-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Hesabınızdan üç yüz manatın çıxarılması sizin tərəfinizdən təsdiq edilməyib.",
+   "context": "Operator şübhəli əməliyyatı müştəriyə ciddi tonla bildirir."
+  },
+  {
+   "id": "ov2-134",
+   "group": "pair2-bank-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Hesabınızdan üç yüz manatın çıxarılması sizin tərəfinizdən təsdiq edilməyib?",
+   "context": "Operator əməliyyatı müştərinin etmədiyini dəqiqləşdirmək üçün diqqətlə soruşur."
+  },
+  {
+   "id": "ov2-135",
+   "group": "pair2-bank-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Depozitinizin müddəti gələn ayın on beşində başa çatacaq.",
+   "context": "Operator müştəriyə depozitin bitmə tarixini məlumat kimi deyir."
+  },
+  {
+   "id": "ov2-136",
+   "group": "pair2-bank-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Depozitinizin müddəti gələn ayın on beşində başa çatacaq?",
+   "context": "Operator müştərinin xatırladığı tarixi təsdiqləmək üçün soruşur."
+  },
+  {
+   "id": "ov2-137",
+   "group": "pair2-bank-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bir neçə gündür mobil tətbiqə daxil ola bilmirsiniz.",
+   "context": "Operator müştərinin problemini öz sözləri ilə ümumiləşdirir."
+  },
+  {
+   "id": "ov2-138",
+   "group": "pair2-bank-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bir neçə gündür mobil tətbiqə daxil ola bilmirsiniz?",
+   "context": "Operator problemin nə qədər davam etdiyini aydınlaşdırmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-139",
+   "group": "pair2-bank-9",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Kartınızın son dörd rəqəmini mənə deyə bilərsiniz.",
+   "context": "Operator müştəriyə növbəti addımı nəzakətli xahiş kimi izah edir."
+  },
+  {
+   "id": "ov2-140",
+   "group": "pair2-bank-9",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Kartınızın son dörd rəqəmini mənə deyə bilərsiniz?",
+   "context": "Operator identifikasiya üçün müştəridən nəzakətlə məlumat istəyir."
+  },
+  {
+   "id": "ov2-141",
+   "group": "pair2-clinic-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Həkimlə görüşünüz cümə axşamına keçirilib.",
+   "context": "Operator müştəriyə qəbulun yeni gününü təsdiq kimi bildirir."
+  },
+  {
+   "id": "ov2-142",
+   "group": "pair2-clinic-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Həkimlə görüşünüz cümə axşamına keçirilib?",
+   "context": "Operator müştərinin aldığı mesajın doğruluğunu yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-145",
+   "group": "pair2-clinic-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz qan analizini səhər yeməyindən əvvəl verəcəksiniz.",
+   "context": "Operator müştəriyə hazırlıq qaydasını təlimat kimi izah edir."
+  },
+  {
+   "id": "ov2-146",
+   "group": "pair2-clinic-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz qan analizini səhər yeməyindən əvvəl verəcəksiniz?",
+   "context": "Operator müştərinin qaydanı bildiyinə əmin olmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-147",
+   "group": "pair2-clinic-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sabah saat doqquzda kardioloqun qəbuluna gələ biləcəksiniz.",
+   "context": "Operator boş vaxt tapıb müştəriyə sevinclə bildirir."
+  },
+  {
+   "id": "ov2-148",
+   "group": "pair2-clinic-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sabah saat doqquzda kardioloqun qəbuluna gələ biləcəksiniz?",
+   "context": "Operator vaxt təklif edib müştərinin uyğun olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-149",
+   "group": "pair2-clinic-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Əvvəlki müayinə zamanı allergiyanız qeydə alınmayıb.",
+   "context": "Operator tibbi kartı oxuyub qeydin olmadığını bildirir."
+  },
+  {
+   "id": "ov2-150",
+   "group": "pair2-clinic-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Əvvəlki müayinə zamanı allergiyanız qeydə alınmayıb?",
+   "context": "Operator müştəridən bu barədə həkimə deyib-demədiyini ehtiyatla soruşur."
+  },
+  {
+   "id": "ov2-151",
+   "group": "pair2-clinic-6",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Uşağınızın peyvənd kartı sabah özünüzlə olacaq.",
+   "context": "Operator müştəriyə gətirilməli sənədi xatırladır."
+  },
+  {
+   "id": "ov2-152",
+   "group": "pair2-clinic-6",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Uşağınızın peyvənd kartı sabah özünüzlə olacaq?",
+   "context": "Operator müştərinin sənədi gətirəcəyinə əmin olmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-153",
+   "group": "pair2-clinic-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Resepti elektron poçtunuza göndərməyimizi istəyirsiniz.",
+   "context": "Operator müştərinin xahişini təkrarlayaraq qəbul etdiyini göstərir."
+  },
+  {
+   "id": "ov2-154",
+   "group": "pair2-clinic-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Resepti elektron poçtunuza göndərməyimizi istəyirsiniz?",
+   "context": "Operator müştəriyə resepti göndərmək təklifini nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-155",
+   "group": "pair2-clinic-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Həkim sizə bu dərmanı iki həftə qəbul etməyi tövsiyə edib.",
+   "context": "Operator kartdakı həkim qeydini müştəriyə oxuyur."
+  },
+  {
+   "id": "ov2-156",
+   "group": "pair2-clinic-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Həkim sizə bu dərmanı iki həftə qəbul etməyi tövsiyə edib?",
+   "context": "Operator müştərinin xatırladığı müddəti dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-157",
+   "group": "pair2-clinic-9",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Klinikamıza ilk dəfədir müraciət edirsiniz.",
+   "context": "Operator müştərinin qeydiyyatda olmadığını görüb nəticə çıxarır."
+  },
+  {
+   "id": "ov2-158",
+   "group": "pair2-clinic-9",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Klinikamıza ilk dəfədir müraciət edirsiniz?",
+   "context": "Operator yeni kart açmazdan əvvəl müştəridən mehribanlıqla soruşur."
+  },
+  {
+   "id": "ov2-159",
+   "group": "pair2-delivery-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bağlamanız bu gün günortadan sonra kuryerə təhvil verilib.",
+   "context": "Operator izləmə sistemindəki statusu müştəriyə bildirir."
+  },
+  {
+   "id": "ov2-160",
+   "group": "pair2-delivery-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bağlamanız bu gün günortadan sonra kuryerə təhvil verilib?",
+   "context": "Operator müştərinin aldığı bildirişi təsdiqləmək üçün soruşur."
+  },
+  {
+   "id": "ov2-161",
+   "group": "pair2-delivery-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kuryer sizə əvvəlcədən zəng vurmadan gəlib.",
+   "context": "Operator müştərinin şikayətini anlayışla ümumiləşdirir."
+  },
+  {
+   "id": "ov2-162",
+   "group": "pair2-delivery-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kuryer sizə əvvəlcədən zəng vurmadan gəlib?",
+   "context": "Operator baş verənə təəccüblənərək dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-163",
+   "group": "pair2-delivery-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifarişiniz sabah axşam saat yeddiyə qədər çatdırılacaq.",
+   "context": "Operator müştəriyə çatdırılma vaxtını əminliklə vəd edir."
+  },
+  {
+   "id": "ov2-164",
+   "group": "pair2-delivery-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifarişiniz sabah axşam saat yeddiyə qədər çatdırılacaq?",
+   "context": "Operator müştərinin eşitdiyi vaxtın doğru olub-olmadığını soruşur."
+  },
+  {
+   "id": "ov2-165",
+   "group": "pair2-delivery-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ünvanda heç kim olmadığı üçün bağlama geri qaytarılıb.",
+   "context": "Operator bağlamanın anbara qayıtma səbəbini izah edir."
+  },
+  {
+   "id": "ov2-166",
+   "group": "pair2-delivery-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ünvanda heç kim olmadığı üçün bağlama geri qaytarılıb?",
+   "context": "Operator müştərinin aldığı izahı yenidən soruşaraq yoxlayır."
+  },
+  {
+   "id": "ov2-167",
+   "group": "pair2-delivery-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Çatdırılma haqqını yerində nağd ödəmək istəyirsiniz.",
+   "context": "Operator müştərinin seçdiyi ödəniş üsulunu qeyd edir."
+  },
+  {
+   "id": "ov2-168",
+   "group": "pair2-delivery-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Çatdırılma haqqını yerində nağd ödəmək istəyirsiniz?",
+   "context": "Operator müştəriyə ödəniş üsulunu seçmək üçün soruşur."
+  },
+  {
+   "id": "ov2-169",
+   "group": "pair2-delivery-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Paketin içində sifariş etdiyiniz ikinci məhsul olmayıb.",
+   "context": "Operator müştərinin şikayətini təsdiq edərək qeyd aparır."
+  },
+  {
+   "id": "ov2-170",
+   "group": "pair2-delivery-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Paketin içində sifariş etdiyiniz ikinci məhsul olmayıb?",
+   "context": "Operator nəyin çatışmadığını dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-171",
+   "group": "pair2-delivery-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bağlamanı qonşunuza təhvil verməyimizə razısınız.",
+   "context": "Operator müştərinin razılığını yekun kimi qeyd edir."
+  },
+  {
+   "id": "ov2-172",
+   "group": "pair2-delivery-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bağlamanı qonşunuza təhvil verməyimizə razısınız?",
+   "context": "Operator müştəridən icazə almaq üçün nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-173",
+   "group": "pair2-delivery-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifariş nömrəniz yeddi, səkkiz, iki rəqəmləri ilə başlayır.",
+   "context": "Operator müştəriyə sifariş nömrəsinin əvvəlini oxuyur."
+  },
+  {
+   "id": "ov2-174",
+   "group": "pair2-delivery-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifariş nömrəniz yeddi, səkkiz, iki rəqəmləri ilə başlayır?",
+   "context": "Operator düzgün sifarişi tapdığına əmin olmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-177",
+   "group": "pair2-telecom-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "İnternet xidmətiniz ödəniş edilmədiyi üçün dayandırılıb.",
+   "context": "Operator xidmətin kəsilmə səbəbini sakit izah edir."
+  },
+  {
+   "id": "ov2-178",
+   "group": "pair2-telecom-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "İnternet xidmətiniz ödəniş edilmədiyi üçün dayandırılıb?",
+   "context": "Operator müştərinin aldığı bildirişin məzmununu dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-179",
+   "group": "pair2-telecom-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz hələlik yeni tarif paketinə keçmək istəmirsiniz.",
+   "context": "Operator müştərinin imtinasını hörmətlə qəbul edir."
+  },
+  {
+   "id": "ov2-180",
+   "group": "pair2-telecom-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz hələlik yeni tarif paketinə keçmək istəmirsiniz?",
+   "context": "Operator təklifi son dəfə xatırladaraq nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-181",
+   "group": "pair2-telecom-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ötən həftə evinizə modem quraşdırılmayıb.",
+   "context": "Operator sistemdə quraşdırma qeydinin olmadığını bildirir."
+  },
+  {
+   "id": "ov2-182",
+   "group": "pair2-telecom-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ötən həftə evinizə modem quraşdırılmayıb?",
+   "context": "Operator müştərinin dediyinə təəccüblənib yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-183",
+   "group": "pair2-telecom-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Usta sabah səhər saat on birdə evinizə gələcək.",
+   "context": "Operator müştəriyə ustanın gəliş vaxtını təsdiq edir."
+  },
+  {
+   "id": "ov2-184",
+   "group": "pair2-telecom-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Usta sabah səhər saat on birdə evinizə gələcək?",
+   "context": "Operator müştərinin razılaşdığı vaxtı yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-185",
+   "group": "pair2-telecom-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Hazırda balansınızda iyirmi manat qalıb.",
+   "context": "Operator müştəriyə balans məlumatını neytral tonla oxuyur."
+  },
+  {
+   "id": "ov2-186",
+   "group": "pair2-telecom-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Hazırda balansınızda iyirmi manat qalıb?",
+   "context": "Operator müştərinin gördüyü məbləği dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-187",
+   "group": "pair2-telecom-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Xaricə getməzdən əvvəl rouminq xidmətini aktivləşdirmisiniz.",
+   "context": "Operator sistemdə xidmətin aktiv olduğunu görüb müştəriyə bildirir."
+  },
+  {
+   "id": "ov2-188",
+   "group": "pair2-telecom-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Xaricə getməzdən əvvəl rouminq xidmətini aktivləşdirmisiniz?",
+   "context": "Operator əlaqə probleminin səbəbini tapmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-189",
+   "group": "pair2-telecom-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Nömrənizi başqa operatora köçürmək fikrindəsiniz.",
+   "context": "Operator müştərinin niyyətini təəssüflə yekunlaşdırır."
+  },
+  {
+   "id": "ov2-190",
+   "group": "pair2-telecom-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Nömrənizi başqa operatora köçürmək fikrindəsiniz?",
+   "context": "Operator müştərini saxlamaq üçün ehtiyatla soruşur."
+  },
+  {
+   "id": "ov2-191",
+   "group": "pair2-telecom-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ev telefonunuz da eyni hesaba bağlıdır.",
+   "context": "Operator müştəriyə hesab strukturunu izah edir."
+  },
+  {
+   "id": "ov2-192",
+   "group": "pair2-telecom-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ev telefonunuz da eyni hesaba bağlıdır?",
+   "context": "Operator ödəniş məlumatını dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-193",
+   "group": "pair2-telecom-9",
+   "type": "DECL",
+   "split": "train",
+   "text": "Problem dünən axşamdan, işıqlar sönəndən sonra başlayıb.",
+   "context": "Operator müştərinin danışdıqlarını qeydə alaraq təkrarlayır."
+  },
+  {
+   "id": "ov2-194",
+   "group": "pair2-telecom-9",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Problem dünən axşamdan, işıqlar sönəndən sonra başlayıb?",
+   "context": "Operator nasazlığın səbəbini anlamaq üçün dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-195",
+   "group": "pair2-address-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Yeni ünvanınız Nərimanov rayonu, Təbriz küçəsi, otuz iki nömrəli evdir.",
+   "context": "Operator müştərinin ünvanını yazdıqdan sonra təsdiq üçün oxuyur."
+  },
+  {
+   "id": "ov2-196",
+   "group": "pair2-address-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Yeni ünvanınız Nərimanov rayonu, Təbriz küçəsi, otuz iki nömrəli evdir?",
+   "context": "Operator ünvanı düzgün yazdığına əmin olmaq üçün soruşur."
+  },
+  {
+   "id": "ov2-197",
+   "group": "pair2-address-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz keçən ay mənzilinizi dəyişmisiniz.",
+   "context": "Operator köhnə ünvanın etibarsız olduğunu başa düşüb nəticə çıxarır."
+  },
+  {
+   "id": "ov2-198",
+   "group": "pair2-address-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz keçən ay mənzilinizi dəyişmisiniz?",
+   "context": "Operator ünvan uyğunsuzluğunun səbəbini öyrənmək üçün soruşur."
+  },
+  {
+   "id": "ov2-199",
+   "group": "pair2-address-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Müqaviləniz iki min iyirmi beşinci ilin martında bitir.",
+   "context": "Operator müqavilənin bitmə tarixini müştəriyə xatırladır."
+  },
+  {
+   "id": "ov2-200",
+   "group": "pair2-address-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Müqaviləniz iki min iyirmi beşinci ilin martında bitir?",
+   "context": "Operator müştərinin dediyi tarixi yoxlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-201",
+   "group": "pair2-address-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Görüşünüz on yeddi aprel tarixinə təyin olunub.",
+   "context": "Operator müştəriyə görüş tarixini rəsmi şəkildə bildirir."
+  },
+  {
+   "id": "ov2-202",
+   "group": "pair2-address-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Görüşünüz on yeddi aprel tarixinə təyin olunub?",
+   "context": "Operator müştərinin xatırladığı tarixi təsdiqləmək üçün soruşur."
+  },
+  {
+   "id": "ov2-203",
+   "group": "pair2-address-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bina nömrəsində heç bir hərf yoxdur.",
+   "context": "Operator ünvanı dəqiqləşdirdikdən sonra nəticəni bildirir."
+  },
+  {
+   "id": "ov2-204",
+   "group": "pair2-address-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bina nömrəsində heç bir hərf yoxdur?",
+   "context": "Operator kuryerin binanı tapa bilməsi üçün ehtiyatla soruşur."
+  },
+  {
+   "id": "ov2-205",
+   "group": "pair2-address-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Doğum tarixiniz min doqquz yüz səksən səkkizinci il, on iki maydır.",
+   "context": "Operator müştərinin şəxsiyyətini yoxlamaq üçün sistemdəki tarixi oxuyur."
+  },
+  {
+   "id": "ov2-206",
+   "group": "pair2-address-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Doğum tarixiniz min doqquz yüz səksən səkkizinci il, on iki maydır?",
+   "context": "Operator identifikasiya zamanı tarixi müştəri ilə təsdiqləyir."
+  },
+  {
+   "id": "ov2-207",
+   "group": "pair2-address-7",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Köçəndən sonra poçt indeksiniz dəyişməyib.",
+   "context": "Operator ünvan bazasına baxıb indeksin eyni qaldığını bildirir."
+  },
+  {
+   "id": "ov2-208",
+   "group": "pair2-address-7",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Köçəndən sonra poçt indeksiniz dəyişməyib?",
+   "context": "Operator formanı doldurarkən müştəridən dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-209",
+   "group": "pair2-address-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Novruz bayramı günlərində ofisimiz işləməyəcək.",
+   "context": "Operator müştəriyə bayram iş qrafikini məlumat kimi deyir."
+  },
+  {
+   "id": "ov2-210",
+   "group": "pair2-address-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Novruz bayramı günlərində ofisimiz işləməyəcək?",
+   "context": "Operator müştərinin eşitdiyi xəbəri təkrarlayaraq təəccüblə soruşur."
+  },
+  {
+   "id": "ov2-211",
+   "group": "pair2-retail-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Aldığınız ayaqqabının ölçüsü sizə uyğun gəlmədi.",
+   "context": "Operator müştərinin qaytarma səbəbini anlayışla qeyd edir."
+  },
+  {
+   "id": "ov2-212",
+   "group": "pair2-retail-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Aldığınız ayaqqabının ölçüsü sizə uyğun gəlmədi?",
+   "context": "Operator qaytarma səbəbini dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-213",
+   "group": "pair2-retail-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Məhsulu on dörd gün ərzində qəbzlə geri qaytara bilərsiniz.",
+   "context": "Operator müştəriyə qaytarma qaydasını izah edir."
+  },
+  {
+   "id": "ov2-214",
+   "group": "pair2-retail-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Məhsulu on dörd gün ərzində qəbzlə geri qaytara bilərsiniz?",
+   "context": "Operator müştərinin qaydanı düzgün başa düşdüyünü yoxlamaq üçün təkrar soruşur."
+  },
+  {
+   "id": "ov2-215",
+   "group": "pair2-retail-3",
+   "type": "DECL",
+   "split": "train",
+   "text": "Endirim kartınızda heç bir bonus qalmayıb.",
+   "context": "Operator bonus balansını yoxlayıb müştəriyə təəssüflə bildirir."
+  },
+  {
+   "id": "ov2-216",
+   "group": "pair2-retail-3",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Endirim kartınızda heç bir bonus qalmayıb?",
+   "context": "Operator müştərinin dediyinə təəccüblənib dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-217",
+   "group": "pair2-retail-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu model gələn aydan etibarən artıq satışda olmayacaq.",
+   "context": "Operator müştəriyə modelin satışdan çıxarılacağını xəbər verir."
+  },
+  {
+   "id": "ov2-218",
+   "group": "pair2-retail-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu model gələn aydan etibarən artıq satışda olmayacaq?",
+   "context": "Operator müştərinin eşitdiyi məlumatı təkrarlayaraq soruşur."
+  },
+  {
+   "id": "ov2-219",
+   "group": "pair2-retail-5",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Paltaryuyan maşınınıza iki illik zəmanət verilib.",
+   "context": "Operator zəmanət sənədinə baxıb müştəriyə bildirir."
+  },
+  {
+   "id": "ov2-220",
+   "group": "pair2-retail-5",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Paltaryuyan maşınınıza iki illik zəmanət verilib?",
+   "context": "Operator müştəridən zəmanət müddətini dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-221",
+   "group": "pair2-retail-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Sifarişi mağazadan özünüz götürəcəksiniz.",
+   "context": "Operator müştərinin seçdiyi çatdırılma üsulunu təsdiq edir."
+  },
+  {
+   "id": "ov2-222",
+   "group": "pair2-retail-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Sifarişi mağazadan özünüz götürəcəksiniz?",
+   "context": "Operator çatdırılma üsulunu seçmək üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-223",
+   "group": "pair2-retail-7",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Alış qəbzini təsadüfən itirmisiniz.",
+   "context": "Operator müştərinin vəziyyətini anlayışla yekunlaşdırır."
+  },
+  {
+   "id": "ov2-224",
+   "group": "pair2-retail-7",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Alış qəbzini təsadüfən itirmisiniz?",
+   "context": "Operator qaytarma imkanını yoxlamaq üçün ehtiyatla soruşur."
+  },
+  {
+   "id": "ov2-225",
+   "group": "pair2-retail-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Kassada sizdən artıq məbləğ tutulub.",
+   "context": "Operator əməliyyatı yoxlayıb səhvi etiraf edir."
+  },
+  {
+   "id": "ov2-226",
+   "group": "pair2-retail-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Kassada sizdən artıq məbləğ tutulub?",
+   "context": "Operator müştərinin şikayətini dəqiqləşdirmək üçün soruşur."
+  },
+  {
+   "id": "ov2-227",
+   "group": "pair2-everyday-1",
+   "type": "DECL",
+   "split": "train",
+   "text": "Siz bu sualı artıq dünən bizə ünvanlamısınız.",
+   "context": "Operator müraciət tarixçəsini görüb müştəriyə nəzakətlə xatırladır."
+  },
+  {
+   "id": "ov2-228",
+   "group": "pair2-everyday-1",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Siz bu sualı artıq dünən bizə ünvanlamısınız?",
+   "context": "Operator əvvəlki müraciəti tapmaq üçün müştəridən soruşur."
+  },
+  {
+   "id": "ov2-229",
+   "group": "pair2-everyday-2",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu zəng xidmət keyfiyyətinə nəzarət məqsədilə yazılır.",
+   "context": "Operator söhbətin əvvəlində müştəriyə rəsmi xəbərdarlıq edir."
+  },
+  {
+   "id": "ov2-230",
+   "group": "pair2-everyday-2",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu zəng xidmət keyfiyyətinə nəzarət məqsədilə yazılır?",
+   "context": "Operator müştərinin sualını təkrarlayaraq dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-231",
+   "group": "pair2-everyday-3",
+   "type": "DECL",
+   "split": "validation",
+   "text": "Həmkarım vəd etdiyi kimi sizə geri zəng etməyib.",
+   "context": "Operator müştərinin narazılığını təsdiq edib üzr istəməyə hazırlaşır."
+  },
+  {
+   "id": "ov2-232",
+   "group": "pair2-everyday-3",
+   "type": "Q_YN",
+   "split": "validation",
+   "text": "Həmkarım vəd etdiyi kimi sizə geri zəng etməyib?",
+   "context": "Operator baş verənə təəccüblənərək müştəridən soruşur."
+  },
+  {
+   "id": "ov2-233",
+   "group": "pair2-everyday-4",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bir neçə dəqiqə xətdə gözləmək sizin üçün çətin olmayacaq.",
+   "context": "Operator müştərinin razılığını alıb yumşaq tonla deyir."
+  },
+  {
+   "id": "ov2-234",
+   "group": "pair2-everyday-4",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bir neçə dəqiqə xətdə gözləmək sizin üçün çətin olmayacaq?",
+   "context": "Operator müştəridən gözləməyə icazə istəyərək nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-235",
+   "group": "pair2-everyday-5",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bu gün güclü yağışa görə bütün çatdırılmalar gecikəcək.",
+   "context": "Operator müştəriyə gecikmə barədə əvvəlcədən xəbərdarlıq edir."
+  },
+  {
+   "id": "ov2-236",
+   "group": "pair2-everyday-5",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bu gün güclü yağışa görə bütün çatdırılmalar gecikəcək?",
+   "context": "Operator müştərinin eşitdiyi xəbəri təkrarlayaraq soruşur."
+  },
+  {
+   "id": "ov2-237",
+   "group": "pair2-everyday-6",
+   "type": "DECL",
+   "split": "train",
+   "text": "Şikayətinizi yazılı formada göndərməyiniz lazımdır.",
+   "context": "Operator müştəriyə növbəti addımı izah edir."
+  },
+  {
+   "id": "ov2-238",
+   "group": "pair2-everyday-6",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Şikayətinizi yazılı formada göndərməyiniz lazımdır?",
+   "context": "Operator müştərinin başqa yerdən aldığı tələbi dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-239",
+   "group": "pair2-everyday-7",
+   "type": "DECL",
+   "split": "train",
+   "text": "Ehtiyac olsa, sizi bu nömrədən yenidən narahat etmək olar.",
+   "context": "Operator müştərinin verdiyi icazəni qeyd edir."
+  },
+  {
+   "id": "ov2-240",
+   "group": "pair2-everyday-7",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Ehtiyac olsa, sizi bu nömrədən yenidən narahat etmək olar?",
+   "context": "Operator söhbətin sonunda müştəridən nəzakətlə icazə istəyir."
+  },
+  {
+   "id": "ov2-241",
+   "group": "pair2-everyday-8",
+   "type": "DECL",
+   "split": "train",
+   "text": "Bütün məlumatlarınız sistemdə düzgün qeyd edilib.",
+   "context": "Operator yoxlamanı bitirib müştərini arxayın edir."
+  },
+  {
+   "id": "ov2-242",
+   "group": "pair2-everyday-8",
+   "type": "Q_YN",
+   "split": "train",
+   "text": "Bütün məlumatlarınız sistemdə düzgün qeyd edilib?",
+   "context": "Operator müştəridən məlumatları yoxlayıb təsdiqləməsini xahiş edərək soruşur."
+  },
+  {
+   "id": "ov2-243",
+   "group": "wh-start-1",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə vaxt sizə zəng etməyimiz daha rahat olar?",
+   "context": "Operator müştəriyə geri zəng üçün uyğun vaxtı nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-244",
+   "group": "wh-start-2",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Haradan öyrəndiniz bizim yeni tarif haqqında?",
+   "context": "Telekom operatoru maraqla müştərinin məlumat mənbəyini soruşur."
+  },
+  {
+   "id": "ov2-245",
+   "group": "wh-start-3",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Niyə sifarişi ləğv etmək qərarına gəldiniz?",
+   "context": "Mağaza operatoru ittiham etmədən, anlayışla səbəbi öyrənmək istəyir."
+  },
+  {
+   "id": "ov2-246",
+   "group": "wh-start-4",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Necə kömək edə bilərəm sizə?",
+   "context": "Zəngin əvvəlində operator mehriban tonla müştərini dinləməyə hazır olduğunu bildirir."
+  },
+  {
+   "id": "ov2-247",
+   "group": "wh-start-5",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Kim sifarişi təhvil alacaq?",
+   "context": "Çatdırılma xidməti bağlamanı qəbul edəcək şəxsi dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-248",
+   "group": "wh-start-6",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Hansı filialımıza gəlmək sizin üçün rahatdır?",
+   "context": "Bank operatoru müştəriyə uyğun filial seçməkdə kömək edir."
+  },
+  {
+   "id": "ov2-249",
+   "group": "wh-start-7",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Neçə ədəd almaq istəyirsiniz?",
+   "context": "Mağaza operatoru sifarişin miqdarını sakit tonla dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-250",
+   "group": "wh-start-8",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə qədər məbləğ köçürmək istəyirsiniz?",
+   "context": "Bank operatoru pul köçürməsinin məbləğini soruşur."
+  },
+  {
+   "id": "ov2-251",
+   "group": "wh-start-9",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Haradan bu nömrəni əldə etdiniz?",
+   "context": "Operator müştərinin qaynar xəttin nömrəsini haradan tapdığını yumşaq şəkildə soruşur."
+  },
+  {
+   "id": "ov2-252",
+   "group": "wh-start-10",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə vaxt həkim qəbuluna gəlmək istəyirsiniz?",
+   "context": "Klinika operatoru qəbul üçün tarix seçməyi təklif edir."
+  },
+  {
+   "id": "ov2-253",
+   "group": "wh-start-11",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Harada görüşmək kuryer üçün daha asan olar?",
+   "context": "Çatdırılma operatoru kuryerlə görüş nöqtəsini razılaşdırır."
+  },
+  {
+   "id": "ov2-254",
+   "group": "wh-start-12",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Niyə bizimlə müqaviləni uzatmaq istəmirsiniz?",
+   "context": "Telekom operatoru müştərinin narazılığını anlamağa çalışır."
+  },
+  {
+   "id": "ov2-255",
+   "group": "wh-start-13",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Necə ödəniş etmək sizin üçün rahatdır?",
+   "context": "Mağaza operatoru ödəniş üsulunu soruşur."
+  },
+  {
+   "id": "ov2-256",
+   "group": "wh-start-14",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Kimin adına hesab açılmalıdır?",
+   "context": "Bank operatoru yeni hesabın sahibini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-257",
+   "group": "wh-start-15",
+   "type": "Q_WH",
+   "split": "validation",
+   "text": "Hansı tarixdə doğulmusunuz?",
+   "context": "Operator şəxsiyyəti təsdiqləmək üçün doğum tarixini soruşur."
+  },
+  {
+   "id": "ov2-258",
+   "group": "wh-start-16",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Neçə gündür ki, bu simptomlar davam edir?",
+   "context": "Klinika operatoru qayğıkeş tonla xəstəliyin müddətini öyrənir."
+  },
+  {
+   "id": "ov2-259",
+   "group": "wh-start-17",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə qədər vaxtdır ki, bu nömrədən istifadə edirsiniz?",
+   "context": "Telekom operatoru abunəçinin istifadə müddətini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-260",
+   "group": "wh-start-18",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Haradan sifariş vermişdiniz?",
+   "context": "Mağaza operatoru sifarişin hansı kanaldan verildiyini yoxlayır."
+  },
+  {
+   "id": "ov2-261",
+   "group": "wh-start-19",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə vaxt kartınızdan sonuncu dəfə istifadə etmisiniz?",
+   "context": "Bank operatoru şübhəli əməliyyatı araşdırarkən soruşur."
+  },
+  {
+   "id": "ov2-262",
+   "group": "wh-start-20",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Hansı rəngdə olanı seçmək istəyirsiniz?",
+   "context": "Mağaza operatoru məhsulun rəngini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-263",
+   "group": "wh-start-21",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Kim sizə bu xidməti tövsiyə edib?",
+   "context": "Operator maraqla müştərinin tövsiyə mənbəyini soruşur."
+  },
+  {
+   "id": "ov2-264",
+   "group": "wh-start-22",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Necə hiss edirsiniz özünüzü bu gün?",
+   "context": "Klinika operatoru əməliyyatdan sonra xəstənin halını səmimi soruşur."
+  },
+  {
+   "id": "ov2-265",
+   "group": "wh-start-23",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Neçə nəfər üçün masa sifariş etmək istəyirsiniz?",
+   "context": "Restoran rezerv xətti operatoru qonaq sayını soruşur."
+  },
+  {
+   "id": "ov2-266",
+   "group": "wh-start-24",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Harada kartınızı sonuncu dəfə istifadə etmisiniz?",
+   "context": "Bank operatoru itmiş kartın izini tapmağa çalışır."
+  },
+  {
+   "id": "ov2-267",
+   "group": "wh-start-25",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Nə qədər müddətə kredit götürmək istəyirsiniz?",
+   "context": "Bank operatoru kreditin müddətini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-268",
+   "group": "wh-mid-1",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sifarişinizi nə vaxt çatdırmağımızı istəyirsiniz?",
+   "context": "Çatdırılma operatoru müştəriyə uyğun vaxtı soruşur."
+  },
+  {
+   "id": "ov2-269",
+   "group": "wh-mid-2",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bağlamanı harada qoymağımızı istərdiniz?",
+   "context": "Kuryer xidməti müştəri evdə olmadıqda bağlamanın yerini razılaşdırır."
+  },
+  {
+   "id": "ov2-270",
+   "group": "wh-mid-3",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Hörmətli müştəri, müraciətinizi niyə ləğv etmək istəyirsiniz?",
+   "context": "Operator nəzakətlə müraciətin geri götürülmə səbəbini öyrənir."
+  },
+  {
+   "id": "ov2-271",
+   "group": "wh-mid-4",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu tətbiqə necə daxil olmağa çalışırdınız?",
+   "context": "Bank operatoru mobil tətbiqdəki girişlə bağlı problemi araşdırır."
+  },
+  {
+   "id": "ov2-272",
+   "group": "wh-mid-5",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Qəbula sizinlə birlikdə kim gələcək?",
+   "context": "Klinika operatoru müşayiətçini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-273",
+   "group": "wh-mid-6",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz hansı tarif paketindən istifadə edirsiniz?",
+   "context": "Telekom operatoru abunəçinin cari tarifini öyrənir."
+  },
+  {
+   "id": "ov2-274",
+   "group": "wh-mid-7",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizə bu dərmandan neçə qutu lazımdır?",
+   "context": "Aptek xətti operatoru sifarişin miqdarını soruşur."
+  },
+  {
+   "id": "ov2-275",
+   "group": "wh-mid-8",
+   "type": "Q_WH",
+   "split": "validation",
+   "text": "Ayda internetə təxminən nə qədər pul xərcləyirsiniz?",
+   "context": "Telekom operatoru uyğun tarif təklif etmək üçün xərcləri soruşur."
+  },
+  {
+   "id": "ov2-276",
+   "group": "wh-mid-9",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz bu məhsulu haradan almısınız?",
+   "context": "Mağaza operatoru qaytarma üçün alış yerini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-277",
+   "group": "wh-mid-10",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəli, aydındır, problem ilk dəfə nə vaxt yarandı?",
+   "context": "Texniki dəstək operatoru şikayəti dinlədikdən sonra təfərrüat soruşur."
+  },
+  {
+   "id": "ov2-278",
+   "group": "wh-mid-11",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizin evin girişi harada yerləşir?",
+   "context": "Çatdırılma operatoru kuryer üçün ünvanı dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-279",
+   "group": "wh-mid-12",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs bu ay ödəniş niyə gecikdi?",
+   "context": "Bank operatoru anlayışla gecikmənin səbəbini soruşur."
+  },
+  {
+   "id": "ov2-280",
+   "group": "wh-mid-13",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu sənədləri bizə necə göndərmək istəyirsiniz?",
+   "context": "Operator sənədlərin göndərilmə üsulunu dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-281",
+   "group": "wh-mid-14",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu müqavilədə imzanı kim atacaq?",
+   "context": "Bank operatoru müqaviləni imzalayacaq şəxsi soruşur."
+  },
+  {
+   "id": "ov2-282",
+   "group": "wh-mid-15",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz hansı həkimə yazılmaq istəyirsiniz?",
+   "context": "Klinika operatoru mütəxəssis seçimini soruşur."
+  },
+  {
+   "id": "ov2-283",
+   "group": "wh-mid-16",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizin ailədə neçə nəfər bu nömrədən istifadə edir?",
+   "context": "Telekom operatoru ailə paketi üçün məlumat toplayır."
+  },
+  {
+   "id": "ov2-284",
+   "group": "wh-mid-17",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz ilkin ödənişə nə qədər vəsait ayıra bilərsiniz?",
+   "context": "Bank operatoru kredit şərtlərini hesablamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-285",
+   "group": "wh-mid-18",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu barədə məlumatı haradan eşitmisiniz?",
+   "context": "Operator kampaniya haqqında məlumatın mənbəyini öyrənir."
+  },
+  {
+   "id": "ov2-286",
+   "group": "wh-mid-19",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizə qayıdış zəngini nə vaxt etməyimiz rahat olar?",
+   "context": "Operator geri zəng üçün vaxt razılaşdırır."
+  },
+  {
+   "id": "ov2-287",
+   "group": "wh-mid-20",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz bu ünvanda neçə ildir yaşayırsınız?",
+   "context": "Bank operatoru kredit anketini doldurarkən soruşur."
+  },
+  {
+   "id": "ov2-288",
+   "group": "wh-mid-21",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bağışlayın, mən indi kimlə danışıram?",
+   "context": "Operator nəzakətlə zəng edən şəxsin kim olduğunu dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-289",
+   "group": "wh-mid-22",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu kartı hansı məqsədlə istifadə etmək istəyirsiniz?",
+   "context": "Bank operatoru uyğun kart növünü seçmək üçün soruşur."
+  },
+  {
+   "id": "ov2-290",
+   "group": "wh-mid-23",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Modemin üzərində işıqlar indi necə yanır?",
+   "context": "Texniki dəstək operatoru internet nasazlığını addım-addım yoxlayır."
+  },
+  {
+   "id": "ov2-291",
+   "group": "wh-mid-24",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Kuryer sizi harada gözləməlidir?",
+   "context": "Çatdırılma operatoru görüş yerini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-292",
+   "group": "wh-mid-25",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Siz bu ay nə qədər əlavə trafik istifadə etmisiniz?",
+   "context": "Telekom operatoru gözlənilməz hesabla bağlı müştəri ilə birlikdə yoxlayır."
+  },
+  {
+   "id": "ov2-293",
+   "group": "wh-end-1",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs növbəti ödəniş tarixiniz nə vaxtdır?",
+   "context": "Bank operatoru kredit cədvəlini müştəri ilə birlikdə nəzərdən keçirir."
+  },
+  {
+   "id": "ov2-294",
+   "group": "wh-end-2",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bağışlayın, siz hazırda haradasınız?",
+   "context": "Kuryer xidməti operatoru müştərinin yerini öyrənmək istəyir."
+  },
+  {
+   "id": "ov2-295",
+   "group": "wh-end-3",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Müqaviləni vaxtından əvvəl bağlamaq istəyirsiniz, niyə?",
+   "context": "Telekom operatoru təəccüblə, amma nəzakətlə səbəbi soruşur."
+  },
+  {
+   "id": "ov2-296",
+   "group": "wh-end-4",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs bu gün özünüzü necə hiss edirsiniz?",
+   "context": "Klinika operatoru xəstəyə qayğı ilə müraciət edir."
+  },
+  {
+   "id": "ov2-297",
+   "group": "wh-end-5",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu ünvanda bağlamanı təhvil alacaq şəxs kimdir?",
+   "context": "Çatdırılma operatoru qəbul edən şəxsin adını dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-298",
+   "group": "wh-end-6",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizə uyğun olan ölçü hansıdır?",
+   "context": "Geyim mağazasının operatoru sifariş üçün ölçünü soruşur."
+  },
+  {
+   "id": "ov2-299",
+   "group": "wh-end-7",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Evinizin mənzil nömrəsi neçədir?",
+   "context": "Operator çatdırılma ünvanını tamamlamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-300",
+   "group": "wh-end-8",
+   "type": "Q_WH",
+   "split": "validation",
+   "text": "Kreditinizin qalıq borcu indi nə qədərdir?",
+   "context": "Bank operatoru müştəri ilə birlikdə qalığı aydınlaşdırmaq istəyir."
+  },
+  {
+   "id": "ov2-301",
+   "group": "wh-end-9",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bağışlayın, siz hazırda haradan zəng edirsiniz?",
+   "context": "Operator rabitə keyfiyyəti zəif olduğu üçün müştərinin yerini soruşur."
+  },
+  {
+   "id": "ov2-302",
+   "group": "wh-end-10",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Həkimin qəbulu sizin üçün ən rahat nə vaxt olar?",
+   "context": "Klinika operatoru qəbul vaxtını müştərinin istəyinə uyğunlaşdırır."
+  },
+  {
+   "id": "ov2-303",
+   "group": "wh-end-11",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Kuryerin sizi gözləməsi üçün rahat yer haradır?",
+   "context": "Çatdırılma operatoru təhvil nöqtəsini razılaşdırır."
+  },
+  {
+   "id": "ov2-304",
+   "group": "wh-end-12",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs siz bu tarifdən imtina etmək istəyirsiniz, niyə?",
+   "context": "Telekom operatoru müştərini saxlamaq üçün səbəbi öyrənir."
+  },
+  {
+   "id": "ov2-305",
+   "group": "wh-end-13",
+   "type": "Q_WH",
+   "split": "validation",
+   "text": "Telefonunuzun ekranının vəziyyəti indi necədir?",
+   "context": "Servis mərkəzinin operatoru təmirdən əvvəl zədəni dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-306",
+   "group": "wh-end-14",
+   "type": "Q_WH",
+   "split": "validation",
+   "text": "Bu hesabın əsas sahibi kimdir?",
+   "context": "Bank operatoru təhlükəsizlik üçün hesab sahibini yoxlayır."
+  },
+  {
+   "id": "ov2-307",
+   "group": "wh-end-15",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sizə lazım olan dərmanın dozası hansıdır?",
+   "context": "Aptek xətti operatoru düzgün məhsulu seçmək üçün soruşur."
+  },
+  {
+   "id": "ov2-308",
+   "group": "wh-end-16",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs uşağınızın yaşı neçədir?",
+   "context": "Klinika operatoru uşaq həkiminə yazılış üçün məlumat toplayır."
+  },
+  {
+   "id": "ov2-309",
+   "group": "wh-end-17",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bu ay ödəməli olduğunuz məbləğ nə qədərdir?",
+   "context": "Kommunal xidmət operatoru müştəri ilə hesabı birlikdə yoxlayır."
+  },
+  {
+   "id": "ov2-310",
+   "group": "wh-end-18",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Klinikaya müraciət etdiyiniz son tarix nə vaxtdır?",
+   "context": "Klinika operatoru xəstənin tarixçəsini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-311",
+   "group": "wh-end-19",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs pasportunuzun etibarlılıq müddəti nə vaxt bitir?",
+   "context": "Bank operatoru sənədlərin etibarlılığını yoxlayır."
+  },
+  {
+   "id": "ov2-312",
+   "group": "wh-end-20",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Paltaryuyan maşının zəmanət müddəti nə vaxt başa çatır?",
+   "context": "Məişət texnikası mağazasının operatoru təmir şərtlərini aydınlaşdırır."
+  },
+  {
+   "id": "ov2-313",
+   "group": "wh-end-21",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs qeydiyyatda olduğunuz ünvan haradır?",
+   "context": "Operator anketi doldurarkən qeydiyyat ünvanını soruşur."
+  },
+  {
+   "id": "ov2-314",
+   "group": "wh-end-22",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Mağazamızda sizə xidmət göstərən satıcı kim idi?",
+   "context": "Mağaza operatoru şikayəti qeydə alarkən satıcını dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-315",
+   "group": "wh-end-23",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Sifarişinizdə olan məhsulların sayı neçədir?",
+   "context": "Çatdırılma operatoru bağlamanın tərkibini yoxlayır."
+  },
+  {
+   "id": "ov2-316",
+   "group": "wh-end-24",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Mənzilinizə qədər yol təxminən nə qədər çəkir?",
+   "context": "Kuryer xidməti operatoru çatdırılma vaxtını hesablamaq üçün soruşur."
+  },
+  {
+   "id": "ov2-317",
+   "group": "wh-end-25",
+   "type": "Q_WH",
+   "split": "train",
+   "text": "Bəs ağrı ilk dəfə nə vaxt başlayıb?",
+   "context": "Klinika operatoru qayğıkeş tonla xəstənin şikayətini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-318",
+   "group": "alt-1",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Kartı filialdan götürmək istəyirsiniz, yoxsa kuryerlə evinizə çatdıraq?",
+   "context": "Bank operatoru müştəridən yeni kartı necə almaq istədiyini soruşur və iki seçim təklif edir."
+  },
+  {
+   "id": "ov2-319",
+   "group": "alt-2",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Həkimə səhər saatlarında yazılmaq sizə rahatdır, yoxsa günortadan sonra?",
+   "context": "Klinika operatoru xəstəni qəbula yazarkən uyğun vaxtı nəzakətlə dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-320",
+   "group": "alt-3",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Sifarişi nağd ödəyəcəksiniz, yoxsa kartla?",
+   "context": "Çatdırılma xidmətinin operatoru ödəniş üsulunu soruşur."
+  },
+  {
+   "id": "ov2-321",
+   "group": "alt-4",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Sizə qısa mesaj göndərək, yoxsa elektron poçtla məlumat verək?",
+   "context": "Operator müştərinin məlumatı hansı yolla almaq istədiyini öyrənir."
+  },
+  {
+   "id": "ov2-322",
+   "group": "alt-5",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Problem mobil internetdədir, yoxsa ev internetində?",
+   "context": "Telekom operatoru şikayətin hansı xidmətə aid olduğunu aydınlaşdırır."
+  },
+  {
+   "id": "ov2-323",
+   "group": "alt-6",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Ünvanınız Nəsimi rayonundadır, yoxsa Yasamal rayonunda?",
+   "context": "Operator ünvanı qeyd edərkən rayonu dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-324",
+   "group": "alt-7",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Çatdırılmanı sabaha planlaşdıraq, yoxsa birisi günə?",
+   "context": "Operator bağlamanın çatdırılma gününü müştəri ilə razılaşdırır."
+  },
+  {
+   "id": "ov2-325",
+   "group": "alt-8",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Kredit üçün manatla müraciət edirsiniz, yoxsa dollarla?",
+   "context": "Bank operatoru kredit müraciətinin valyutasını soruşur."
+  },
+  {
+   "id": "ov2-326",
+   "group": "alt-9",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Ödənişi bu ayın onunda edəcəksiniz, yoxsa on beşində?",
+   "context": "Bank operatoru növbəti ödəniş tarixini müştəri ilə dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-327",
+   "group": "alt-10",
+   "type": "Q_ALT",
+   "split": "validation",
+   "text": "Terapevtin qəbuluna yazılırsınız, yoxsa birbaşa kardioloqa?",
+   "context": "Klinika operatoru xəstənin hansı həkimə yazılmaq istədiyini öyrənir."
+  },
+  {
+   "id": "ov2-328",
+   "group": "alt-11",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Məhsulu geri qaytarmaq istəyirsiniz, yoxsa başqası ilə dəyişmək?",
+   "context": "Mağaza operatoru müştərinin müraciətinin məqsədini aydınlaşdırır."
+  },
+  {
+   "id": "ov2-329",
+   "group": "alt-12",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Hazırkı tarifinizi saxlayaq, yoxsa daha sərfəli paketə keçmək istəyirsiniz?",
+   "context": "Telekom operatoru müştəriyə tarif dəyişikliyi imkanı təklif edir."
+  },
+  {
+   "id": "ov2-330",
+   "group": "alt-13",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Bağlama mənzilinizə gətirilsin, yoxsa ən yaxın poçt şöbəsində saxlansın?",
+   "context": "Çatdırılma operatoru bağlamanın təhvil yerini soruşur."
+  },
+  {
+   "id": "ov2-331",
+   "group": "alt-14",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Ayaqqabının otuz doqquzuncu ölçüsü lazımdır, yoxsa qırxıncı?",
+   "context": "Mağaza operatoru sifariş üçün ölçünü dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-332",
+   "group": "alt-15",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Analiz nəticələrini özünüz götürəcəksiniz, yoxsa sizə göndərək?",
+   "context": "Klinika operatoru nəticələrin təhvil üsulunu soruşur."
+  },
+  {
+   "id": "ov2-333",
+   "group": "alt-16",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Hesabınıza telefon nömrəsi ilə daxil olursunuz, yoxsa elektron poçt ünvanı ilə?",
+   "context": "Operator giriş problemini həll etmək üçün giriş üsulunu öyrənir."
+  },
+  {
+   "id": "ov2-334",
+   "group": "alt-17",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Söhbəti Azərbaycan dilində davam etdirək, yoxsa rus dilində?",
+   "context": "Operator zəngin əvvəlində müştəriyə rahat olan dili soruşur."
+  },
+  {
+   "id": "ov2-335",
+   "group": "alt-18",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Bu nömrə sizin adınıza qeydiyyatdadır, yoxsa ailə üzvlərinizdən birinin?",
+   "context": "Telekom operatoru nömrənin sahibini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-336",
+   "group": "alt-19",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Kartı dərhal bloklayaq, yoxsa əvvəlcə son əməliyyatlara baxaq?",
+   "context": "Bank operatoru şübhəli hal zamanı müştəriyə iki addım təklif edir."
+  },
+  {
+   "id": "ov2-337",
+   "group": "alt-20",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Ustanın gəlişi sizə səhər uyğundur, yoxsa axşama yaxın?",
+   "context": "Operator texniki ustanın gəliş vaxtını müştəri ilə razılaşdırır."
+  },
+  {
+   "id": "ov2-338",
+   "group": "alt-21",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Pulu öz hesabınıza köçürək, yoxsa başqa şəxsin kartına?",
+   "context": "Bank operatoru köçürmənin alıcısını dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-339",
+   "group": "alt-22",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Doğum tarixiniz on iki martdır, yoxsa on üç mart?",
+   "context": "Operator şəxsiyyəti yoxlayarkən eşitdiyi tarixi dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-340",
+   "group": "alt-23",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Siz yeni müştərisiniz, yoxsa əvvəllər də xidmətlərimizdən istifadə etmisiniz?",
+   "context": "Operator müştərinin statusunu öyrənmək üçün nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-341",
+   "group": "alt-24",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Diş həkiminə ilk dəfə gəlirsiniz, yoxsa bu, təkrar müayinədir?",
+   "context": "Klinika operatoru qəbulun növünü dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-342",
+   "group": "alt-25",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Sifarişiniz bir ədəd olsun, yoxsa iki?",
+   "context": "Mağaza operatoru məhsulun sayını təsdiqləyir."
+  },
+  {
+   "id": "ov2-343",
+   "group": "alt-26",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Şikayətinizi indi qeydə alım, yoxsa mütəxəssis sizə sonra zəng etsin?",
+   "context": "Operator müştəriyə şikayətin necə qəbul olunacağı barədə seçim verir."
+  },
+  {
+   "id": "ov2-344",
+   "group": "alt-27",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Evdə özünüz olacaqsınız, yoxsa bağlamanı qonşunuza verək?",
+   "context": "Çatdırılma operatoru bağlamanı kimin təhvil alacağını soruşur."
+  },
+  {
+   "id": "ov2-345",
+   "group": "alt-28",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Depoziti altı aylıq açmaq istəyirsiniz, yoxsa bir illik?",
+   "context": "Bank operatoru əmanətin müddətini soruşur."
+  },
+  {
+   "id": "ov2-346",
+   "group": "alt-29",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Paltarın qara rəngi lazımdır, yoxsa göy rəngi?",
+   "context": "Mağaza operatoru sifarişdə rəng seçimini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-347",
+   "group": "alt-30",
+   "type": "Q_ALT",
+   "split": "train",
+   "text": "Ev nömrəniz on yeddidir, yoxsa yetmiş?",
+   "context": "Operator telefonda səhv eşitməmək üçün ev nömrəsini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-348",
+   "group": "tag-1",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Siz kartı dünən axşam itirmisiniz, deyilmi?",
+   "context": "Bank operatoru müştərinin dediklərini təsdiq üçün təkrarlayır."
+  },
+  {
+   "id": "ov2-349",
+   "group": "tag-2",
+   "type": "Q_TAG",
+   "split": "validation",
+   "text": "Qəbulunuz sabah saat on birdədir, elə deyil?",
+   "context": "Klinika operatoru qəbul vaxtını müştəri ilə təsdiqləyir."
+  },
+  {
+   "id": "ov2-350",
+   "group": "tag-3",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Bağlama hələ sizə çatmayıb, deyilmi?",
+   "context": "Çatdırılma operatoru şikayətin mahiyyətini təsdiqləyir."
+  },
+  {
+   "id": "ov2-351",
+   "group": "tag-4",
+   "type": "Q_TAG",
+   "split": "validation",
+   "text": "Siz bu tarifə keçən ay qoşulmusunuz, elə deyil?",
+   "context": "Telekom operatoru sistemdə gördüyü məlumatı müştəri ilə yoxlayır."
+  },
+  {
+   "id": "ov2-352",
+   "group": "tag-5",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Ünvanınız Xətai rayonu, Babək prospektidir, deyilmi?",
+   "context": "Operator qeyd etdiyi ünvanı yüksək səslə təsdiqləyir."
+  },
+  {
+   "id": "ov2-353",
+   "group": "tag-6",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Ödənişi artıq etmisiniz, elə deyil?",
+   "context": "Operator müştərinin ödəniş etdiyini təsdiqləmək istəyir."
+  },
+  {
+   "id": "ov2-354",
+   "group": "tag-7",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Kredit borcunuzdan üç yüz manat qalıb, deyilmi?",
+   "context": "Bank operatoru qalıq borc məbləğini müştəri ilə yoxlayır."
+  },
+  {
+   "id": "ov2-355",
+   "group": "tag-8",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Siz ötən həftə də bizə zəng etmişdiniz, elə deyil?",
+   "context": "Operator müraciət tarixçəsini görüb müştəridən təsdiq istəyir."
+  },
+  {
+   "id": "ov2-356",
+   "group": "tag-9",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Doğum tarixiniz iyirmi beş may, min doqquz yüz səksən səkkizinci ildir, deyilmi?",
+   "context": "Operator şəxsiyyəti yoxlayarkən doğum tarixini təsdiqləyir."
+  },
+  {
+   "id": "ov2-357",
+   "group": "tag-10",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Analizi ac qarına verməlisiniz, bunu bilirsiniz, elə deyil?",
+   "context": "Klinika operatoru xəstəyə vacib qaydanı xatırladıb təsdiq istəyir."
+  },
+  {
+   "id": "ov2-358",
+   "group": "tag-11",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Sifarişinizdə iki ədəd köynək var idi, deyilmi?",
+   "context": "Mağaza operatoru sifarişin tərkibini müştəri ilə yoxlayır."
+  },
+  {
+   "id": "ov2-359",
+   "group": "tag-12",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Mobil internetiniz bu səhərdən işləmir, elə deyil?",
+   "context": "Telekom operatoru problemin başlama vaxtını təsdiqləyir."
+  },
+  {
+   "id": "ov2-360",
+   "group": "tag-13",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Məhsulu on dörd gün ərzində almısınız, deyilmi?",
+   "context": "Mağaza operatoru qaytarma şərtini yoxlamaq üçün tarixi təsdiqləyir."
+  },
+  {
+   "id": "ov2-361",
+   "group": "tag-14",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Kuryer sizə hələ zəng etməyib, elə deyil?",
+   "context": "Çatdırılma operatoru vəziyyəti aydınlaşdırmaq üçün təsdiq istəyir."
+  },
+  {
+   "id": "ov2-362",
+   "group": "tag-15",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Həkim dərmanı sizə gündə iki dəfə yazıb, deyilmi?",
+   "context": "Klinika operatoru təyinatı müştəri ilə təsdiqləyir."
+  },
+  {
+   "id": "ov2-363",
+   "group": "tag-16",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Bu, sizin əsas əlaqə nömrənizdir, elə deyil?",
+   "context": "Operator əlaqə məlumatlarını yeniləməzdən əvvəl təsdiq istəyir."
+  },
+  {
+   "id": "ov2-364",
+   "group": "tag-17",
+   "type": "Q_TAG",
+   "split": "validation",
+   "text": "Mənziliniz dördüncü mərtəbədədir, deyilmi?",
+   "context": "Çatdırılma operatoru kuryer üçün ünvan detallarını təsdiqləyir."
+  },
+  {
+   "id": "ov2-365",
+   "group": "tag-18",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Bu əməliyyatı siz özünüz etməmisiniz, elə deyil?",
+   "context": "Bank operatoru şübhəli əməliyyatla bağlı müştəridən təsdiq istəyir."
+  },
+  {
+   "id": "ov2-366",
+   "group": "tag-19",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Siz endirim kartımızın sahibisiniz, deyilmi?",
+   "context": "Mağaza operatoru müştərinin endirimdən yararlana biləcəyini yoxlayır."
+  },
+  {
+   "id": "ov2-367",
+   "group": "tag-20",
+   "type": "Q_TAG",
+   "split": "train",
+   "text": "Siz ustanı şənbə günü gözləyirsiniz, elə deyil?",
+   "context": "Operator texniki ustanın gəliş gününü təsdiqləyir."
+  },
+  {
+   "id": "ov2-368",
+   "group": "echo-1",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Kartınızdan beş yüz manat silinib?",
+   "context": "Bank operatoru müştərinin dediyinə təəccüblənərək məbləği yenidən soruşur."
+  },
+  {
+   "id": "ov2-369",
+   "group": "echo-2",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Bağlamanı tamam başqa ünvana aparıblar?",
+   "context": "Çatdırılma operatoru eşitdiyinə təəccüblənib müştəridən təkrar soruşur."
+  },
+  {
+   "id": "ov2-370",
+   "group": "echo-3",
+   "type": "Q_ECHO",
+   "split": "validation",
+   "text": "Qəbula gəlmisiniz, amma həkim yerində olmayıb?",
+   "context": "Klinika operatoru təəccüb və narahatlıqla müştərinin sözlərini təkrarlayır."
+  },
+  {
+   "id": "ov2-371",
+   "group": "echo-4",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Üç gündür internetiniz ümumiyyətlə işləmir?",
+   "context": "Telekom operatoru problemin müddətinə təəccüblənərək yenidən soruşur."
+  },
+  {
+   "id": "ov2-372",
+   "group": "echo-5",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Telefon əvəzinə qutunun içindən sabun çıxıb?",
+   "context": "Mağaza operatoru müştərinin qəribə şikayətinə təəccüblə yenidən soruşur."
+  },
+  {
+   "id": "ov2-373",
+   "group": "echo-6",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Pulu ödəmisiniz, amma borc yenə də görünür?",
+   "context": "Operator müştərinin dediyinə təəccüblənib vəziyyəti təkrar soruşur."
+  },
+  {
+   "id": "ov2-374",
+   "group": "echo-7",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Sizə gecə saat üçdə zəng ediblər?",
+   "context": "Operator zəngin vaxtına təəccüblənərək müştəridən təsdiq istəyir."
+  },
+  {
+   "id": "ov2-375",
+   "group": "echo-8",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Kuryer bağlamanı qapının ağzında qoyub gedib?",
+   "context": "Çatdırılma operatoru kuryerin hərəkətinə təəccüblə yenidən soruşur."
+  },
+  {
+   "id": "ov2-376",
+   "group": "echo-9",
+   "type": "Q_ECHO",
+   "split": "validation",
+   "text": "Bir ay əvvəl sifariş vermisiniz və hələ də gəlməyib?",
+   "context": "Operator gecikmənin müddətinə təəccüblənərək müştərinin sözlərini təkrarlayır."
+  },
+  {
+   "id": "ov2-377",
+   "group": "echo-10",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Hesabınıza on min manat səhvən köçürülüb?",
+   "context": "Bank operatoru böyük məbləğə təəccüblənib müştəridən təkrar soruşur."
+  },
+  {
+   "id": "ov2-378",
+   "group": "echo-11",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Analiz nəticələrinizi başqa xəstəyə veriblər?",
+   "context": "Klinika operatoru eşitdiyinə inanmayaraq təəccüblə yenidən soruşur."
+  },
+  {
+   "id": "ov2-379",
+   "group": "echo-12",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Balansınız bir gündə sıfıra düşüb?",
+   "context": "Telekom operatoru müştərinin şikayətinə təəccüblə yenidən soruşur."
+  },
+  {
+   "id": "ov2-380",
+   "group": "echo-13",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Kartınız bankomatın içində qalıb?",
+   "context": "Bank operatoru müştərinin dediyini təəccüblə təkrarlayır."
+  },
+  {
+   "id": "ov2-381",
+   "group": "echo-14",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Yeni aldığınız soyuducu ilk gündən xarab olub?",
+   "context": "Mağaza operatoru təəccüblənib müştərinin şikayətini yenidən soruşur."
+  },
+  {
+   "id": "ov2-382",
+   "group": "echo-15",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Eyni ödənişi sizdən iki dəfə tutublar?",
+   "context": "Bank operatoru təəccüblə müştərinin dediyini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-383",
+   "group": "echo-16",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Heç kredit götürməmisiniz, amma adınıza borc yazılıb?",
+   "context": "Bank operatoru ciddi narahatlıq və təəccüblə müştərinin sözlərini təkrarlayır."
+  },
+  {
+   "id": "ov2-384",
+   "group": "echo-17",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Həkim sizi müayinə etmədən evə göndərib?",
+   "context": "Klinika operatoru təəccüblənərək müştəridən təkrar soruşur."
+  },
+  {
+   "id": "ov2-385",
+   "group": "echo-18",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Nömrəniz sizin xəbəriniz olmadan bağlanıb?",
+   "context": "Telekom operatoru müştərinin dediyinə təəccüblə yenidən soruşur."
+  },
+  {
+   "id": "ov2-386",
+   "group": "echo-19",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Mağazada sizə qəbz verməkdən imtina ediblər?",
+   "context": "Operator təəccüblənib müştərinin şikayətini təsdiq üçün təkrarlayır."
+  },
+  {
+   "id": "ov2-387",
+   "group": "echo-20",
+   "type": "Q_ECHO",
+   "split": "train",
+   "text": "Bağlamada sifarişin yalnız yarısı olub?",
+   "context": "Çatdırılma operatoru təəccüblə müştərinin dediyini yenidən soruşur."
+  },
+  {
+   "id": "ov2-388",
+   "group": "reply-bank-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, kartınız artıq bloklandı. Yeni kart beş iş günü ərzində hazır olacaq. Hansı filialdan götürmək istəyirsiniz?",
+   "context": "Müştəri itirdiyi kartı bloklatdırıb, operator nəticəni bildirir və filial seçimini soruşur."
+  },
+  {
+   "id": "ov2-389",
+   "group": "reply-bank-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, köçürmə hələ emal olunur. Adətən bir saat ərzində hesaba düşür. Başqa sualınız varmı?",
+   "context": "Müştəri pul köçürməsinin gecikməsindən narahatdır, operator sakitcə izah edir."
+  },
+  {
+   "id": "ov2-390",
+   "group": "reply-bank-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, kredit ödənişiniz qəbul edildi. Növbəti ödəniş tarixi on beş maydır. Sizə xatırlatma mesajı göndərək?",
+   "context": "Operator ödənişin təsdiqini verir və xatırlatma xidmətini təklif edir."
+  },
+  {
+   "id": "ov2-391",
+   "group": "reply-bank-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Təşəkkür edirəm, məlumatı yoxladım. Hesabınızda heç bir şübhəli əməliyyat görünmür. Daha nəyi dəqiqləşdirmək istərdiniz?",
+   "context": "Müştəri şübhəli əməliyyatdan şübhələnib, operator yoxlayıb arxayınlaşdırır."
+  },
+  {
+   "id": "ov2-392",
+   "group": "reply-bank-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, kartın limitini artırmaq mümkündür. Bunun üçün şəxsiyyət vəsiqəniz lazım olacaq. Filiala nə vaxt yaxınlaşa bilərsiniz?",
+   "context": "Müştəri limit artırılmasını soruşur, operator şərti izah edib vaxt soruşur."
+  },
+  {
+   "id": "ov2-393",
+   "group": "reply-bank-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, depozit faizi illik on faizdir. Müddət on iki aydır. Ətraflı şərtləri mesajla göndərim?",
+   "context": "Operator depozit şərtlərini qısa açıqlayır və əlavə məlumat təklif edir."
+  },
+  {
+   "id": "ov2-394",
+   "group": "reply-bank-7",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, kartınız bankomatda qalıb. Narahat olmayın, onu müvəqqəti bloklayırıq. Kartın son dörd rəqəmini deyə bilərsiniz?",
+   "context": "Həyəcanlı müştərini sakitləşdirərək operator təsdiq üçün məlumat istəyir."
+  },
+  {
+   "id": "ov2-395",
+   "group": "reply-bank-8",
+   "type": "REPLY",
+   "split": "validation",
+   "text": "Bəli, mobil tətbiqdə şifrəni sıfırlamaq olar. Sizə birdəfəlik kod göndərdik. Kodu aldınızmı?",
+   "context": "Operator şifrə bərpasına kömək edir və kodun çatıb-çatmadığını yoxlayır."
+  },
+  {
+   "id": "ov2-396",
+   "group": "reply-bank-9",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, hesabdan çıxarış hazırlayırıq. Sənəd elektron poçtunuza göndəriləcək. Ünvanınız hələ də eynidir?",
+   "context": "Müştəri hesab çıxarışı istəyib, operator e-poçt ünvanını dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-397",
+   "group": "reply-clinic-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, həkim Əliyevanın qəbuluna yer var. Sabah saat ondan yazmaq olar. Bu vaxt sizə uyğundur?",
+   "context": "Klinika operatoru həkim qəbuluna boş vaxt təklif edir."
+  },
+  {
+   "id": "ov2-398",
+   "group": "reply-clinic-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, analiz nəticələriniz hazırdır. Onları şəxsi kabinetinizdə görə bilərsiniz. Giriş məlumatlarını xatırlayırsınız?",
+   "context": "Pasiyent nəticələri soruşur, operator onlayn kabineti xatırladır."
+  },
+  {
+   "id": "ov2-399",
+   "group": "reply-clinic-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Təşəkkür edirəm, qeydiyyatınız təsdiqləndi. Qəbula on dəqiqə tez gəlməyinizi xahiş edirik. Sığorta kartınız varmı?",
+   "context": "Operator qeydiyyatı təsdiqləyir, nəzakətlə xahiş edir və sığortanı soruşur."
+  },
+  {
+   "id": "ov2-400",
+   "group": "reply-clinic-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, qan analizini ac qarına vermək lazımdır. Laboratoriya səhər saat səkkizdən açıqdır. Sizi hansı günə yazım?",
+   "context": "Pasiyent analizə hazırlıq barədə soruşur, operator izah edib gün seçdirir."
+  },
+  {
+   "id": "ov2-401",
+   "group": "reply-clinic-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, qəbulu ləğv etmək istəyirsiniz. Artıq ləğv etdim. Başqa günə köçürmək istəyirsiniz?",
+   "context": "Operator ləğvi təsdiqləyir və yeni tarix təklif edir."
+  },
+  {
+   "id": "ov2-402",
+   "group": "reply-clinic-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, uşaq həkimi bu gün işləmir. Ən yaxın qəbul cümə axşamıdır. Sizi həmin günə yazaq?",
+   "context": "Valideyn təcili uşaq həkimi axtarır, operator ən yaxın vaxtı təklif edir."
+  },
+  {
+   "id": "ov2-403",
+   "group": "reply-clinic-7",
+   "type": "REPLY",
+   "split": "validation",
+   "text": "Bəli, klinikamız şənbə günü də açıqdır. İş saatları doqquzdan üçə qədərdir. Hansı mütəxəssisə yazılmaq istəyirsiniz?",
+   "context": "Operator iş qrafikini bildirir və lazımi həkimi soruşur."
+  },
+  {
+   "id": "ov2-404",
+   "group": "reply-clinic-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, reseptiniz elektron sistemə əlavə olundu. Dərmanı istənilən aptekdən ala bilərsiniz. Başqa sualınız varmı?",
+   "context": "Operator elektron reseptin hazır olduğunu bildirir."
+  },
+  {
+   "id": "ov2-405",
+   "group": "reply-delivery-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, bağlamanız artıq yoldadır. Kuryer bu gün saat altıya qədər çatdıracaq. Evdə olacaqsınız?",
+   "context": "Müştəri bağlamanın harada olduğunu soruşur, operator vaxtı bildirir."
+  },
+  {
+   "id": "ov2-406",
+   "group": "reply-delivery-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, çatdırılma ünvanını dəyişdim. Yeni ünvan Nizami küçəsi, on yeddi. Hər şey düzgündür?",
+   "context": "Operator ünvan dəyişikliyini təsdiq üçün yüksək səslə təkrarlayır."
+  },
+  {
+   "id": "ov2-407",
+   "group": "reply-delivery-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Təəssüf ki, bağlama anbarda gecikib. Sabah səhər sizə çatdırılacaq. Bu vaxt sizə uyğundur?",
+   "context": "Operator gecikməni etiraf edir və yeni vaxtı razılaşdırır."
+  },
+  {
+   "id": "ov2-408",
+   "group": "reply-delivery-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, sifarişinizin nömrəsini tapdım. Bağlama Gəncədən göndərilib. İzləmə linkini mesajla göndərim?",
+   "context": "Operator sifarişi tapıb məlumat verir və izləmə linki təklif edir."
+  },
+  {
+   "id": "ov2-409",
+   "group": "reply-delivery-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, kuryer sizə zəng edə bilməyib. Telefon nömrənizi yeniləyək. Hansı nömrəyə zəng etsin?",
+   "context": "Çatdırılma uğursuz olub, operator əlaqə nömrəsini dəqiqləşdirir."
+  },
+  {
+   "id": "ov2-410",
+   "group": "reply-delivery-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, bağlamanı poçt şöbəsindən də götürə bilərsiniz. Orada üç gün saxlanılır. Ən yaxın şöbənin ünvanını deyim?",
+   "context": "Operator alternativ götürmə yolunu izah edir."
+  },
+  {
+   "id": "ov2-411",
+   "group": "reply-delivery-7",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, qutu zədələnmiş gəlib. Şikayətinizi qeydə aldım. Zəhmət olmasa, şəklini göndərə bilərsiniz?",
+   "context": "Narazı müştərinin şikayətini qəbul edib operator sübut istəyir."
+  },
+  {
+   "id": "ov2-412",
+   "group": "reply-delivery-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, çatdırılma pulsuzdur. Ödənişi qapıda nağd və ya kartla edə bilərsiniz. Hansı üsul sizə rahatdır?",
+   "context": "Operator ödəniş şərtlərini izah edib seçim soruşur."
+  },
+  {
+   "id": "ov2-413",
+   "group": "reply-delivery-9",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, sifarişi ləğv etmək hələ mümkündür. Məbləğ üç iş günü ərzində kartınıza qaytarılacaq. Ləğv edək?",
+   "context": "Operator ləğv şərtlərini deyir və son təsdiqi istəyir."
+  },
+  {
+   "id": "ov2-414",
+   "group": "reply-telecom-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, tarifiniz dəyişdirildi. Yeni paket sabahdan qüvvəyə minəcək. Əlavə internet paketi də istəyirsiniz?",
+   "context": "Operator tarif dəyişikliyini təsdiqləyir və əlavə xidmət təklif edir."
+  },
+  {
+   "id": "ov2-415",
+   "group": "reply-telecom-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, ərazinizdə texniki işlər aparılır. İnternet axşam saat yeddiyə qədər bərpa olunacaq. Sizə bildiriş göndərək?",
+   "context": "İnternet kəsilib, operator səbəbi və bərpa vaxtını bildirir."
+  },
+  {
+   "id": "ov2-416",
+   "group": "reply-telecom-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, balansınızda on iki manat var. Növbəti abunə haqqı beş gündən sonra çıxılacaq. Başqa nəyi yoxlayım?",
+   "context": "Operator balansı oxuyur və əlavə yardım təklif edir."
+  },
+  {
+   "id": "ov2-417",
+   "group": "reply-telecom-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, modem işləmir. Zəhmət olmasa, onu söndürüb yenidən yandırın. İndi işıq yanırmı?",
+   "context": "Operator müştəriyə addım-addım texniki yardım göstərir."
+  },
+  {
+   "id": "ov2-418",
+   "group": "reply-telecom-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, nömrənizi başqa operatora köçürmək mümkündür. Proses iki gün çəkir. Şəxsiyyət vəsiqəniz yanınızdadır?",
+   "context": "Operator nömrə köçürmə prosesini neytral tonla izah edir."
+  },
+  {
+   "id": "ov2-419",
+   "group": "reply-telecom-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, rouminq xidmətini aktiv etdim. Xaricdə də zəng edə biləcəksiniz. Hansı ölkəyə səfər edirsiniz?",
+   "context": "Səfərə hazırlaşan müştəriyə operator rouminqi aktivləşdirir."
+  },
+  {
+   "id": "ov2-420",
+   "group": "reply-telecom-7",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, ustamız sabah sizə gələcək. Saat on ilə on iki arasında. Bu vaxt sizin üçün rahatdır?",
+   "context": "Operator texniki ustanın gəliş vaxtını razılaşdırır."
+  },
+  {
+   "id": "ov2-421",
+   "group": "reply-telecom-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, abunəlik artıq dayandırıldı. Bu ay üçün əlavə ödəniş olmayacaq. Başqa sualınız varmı?",
+   "context": "Operator abunəliyin dayandırılmasını təsdiqləyir."
+  },
+  {
+   "id": "ov2-422",
+   "group": "reply-telecom-9",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Gözlədiyiniz üçün təşəkkür edirəm. Problemi texniki şöbəyə ötürdüm. Sizinlə hansı nömrədən əlaqə saxlayaq?",
+   "context": "Uzun gözləmədən sonra operator məsələni ötürdüyünü bildirir."
+  },
+  {
+   "id": "ov2-423",
+   "group": "reply-address-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, ünvanınızı yazdım. Yasamal rayonu, Şərifzadə küçəsi, iyirmi dörd. Mənzil nömrəsini də deyərsiniz?",
+   "context": "Operator ünvanı yoxlama üçün təkrarlayır və çatışmayan hissəni soruşur."
+  },
+  {
+   "id": "ov2-424",
+   "group": "reply-address-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, görüşü on yeddi iyuna keçirdim. Saat yenə də on birdir. Sizə təsdiq mesajı göndərək?",
+   "context": "Operator görüş tarixinin dəyişdirildiyini təsdiqləyir."
+  },
+  {
+   "id": "ov2-425",
+   "group": "reply-address-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, doğum tarixinizi yoxladım. Sistemdə səhv yazılmışdı, artıq düzəldildi. Başqa məlumatları da yoxlayaq?",
+   "context": "Operator məlumatdakı səhvi düzəltdiyini bildirir."
+  },
+  {
+   "id": "ov2-426",
+   "group": "reply-address-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, ofisimiz Nərimanov metrosunun yanındadır. Binanın birinci mərtəbəsində yerləşir. Yolu mesajla göndərim?",
+   "context": "Müştəri ofisin yerini soruşur, operator yol izah edir."
+  },
+  {
+   "id": "ov2-427",
+   "group": "reply-address-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, müqavilənin müddəti otuz bir dekabrda bitir. Onu bir il uzatmaq olar. Uzatmaq istəyirsiniz?",
+   "context": "Operator müqavilənin bitmə tarixini xatırladıb uzatma təklif edir."
+  },
+  {
+   "id": "ov2-428",
+   "group": "reply-address-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, poçt indeksi düzgündür. Bağlama həmin ünvana göndəriləcək. Başqa dəyişiklik varmı?",
+   "context": "Operator ünvan məlumatlarının düzgünlüyünü təsdiqləyir."
+  },
+  {
+   "id": "ov2-429",
+   "group": "reply-address-7",
+   "type": "REPLY",
+   "split": "validation",
+   "text": "Aydındır, bayram günləri ofis bağlı olacaq. İyirmi martdan iyirmi beş marta qədər. Sizə ondan sonra zəng edək?",
+   "context": "Operator bayram qrafikini bildirir və geri zəng təklif edir."
+  },
+  {
+   "id": "ov2-430",
+   "group": "reply-address-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, ünvanı tapdım, amma mərtəbəni göstərməmisiniz. Bu, kuryer üçün vacibdir. Neçənci mərtəbədə yaşayırsınız?",
+   "context": "Operator ünvandakı çatışmayan məlumatı nəzakətlə soruşur."
+  },
+  {
+   "id": "ov2-431",
+   "group": "reply-retail-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, bu model anbarda var. Qiyməti iki yüz əlli manatdır. Sizin üçün saxlayaq?",
+   "context": "Mağaza operatoru məhsulun mövcudluğunu təsdiqləyir və rezerv təklif edir."
+  },
+  {
+   "id": "ov2-432",
+   "group": "reply-retail-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, malı on dörd gün ərzində qaytarmaq olar. Çek və qablaşdırma lazım olacaq. Çek sizdədir?",
+   "context": "Operator qaytarma qaydalarını izah edir."
+  },
+  {
+   "id": "ov2-433",
+   "group": "reply-retail-3",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, endirim bu həftənin sonuna qədər davam edir. Bütün ayaqqabılara iyirmi faiz endirim var. Hansı ölçü lazımdır?",
+   "context": "Operator kampaniya barədə məlumat verib ölçü soruşur."
+  },
+  {
+   "id": "ov2-434",
+   "group": "reply-retail-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Təəssüf ki, qırmızı rəng qalmayıb. Amma göy və qara rəng var. Onlardan birini istərdiniz?",
+   "context": "Operator istənilən rəngin olmadığını bildirib alternativ təklif edir."
+  },
+  {
+   "id": "ov2-435",
+   "group": "reply-retail-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, bonus kartınızda üç yüz bal var. Onları növbəti alışda istifadə edə bilərsiniz. Balları indi tətbiq edək?",
+   "context": "Operator bonus balansını bildirir və istifadəni təklif edir."
+  },
+  {
+   "id": "ov2-436",
+   "group": "reply-retail-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, mağazamız gecə saat ona qədər açıqdır. Bazar günü də işləyirik. Hansı filiala gəlməyi düşünürsünüz?",
+   "context": "Operator iş saatlarını deyir və filialı soruşur."
+  },
+  {
+   "id": "ov2-437",
+   "group": "reply-retail-7",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, məhsulda zavod qüsuru var. Onu pulsuz dəyişəcəyik. Mağazaya nə vaxt gələ bilərsiniz?",
+   "context": "Operator müştərinin şikayətini qəbul edib həll yolu təklif edir."
+  },
+  {
+   "id": "ov2-438",
+   "group": "reply-retail-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, hissə-hissə ödəniş mümkündür. Altı ay faizsiz ödəyə bilərsiniz. Şərtləri izah edim?",
+   "context": "Operator taksit imkanını bildirir və ətraflı izah təklif edir."
+  },
+  {
+   "id": "ov2-439",
+   "group": "reply-life-1",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, masanızı sifariş etdim. Cümə günü saat səkkizdə, dörd nəfərlik. Pəncərə kənarında olsun?",
+   "context": "Restoran operatoru masa sifarişini təsdiqləyir və üstünlük soruşur."
+  },
+  {
+   "id": "ov2-440",
+   "group": "reply-life-2",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, işıq borcunuz yoxdur. Son ödəniş dünən qəbul edilib. Başqa kommunal xidməti yoxlayım?",
+   "context": "Kommunal xidmət operatoru borc vəziyyətini bildirir."
+  },
+  {
+   "id": "ov2-441",
+   "group": "reply-life-3",
+   "type": "REPLY",
+   "split": "validation",
+   "text": "Bəli, taksi artıq yoldadır. Sürücü beş dəqiqəyə çatacaq. Maşının nömrəsini mesajla göndərim?",
+   "context": "Taksi xidməti operatoru gəliş vaxtını bildirir."
+  },
+  {
+   "id": "ov2-442",
+   "group": "reply-life-4",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Başa düşdüm, qaz sayğacı ilə bağlı problem var. Ustanı sabaha yazdım. Səhər saatları sizə uyğundur?",
+   "context": "Operator sayğac problemini qeydə alıb usta vaxtını razılaşdırır."
+  },
+  {
+   "id": "ov2-443",
+   "group": "reply-life-5",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, idman zalı abunəliyiniz donduruldu. Bir aydan sonra avtomatik bərpa olunacaq. Başqa sualınız varmı?",
+   "context": "Operator abunəliyin dondurulmasını təsdiqləyir."
+  },
+  {
+   "id": "ov2-444",
+   "group": "reply-life-6",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, su kəsintisi axşama qədər davam edəcək. Təmir işləri gedir, üzr istəyirik. Su gələndə sizə xəbər verək?",
+   "context": "Operator kəsinti barədə məlumat verib bildiriş təklif edir."
+  },
+  {
+   "id": "ov2-445",
+   "group": "reply-life-7",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Aydındır, bilet geri qaytarıldı. Pul iki gün ərzində kartınıza köçürüləcək. Başqa tarix üçün bilet lazımdır?",
+   "context": "Operator bilet qaytarılmasını təsdiqləyir və yeni bilet təklif edir."
+  },
+  {
+   "id": "ov2-446",
+   "group": "reply-life-8",
+   "type": "REPLY",
+   "split": "train",
+   "text": "Bəli, təmizlik xidməti şənbəyə yazıldı. Komanda saat doqquzda gələcək. Mənzil neçə otaqlıdır?",
+   "context": "Operator ev təmizliyi sifarişini təsdiqləyib detal soruşur."
+  },
+  {
+   "id": "ov2-447",
+   "group": "reply-life-9",
+   "type": "REPLY",
+   "split": "validation",
+   "text": "Bəli, baytar çağırışı qəbul olundu. Həkim təxminən bir saata gələcək. Pişiyinizin vəziyyəti indi necədir?",
+   "context": "Narahat heyvan sahibinə operator həkimin gələcəyini bildirir."
+  },
+  {
+   "id": "ov2-448",
+   "group": "warm-1",
+   "type": "WARM",
+   "split": "validation",
+   "text": "Narahatlığınızı çox yaxşı başa düşürəm, bu məsələni mütləq həll edəcəyik.",
+   "context": "Əsəbi müştəriyə səmimi şəkildə dəstək verilir."
+  },
+  {
+   "id": "ov2-449",
+   "group": "warm-2",
+   "type": "WARM",
+   "split": "train",
+   "text": "Gecikməyə görə səmimi qəlbdən üzr istəyirik.",
+   "context": "Çatdırılma gecikib, operator sakit və səmimi üzr istəyir."
+  },
+  {
+   "id": "ov2-450",
+   "group": "warm-3",
+   "type": "WARM",
+   "split": "train",
+   "text": "Sizi gözlətdiyim üçün üzr istəyirəm, səbriniz üçün təşəkkür edirəm.",
+   "context": "Uzun gözləmədən sonra xəttə qayıdan operator minnətdarlıq bildirir."
+  },
+  {
+   "id": "ov2-451",
+   "group": "warm-4",
+   "type": "WARM",
+   "split": "train",
+   "text": "Sizə şad xəbərim var, kredit müraciətiniz təsdiqləndi.",
+   "context": "Operator müştəriyə sevindirici xəbəri isti tonla çatdırır."
+  },
+  {
+   "id": "ov2-452",
+   "group": "warm-5",
+   "type": "WARM",
+   "split": "train",
+   "text": "Bizi seçdiyiniz üçün çox sağ olun.",
+   "context": "Söhbətin sonunda səmimi təşəkkür."
+  },
+  {
+   "id": "ov2-453",
+   "group": "warm-6",
+   "type": "WARM",
+   "split": "train",
+   "text": "Başınıza belə hal gəldiyinə görə həqiqətən təəssüf edirəm.",
+   "context": "Dələduzluq qurbanı olan müştəriyə empatiya göstərilir."
+  },
+  {
+   "id": "ov2-454",
+   "group": "warm-7",
+   "type": "WARM",
+   "split": "validation",
+   "text": "Narahat olmayın, pulunuz təhlükəsizdir və tezliklə hesabınıza qayıdacaq.",
+   "context": "Həyəcanlı müştəri sakitləşdirilir."
+  },
+  {
+   "id": "ov2-455",
+   "group": "warm-8",
+   "type": "WARM",
+   "split": "train",
+   "text": "Bağlamanız tapıldı, sabah sizə çatdırılacaq.",
+   "context": "İtmiş sayılan bağlama barədə sevindirici xəbər verilir."
+  },
+  {
+   "id": "ov2-456",
+   "group": "warm-9",
+   "type": "WARM",
+   "split": "train",
+   "text": "Allah şəfa versin, tezliklə sağalmağınızı arzulayıram.",
+   "context": "Xəstə pasiyentə klinika operatoru səmimi arzu bildirir."
+  },
+  {
+   "id": "ov2-457",
+   "group": "warm-10",
+   "type": "WARM",
+   "split": "train",
+   "text": "Bu çətinliyə görə üzr istəyirik, sizə əlavə endirim təqdim edirik.",
+   "context": "Narazı müştəriyə üzrlə birlikdə kompensasiya təklif olunur."
+  },
+  {
+   "id": "ov2-458",
+   "group": "warm-11",
+   "type": "WARM",
+   "split": "train",
+   "text": "Gözəl xəbər, analiz nəticələriniz tamamilə normaldır.",
+   "context": "Narahat pasiyentə yüngül sevinclə yaxşı nəticə bildirilir."
+  },
+  {
+   "id": "ov2-459",
+   "group": "warm-12",
+   "type": "WARM",
+   "split": "train",
+   "text": "Vaxt ayırıb bizə zəng etdiyiniz üçün minnətdaram.",
+   "context": "Rəy bildirən müştəriyə səmimi təşəkkür edilir."
+  },
+  {
+   "id": "ov2-460",
+   "group": "warm-13",
+   "type": "WARM",
+   "split": "train",
+   "text": "Haqlısınız, belə olmamalı idi, bunun üçün üzr istəyirəm.",
+   "context": "Operator şirkətin səhvini açıq şəkildə etiraf edir."
+  },
+  {
+   "id": "ov2-461",
+   "group": "warm-14",
+   "type": "WARM",
+   "split": "train",
+   "text": "Sizi çox yaxşı anlayıram, mən də sizin yerinizdə narahat olardım.",
+   "context": "Müştərinin hisslərini qəbul edən empatik cavab."
+  },
+  {
+   "id": "ov2-462",
+   "group": "warm-15",
+   "type": "WARM",
+   "split": "train",
+   "text": "Fikrinizi bölüşdüyünüz üçün təşəkkür edirəm, bu bizim üçün çox vacibdir.",
+   "context": "Təklif verən müştəriyə dəyər verildiyi hiss etdirilir."
+  },
+  {
+   "id": "ov2-463",
+   "group": "warm-16",
+   "type": "WARM",
+   "split": "train",
+   "text": "Təbrik edirəm, yeni kartınız artıq hazırdır.",
+   "context": "Bank operatoru xoş xəbəri gülümsəyərək bildirir."
+  },
+  {
+   "id": "ov2-464",
+   "group": "warm-17",
+   "type": "WARM",
+   "split": "validation",
+   "text": "Hər şey qaydasındadır, artıq heç nədən narahat olmayın.",
+   "context": "Problem həll olunduqdan sonra müştəri arxayınlaşdırılır."
+  },
+  {
+   "id": "ov2-465",
+   "group": "warm-18",
+   "type": "WARM",
+   "split": "train",
+   "text": "Səbirli olduğunuz üçün çox sağ olun, demək olar ki, hazırdır.",
+   "context": "Uzun proses zamanı müştəriyə minnətdarlıq və ümid verilir."
+  },
+  {
+   "id": "ov2-466",
+   "group": "warm-19",
+   "type": "WARM",
+   "split": "train",
+   "text": "İnternetiniz bərpa olundu, narahatlığa görə bir daha üzr istəyirik.",
+   "context": "Telekom operatoru xoş xəbəri üzrlə birlikdə verir."
+  },
+  {
+   "id": "ov2-467",
+   "group": "warm-20",
+   "type": "WARM",
+   "split": "train",
+   "text": "Bayramınız mübarək, ailənizlə birlikdə xoş günlər arzulayıram.",
+   "context": "Bayram ərəfəsində söhbət isti arzu ilə bitirilir."
+  },
+  {
+   "id": "ov2-468",
+   "group": "warm-21",
+   "type": "WARM",
+   "split": "train",
+   "text": "Uşağınızın tez sağalmasını arzulayıram, həkimimiz sizə mütləq kömək edəcək.",
+   "context": "Narahat valideynə klinika operatoru dəstək verir."
+  },
+  {
+   "id": "ov2-469",
+   "group": "warm-22",
+   "type": "WARM",
+   "split": "train",
+   "text": "Çox şadam ki, problem həll olundu.",
+   "context": "Müştəri məmnun qaldıqdan sonra operator səmimi sevinir."
+  },
+  {
+   "id": "ov2-470",
+   "group": "warm-23",
+   "type": "WARM",
+   "split": "train",
+   "text": "Səhvə görə üzr istəyirik, məbləğ artıq geri qaytarıldı.",
+   "context": "Səhv tutulan ödəniş barədə üzr və həll birlikdə bildirilir."
+  },
+  {
+   "id": "ov2-471",
+   "group": "warm-24",
+   "type": "WARM",
+   "split": "train",
+   "text": "Sizin kimi müştərilərimiz olduğu üçün çox şadıq.",
+   "context": "Uzun illik sadiq müştəriyə minnətdarlıq ifadə olunur."
+  },
+  {
+   "id": "ov2-472",
+   "group": "warm-25",
+   "type": "WARM",
+   "split": "train",
+   "text": "Belə bir itki yaşadığınız üçün çox təəssüf edirəm, başınız sağ olsun.",
+   "context": "Yaxınını itirmiş müştəriyə alçaq və hörmətli tonla başsağlığı verilir."
+  },
+  {
+   "id": "ov2-473",
+   "group": "warm-26",
+   "type": "WARM",
+   "split": "train",
+   "text": "Narahat olmayın, mən buradayam və sizə addım-addım kömək edəcəyəm.",
+   "context": "Texnologiyadan çətinlik çəkən yaşlı müştəriyə dəstək verilir."
+  },
+  {
+   "id": "ov2-474",
+   "group": "warm-27",
+   "type": "WARM",
+   "split": "train",
+   "text": "Xoş xəbər, sifarişiniz gözləniləndən tez çatdırılacaq.",
+   "context": "Operator müştəriyə gözlənilməz yaxşı xəbəri sevinclə deyir."
+  },
+  {
+   "id": "ov2-475",
+   "group": "warm-28",
+   "type": "WARM",
+   "split": "train",
+   "text": "Anlayışınız üçün təşəkkür edirəm, sizə uğurlar arzulayıram.",
+   "context": "Narahatlığa baxmayaraq səbirli olan müştəri ilə xoş vidalaşma."
+  },
+  {
+   "id": "ov2-476",
+   "group": "warm-29",
+   "type": "WARM",
+   "split": "validation",
+   "text": "Dəyməz, bu mənim işimdir, hər zaman xidmətinizdəyik.",
+   "context": "Müştəri təşəkkür edəndə operator təvazökarlıqla cavab verir."
+  },
+  {
+   "id": "ov2-477",
+   "group": "warm-30",
+   "type": "WARM",
+   "split": "validation",
+   "text": "Xoş gününüz olsun, sizə yenidən kömək etməkdən məmnun olarıq.",
+   "context": "Söhbətin sonunda isti və peşəkar vidalaşma."
+  }
+ ]
+}

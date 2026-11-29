@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AzCall Səs Seçimi</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a65; --line: #e4e2db;
+    --accent: #1f6feb; --rec: #d93025; --ok: #1a7f37; --warn: #b26a00;
+    --op: #e8f0fe; --op-ink: #1a4fb4; --cu: #fdf0e6; --cu-ink: #9a4a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413; --panel: #1e1e1c; --ink: #ecebe6; --muted: #a09f99; --line: #33322e;
+      --accent: #6ea8fe; --rec: #ff6b5e; --ok: #4ac26b; --warn: #e3a33b;
+      --op: #1c2a44; --op-ink: #9cc0ff; --cu: #3a2a1c; --cu-ink: #ffc08a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 { font-size: 22px; margin: 0; }
+  .muted { color: var(--muted); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  input[type=text] { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+                     background: var(--bg); color: var(--ink); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+  .goal { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-top: 10px; }
+  .goal > div { height: 100%; background: var(--ok); width: 0; transition: width .4s; }
+  .role { display: inline-block; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+  .role.operator { background: var(--op); color: var(--op-ink); }
+  .role.customer { background: var(--cu); color: var(--cu-ink); }
+  .context { color: var(--muted); font-size: 15px; margin: 10px 0 0; font-style: italic; }
+  #prompt { font-size: 28px; line-height: 1.4; margin: 14px 0 6px; padding: 6px; border-radius: 8px;
+            outline: none; min-height: 1.4em; }
+  #prompt:focus { background: var(--bg); box-shadow: 0 0 0 2px var(--accent); }
+  .hint { font-size: 13px; color: var(--muted); }
+  .meter { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; margin: 16px 0 8px; }
+  .meter > div { height: 100%; width: 0; background: var(--ok); transition: width .05s; }
+  button { font: inherit; font-weight: 600; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+           padding: 12px 18px; border-radius: 10px; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.rec { background: var(--rec); border-color: var(--rec); color: #fff; min-width: 190px; }
+  kbd { font-size: 12px; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 6px; opacity: .8; }
+  #status { min-height: 1.5em; margin-top: 10px; font-size: 14px; }
+  .ok { color: var(--ok); } .warn { color: var(--warn); } .err { color: var(--rec); }
+  details { margin-top: 16px; }
+  li { margin: 4px 0; }
+  @media (max-width: 560px) { #prompt { font-size: 22px; } .stats { grid-template-columns: 1fr 1fr; } }
+</style>
+<style>
+  .players { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+  .player { border: 1px solid var(--line); border-radius: 12px; padding: 16px; text-align: center; }
+  .player h2 { margin: 0 0 10px; font-size: 18px; }
+  .player audio { width: 100%; }
+  .choices { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 18px; }
+  .choices button { min-width: 170px; }
+  #text { font-size: 20px; line-height: 1.5; margin: 6px 0 0; }
+  nav a { color: var(--accent); text-decoration: none; margin-left: 14px; font-size: 15px; }
+  @media (max-width: 560px) { .players { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AzCall Səs Seçimi</h1>
+    <nav><a href="/">Səs yazısı</a><a href="/ab">Səs seçimi</a><a href="/lexicon">Tələffüz</a></nav>
+  </header>
+  <section class="panel">
+    <p class="muted" style="margin:0">Eyni mətni iki fərqli səs oxuyur. Modellərin adları gizlidir, yerləri hər dəfə dəyişir.
+    Hər ikisini sona qədər dinləyin, sonra <b>daha insansı, daha təbii, azərbaycanlı kimi</b> səslənəni seçin.</p>
+    <p id="text"></p>
+    <div class="players">
+      <div class="player"><h2>A</h2><audio id="audio-a" controls preload="auto"></audio></div>
+      <div class="player"><h2>B</h2><audio id="audio-b" controls preload="auto"></audio></div>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <label style="flex:1">Səbəb (istəyə bağlı): <input type="text" id="reason" placeholder="məs. B-nin tələffüzü təbii, A tələsir" style="width:100%"></label>
+    </div>
+    <div class="choices">
+      <button class="primary" id="pick-a">A daha yaxşıdır<kbd>1</kbd></button>
+      <button id="pick-tie">Eynidir<kbd>0</kbd></button>
+      <button class="primary" id="pick-b">B daha yaxşıdır<kbd>2</kbd></button>
+    </div>
+    <p id="status" class="muted" style="text-align:center"></p>
+  </section>
+  <section class="panel">
+    <b>Səsvermə sayı: <span id="votes">0</span></b>
+    <p class="hint">Hər seçim mənə gəlir. 20-30 seçimdən sonra hansı modelin daha insansı olduğu aydın görünür və mən tam təlimi ona verirəm.
+    Ən yaxşı nəticə üçün qulaqlıqla dinləyin.</p>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let pair = null, heard = {a: false, b: false};
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  const d = await r.json(); if (d.error) throw new Error(d.error); return d;
+}
+function setButtons(on) { ["pick-a", "pick-b", "pick-tie"].forEach(id => $(id).disabled = !on); }
+async function next() {
+  setButtons(false); heard = {a: false, b: false}; $("reason").value = "";
+  const only = new URLSearchParams(location.search).get("only");
+  const d = await api("/api/ab/next" + (only ? "?only=" + encodeURIComponent(only) : "")); $("votes").textContent = d.votes;
+  pair = d.pair;
+  if (!pair) { $("text").textContent = "Hələ müqayisə üçün kifayət qədər səs yoxdur."; return; }
+  $("text").textContent = pair.text;
+  $("audio-a").src = `/api/ab/audio?token=${pair.token}&side=a`;
+  $("audio-b").src = `/api/ab/audio?token=${pair.token}&side=b`;
+  $("status").textContent = "Hər iki səsi dinləyin.";
+}
+for (const side of ["a", "b"]) {
+  $("audio-" + side).addEventListener("ended", () => { heard[side] = true; if (heard.a && heard.b) { setButtons(true); $("status").textContent = "Seçiminizi edin."; } });
+  $("audio-" + side).addEventListener("play", () => { const other = side === "a" ? "b" : "a"; $("audio-" + other).pause(); });
+}
+async function vote(choice) {
+  if (!pair) return;
+  setButtons(false);
+  try { const d = await api("/api/ab/vote", {token: pair.token, choice, reason: $("reason").value}); $("votes").textContent = d.votes; }
+  catch (e) { $("status").textContent = e.message; }
+  next();
+}
+$("pick-a").onclick = () => vote("a"); $("pick-b").onclick = () => vote("b"); $("pick-tie").onclick = () => vote("tie");
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT") return;
+  if (e.key === "1" && !$("pick-a").disabled) vote("a");
+  if (e.key === "2" && !$("pick-b").disabled) vote("b");
+  if (e.key === "0" && !$("pick-tie").disabled) vote("tie");
+});
+next();
+</script>
+</body>
+</html>

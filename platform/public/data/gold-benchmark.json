@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "dataset": "google/fleurs",
+    "configuration": "az_az",
+    "source_split": "validation",
+    "audio_transform": "8khz_mono_pcm16",
+    "clip_count": 24,
+    "audio_duration_sec": 243.36,
+    "reference_words": 349,
+    "license": "CC-BY-4.0"
+  },
+  "selected": {
+    "id": "consensus",
+    "label": "Gemini 3.7 + Scribe v2 + GPT Transcribe",
+    "micro_wer": 0.063,
+    "micro_cer": 0.0229,
+    "word_accuracy": 0.937,
+    "substitution_rate": 0.0487,
+    "deletion_rate": 0.0115,
+    "insertion_rate": 0.0029,
+    "exact_match_count": 14
+  },
+  "models": [
+    {
+      "id": "consensus",
+      "label": "Gemini 3.7 + Scribe v2 + GPT Transcribe",
+      "micro_wer": 0.063,
+      "micro_cer": 0.0229,
+      "word_accuracy": 0.937,
+      "substitution_rate": 0.0487,
+      "deletion_rate": 0.0115,
+      "insertion_rate": 0.0029,
+      "exact_match_count": 14
+    },
+    {
+      "id": "gemini37",
+      "label": "Gemini 3.7 Flash audio",
+      "micro_wer": 0.0745,
+      "micro_cer": 0.0265,
+      "word_accuracy": 0.9255,
+      "substitution_rate": 0.0602,
+      "deletion_rate": 0.0115,
+      "insertion_rate": 0.0029,
+      "exact_match_count": 13
+    },
+    {
+      "id": "scribe",
+      "label": "ElevenLabs Scribe v2",
+      "micro_wer": 0.0774,
+      "micro_cer": 0.0364,
+      "word_accuracy": 0.9226,
+      "substitution_rate": 0.043,
+      "deletion_rate": 0.0315,
+      "insertion_rate": 0.0029,
+      "exact_match_count": 13
+    },
+    {
+      "id": "gemini36",
+      "label": "Gemini 3.6 Flash audio",
+      "micro_wer": 0.0946,
+      "micro_cer": 0.0348,
+      "word_accuracy": 0.9054,
+      "substitution_rate": 0.0688,
+      "deletion_rate": 0.0143,
+      "insertion_rate": 0.0115,
+      "exact_match_count": 8
+    },
+    {
+      "id": "gpt",
+      "label": "GPT Transcribe",
+      "micro_wer": 0.1003,
+      "micro_cer": 0.0301,
+      "word_accuracy": 0.8997,
+      "substitution_rate": 0.0802,
+      "deletion_rate": 0.0143,
+      "insertion_rate": 0.0057,
+      "exact_match_count": 8
+    },
+    {
+      "id": "localdoc-turbo",
+      "label": "LocalDoc Azerbaijani Whisper Turbo",
+      "micro_wer": 0.1576,
+      "micro_cer": 0.0372,
+      "word_accuracy": 0.8424,
+      "substitution_rate": 0.1375,
+      "deletion_rate": 0.0201,
+      "insertion_rate": 0.0,
+      "exact_match_count": 5
+    },
+    {
+      "id": "whisper-large-v3",
+      "label": "Whisper Large v3",
+      "micro_wer": 0.2264,
+      "micro_cer": 0.0506,
+      "word_accuracy": 0.7736,
+      "substitution_rate": 0.2034,
+      "deletion_rate": 0.0143,
+      "insertion_rate": 0.0086,
+      "exact_match_count": 1
+    },
+    {
+      "id": "localdoc-small",
+      "label": "LocalDoc Azerbaijani Whisper Small",
+      "micro_wer": 0.235,
+      "micro_cer": 0.0657,
+      "word_accuracy": 0.765,
+      "substitution_rate": 0.192,
+      "deletion_rate": 0.0229,
+      "insertion_rate": 0.0201,
+      "exact_match_count": 3
+    },
+    {
+      "id": "samil24-medium",
+      "label": "samil24 Azerbaijani Whisper Medium",
+      "micro_wer": 0.298,
+      "micro_cer": 0.0854,
+      "word_accuracy": 0.702,
+      "substitution_rate": 0.2636,
+      "deletion_rate": 0.0143,
+      "insertion_rate": 0.0201,
+      "exact_match_count": 0
+    }
+  ],
+  "scope": {
+    "metric": "human-reference text WER/CER",
+    "covers": "Azerbaijani 8 kHz mono read speech transcription",
+    "does_not_cover": "call-center speaker roles, overlap, or private-call SA-WER",
+    "private_transcripts_included": false
+  }
+}

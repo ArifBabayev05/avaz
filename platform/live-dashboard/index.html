@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <title>AzCall · Transcript Intelligence</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">Əsas məzmuna keç</a>
+    <div class="app-shell">
+      <aside class="product-nav" aria-label="Əsas naviqasiya">
+        <button class="brand-button" data-view="review" aria-label="AzCall review workspace" title="AzCall">
+          <span class="brand-symbol"><i data-lucide="audio-lines" aria-hidden="true"></i></span>
+          <strong>AzCall</strong>
+        </button>
+
+        <nav>
+          <button class="nav-button active" data-view="review" aria-label="Transkript yoxlaması" title="Transkript yoxlaması">
+            <i data-lucide="captions" aria-hidden="true"></i><span>Review</span>
+          </button>
+          <button class="nav-button" data-view="quality" aria-label="Keyfiyyət göstəriciləri" title="Keyfiyyət göstəriciləri">
+            <i data-lucide="chart-no-axes-combined" aria-hidden="true"></i><span>Keyfiyyət</span>
+          </button>
+          <button class="nav-button" data-view="system" aria-label="Sistem pipeline" title="Sistem pipeline">
+            <i data-lucide="workflow" aria-hidden="true"></i><span>Sistem</span>
+          </button>
+        </nav>
+
+        <div class="local-state" title="Audio və transkript lokal sessiyada qalır">
+          <span></span><small>Lokal</small>
+        </div>
+      </aside>
+
+      <div class="product-surface">
+        <header class="topbar">
+          <div class="view-heading">
+            <p id="viewEyebrow">Transcript intelligence</p>
+            <h1 id="viewTitle">Zəng yoxlaması</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="search-jump" id="searchJump" aria-label="Transkriptdə axtar" title="Transkriptdə axtar">
+              <i data-lucide="search" aria-hidden="true"></i><span>Transkriptdə axtar</span>
+            </button>
+            <span class="service-state" id="serviceState"><i></i><span>Yoxlanılır</span></span>
+            <button class="icon-button" id="refreshButton" aria-label="Məlumatları yenilə" title="Məlumatları yenilə">
+              <i data-lucide="refresh-cw" aria-hidden="true"></i>
+            </button>
+          </div>
+        </header>
+
+        <main id="mainContent" tabindex="-1">
+          <section class="view active" id="reviewView" data-view-panel="review">
+            <div class="review-workspace">
+              <aside class="call-queue" aria-label="Zəng növbəsi">
+                <div class="queue-heading">
+                  <div><p>Zənglər</p><strong id="archiveCount">0 qeyd</strong></div>
+                  <span id="queueReviewCount">0 review</span>
+                </div>
+                <div class="segmented-control" role="group" aria-label="Zəng filtri">
+                  <button class="active" data-filter="all">Hamısı</button>
+                  <button data-filter="review_required">Riskli</button>
+                  <button data-filter="accepted">Təmiz</button>
+                </div>
+                <div class="call-list" id="studioCallList"></div>
+                <div class="queue-footer" id="reviewApiState"><i></i><span>Review API</span></div>
+              </aside>
+
+              <section class="conversation-pane">
+                <header class="conversation-header">
+                  <div class="conversation-title">
+                    <span class="call-icon"><i data-lucide="phone-call" aria-hidden="true"></i></span>
+                    <div><h2 id="studioCallTitle">Zəng seçilməyib</h2><p id="studioCallMeta">Audio məlumatı gözlənilir</p></div>
+                  </div>
+                  <label class="model-control">
+                    <span>Model nəticəsi</span>
+                    <select id="modelSelect" aria-label="Model nəticəsi"></select>
+                  </label>
+                </header>
+
+                <div class="transcript-toolbar">
+                  <label class="transcript-search">
+                    <i data-lucide="search" aria-hidden="true"></i>
+                    <input id="transcriptSearch" type="search" placeholder="Söz, rəqəm və ya ifadə axtar" aria-label="Transkriptdə axtar" />
+                    <button type="button" id="clearSearch" aria-label="Axtarışı təmizlə" title="Axtarışı təmizlə"><i data-lucide="x" aria-hidden="true"></i></button>
+                  </label>
+                  <div class="transcript-summary">
+                    <span><i class="role-dot operator"></i>Operator</span>
+                    <span><i class="role-dot customer"></i>Müştəri</span>
+                    <strong id="segmentCount">0 segment</strong>
+                  </div>
+                </div>
+
+                <div class="transcript-list" id="transcriptList" aria-live="polite"></div>
+              </section>
+
+              <aside class="analysis-rail" aria-label="Zəng analizi">
+                <header class="analysis-heading">
+                  <div><p>Analiz</p><h2>Zəng siqnalları</h2></div>
+                  <span class="review-badge" id="studioDecision"><i data-lucide="scan-search" aria-hidden="true"></i>Yoxlama</span>
+                </header>
+
+                <section class="quality-score">
+                  <div><span>Pipeline score</span><strong id="studioScore">--</strong></div>
+                  <div class="score-track"><i id="studioScoreBar"></i></div>
+                  <p>Bu score Gold söz dəqiqliyi deyil, avtomatik risk siqnalıdır.</p>
+                </section>
+
+                <dl class="analysis-metrics" id="studioMetrics"></dl>
+
+                <section class="rail-section">
+                  <div class="rail-section-title"><span>Risk intervalları</span><strong id="riskCount">0</strong></div>
+                  <div class="risk-list" id="riskList"></div>
+                </section>
+
+                <section class="rail-section providers-section">
+                  <div class="rail-section-title"><span>Providerlər</span></div>
+                  <div class="provider-list" id="providerList"></div>
+                </section>
+              </aside>
+
+              <section class="audio-dock" aria-label="Audio idarəetməsi">
+                <audio id="audioElement" preload="metadata"></audio>
+                <div class="transport-controls">
+                  <button id="skipBack" aria-label="5 saniyə geri" title="5 saniyə geri"><i data-lucide="rotate-ccw" aria-hidden="true"></i><small>5</small></button>
+                  <button class="play-button" id="playButton" aria-label="Səsləndir" title="Səsləndir"><i data-lucide="play" aria-hidden="true"></i></button>
+                  <button id="skipForward" aria-label="5 saniyə irəli" title="5 saniyə irəli"><i data-lucide="rotate-cw" aria-hidden="true"></i><small>5</small></button>
+                </div>
+                <div class="clock"><strong id="currentClock">00:00</strong><span>/</span><span id="durationClock">00:00</span></div>
+                <div class="timeline-block">
+                  <div class="waveform-wrap">
+                    <canvas id="waveformCanvas" aria-label="Audio waveform"></canvas>
+                    <i class="playhead" id="playhead"></i>
+                  </div>
+                  <div class="timeline-track" aria-label="Danışıq intervalları"><div id="speechTrack"></div></div>
+                  <div class="timeline-track risk" aria-label="Risk intervalları"><div id="riskTrack"></div></div>
+                </div>
+                <label class="speed-control"><span>Sürət</span><select id="speedSelect" aria-label="Səsləndirmə sürəti"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+                <label class="volume-control"><i data-lucide="volume-2" aria-hidden="true"></i><input id="volumeInput" type="range" min="0" max="1" step="0.05" value="0.9" aria-label="Səs səviyyəsi" /></label>
+              </section>
+            </div>
+          </section>
+
+          <section class="view" id="qualityView" data-view-panel="quality">
+            <div class="page-frame">
+              <section class="quality-overview">
+                <div class="quality-primary">
+                  <p>Owner-reviewed targeted hard set</p>
+                  <div><strong id="headlineAccuracy">73.2%</strong><span>mikro söz dəqiqliyi</span></div>
+                  <small id="evidenceCopy">Ölçülmüş production route və insan Gold müqayisəsi.</small>
+                </div>
+                <dl class="quality-highlights" id="evidenceMetrics"></dl>
+              </section>
+
+              <div class="quality-grid">
+                <section class="quality-detail">
+                  <header class="section-heading"><div><p>Measured evidence</p><h2>Dəqiqlik profili</h2></div><span>Diagnostic only</span></header>
+                  <div class="quality-bars" id="qualityBars"></div>
+                </section>
+                <aside class="release-gate">
+                  <p>Accuracy hədəfi</p><strong>85%+</strong><span>Mövcud 30 owner Gold intervalında ölçülür.</span>
+                  <div class="progress-line"><i id="releaseProgressBar"></i></div>
+                  <small id="releaseProgressText">30 / 30 əsas Gold</small>
+                </aside>
+              </div>
+
+              <section class="gold-workflow">
+                <div class="gold-row">
+                  <span class="gold-icon"><i data-lucide="badge-check" aria-hidden="true"></i></span>
+                  <div><p>Targeted Gold</p><strong>Çətin interval auditi</strong></div>
+                  <b id="targetedProgress">--</b>
+                  <button id="openTargetedGold" disabled>Review aç<i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+                </div>
+              </section>
+
+              <section class="benchmark-section">
+                <header class="section-heading"><div><p>Public control set</p><h2>FLEURS az_az · 8 kHz read speech</h2></div><span>Rol və overlap ölçmür</span></header>
+                <div class="model-table" id="modelTable"></div>
+              </section>
+            </div>
+          </section>
+
+          <section class="view" id="systemView" data-view-panel="system">
+            <div class="page-frame">
+              <section class="system-summary">
+                <div><p>Production configuration</p><h2>Measured ensemble route</h2><span id="pipelineDigest">Konfiqurasiya yoxlanılır</span></div>
+                <strong class="route-state" id="routeState"><i></i>Fail-closed</strong>
+              </section>
+              <ol class="pipeline-flow" id="pipelineFlow"></ol>
+              <section class="runtime-section">
+                <header class="section-heading"><div><p>Runtime</p><h2>Provider bağlantıları</h2></div></header>
+                <div id="runtimeProviders" class="runtime-providers"></div>
+              </section>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/assets/lucide.min.js"></script>
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    HF_HOME=/models/huggingface
+
+RUN apt-get update \
+    && apt-get install --no-install-recommends -y libgomp1 libsndfile1 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN --mount=type=cache,target=/root/.cache/pip \
+    pip install --default-timeout=180 --retries 10 \
+      "speechbrain>=1.0.3,<2" \
+      "torch==2.6.0" \
+      "torchaudio==2.6.0"
+
+WORKDIR /workspace

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AzCall Live Agent</title>
+<style>
+  :root { --bg:#f6f5f1; --panel:#fff; --ink:#1d1d1b; --muted:#6b6a65; --line:#e4e2db; --accent:#1f6feb; --rec:#d93025; --ok:#1a7f37; --op:#e8f0fe; --cu:#fdf0e6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1e1e1c; --ink:#ecebe6; --muted:#a09f99; --line:#33322e; --accent:#6ea8fe; --rec:#ff6b5e; --ok:#4ac26b; --op:#1c2a44; --cu:#3a2a1c; } }
+  * { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px } h1 { font-size:22px; margin:0 0 4px } .muted { color:var(--muted); font-size:14px }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:16px }
+  button { font:inherit; font-weight:600; border:1px solid var(--line); background:var(--panel); color:var(--ink); padding:12px 18px; border-radius:10px; cursor:pointer }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff } button.rec { background:var(--rec); border-color:var(--rec); color:#fff }
+  #log { display:flex; flex-direction:column; gap:8px; min-height:220px }
+  .msg { padding:10px 14px; border-radius:12px; max-width:85% } .msg.user { background:var(--cu); align-self:flex-end } .msg.agent { background:var(--op); align-self:flex-start }
+  .msg small { display:block; color:var(--muted); font-size:12px; margin-top:4px }
+  .meter { height:8px; background:var(--line); border-radius:4px; overflow:hidden; margin:12px 0 } .meter > div { height:100%; width:0; background:var(--ok); transition:width .05s }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; font-size:14px } .stats b { display:block; font-size:22px }
+  #status { font-size:14px; color:var(--muted); margin-top:8px }
+</style>
+</head>
+<body>
+<main>
+  <h1>AzCall Live</h1>
+  <div class="muted">Kontakt çağrı mərkəzi · operator Arif</div>
+  <div class="muted">Mikrofona danışın. Arif Azərbaycan dilində cavab verəcək; sözünü kəssəniz, susub sizi dinləyəcək.</div>
+  <div class="panel">
+    <button id="start" class="primary">🎙 Zəngi başlat</button>
+    <button id="stop" style="display:none" class="rec">■ Zəngi bitir</button>
+    <div class="meter"><div id="level"></div></div>
+    <div class="stats">
+      <div><span class="muted">STT gecikməsi</span><b id="m-stt">–</b></div>
+      <div><span class="muted">İlk səsə qədər</span><b id="m-first">–</b></div>
+      <div><span class="muted">Tam cavab</span><b id="m-total">–</b></div>
+    </div>
+    <div id="status">Hazır deyil</div>
+  </div>
+  <div class="panel"><div id="log"></div></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const OUT_SR_DEFAULT = 24000;
+let ws, ctx, stream, worklet, playCtx, voiceGain, playTime = 0, sources = [];
+let currentGen = -1, stoppedGen = -1, stopToken = 0, agentBusy = false, outSr = OUT_SR_DEFAULT, userStopped = false, pingTimer = null, endTimer = null;
+const status = t => $("status").textContent = t;
+// Every bubble owns an explicit Text node (textContent = "" would create none, and firstChild would be null).
+function addMsg(kind, text, meta) {
+  const d = document.createElement("div"); d.className = "msg " + kind;
+  d.append(document.createTextNode(text));
+  if (meta) { const s = document.createElement("small"); s.textContent = meta; d.append(s); }
+  $("log").append(d); $("log").scrollTop = 1e9; return d;
+}
+
+// ---- gapless, click-free player: every binary frame = <IHBB>(gen, seq, kind, flags) + int16 PCM @ 24 kHz
+function isPlaying() { return !!playCtx && playTime > playCtx.currentTime + 0.02; }
+function stopPlayback(fade = true) {
+  if (!playCtx) return;
+  stoppedGen = currentGen;                               // late frames of this gen are dropped until the next agent_start
+  const t = playCtx.currentTime, myStop = ++stopToken;
+  voiceGain.gain.cancelScheduledValues(t);
+  if (fade) voiceGain.gain.setTargetAtTime(0, t, 0.012); else voiceGain.gain.setValueAtTime(0, t);
+  const doomed = sources; sources = [];
+  setTimeout(() => {
+    doomed.forEach(s => { try { s.stop(); } catch {} });
+    if (stopToken !== myStop || !playCtx) return;        // only the latest stop restores the gain, with a short ramp
+    const now = playCtx.currentTime;
+    voiceGain.gain.cancelScheduledValues(now); voiceGain.gain.setValueAtTime(0, now); voiceGain.gain.linearRampToValueAtTime(1, now + 0.01);
+  }, 50);
+  playTime = playCtx.currentTime;
+}
+function playPcm(buf) {
+  if (!playCtx || buf.byteLength < 8) return;
+  const dv = new DataView(buf);
+  const gen = dv.getUint32(0, true), seq = dv.getUint16(4, true), kind = dv.getUint8(6), flags = dv.getUint8(7);
+  if (gen !== currentGen || gen === stoppedGen) { console.debug("stale", gen, "current", currentGen, "stopped", stoppedGen, "seq", seq, "kind", kind); return; }
+  const n = (buf.byteLength - 8) >> 1;
+  if (!n) return;
+  const pcm = new Int16Array(buf, 8, n);
+  const f32 = new Float32Array(n);
+  const FADE = Math.min(96, n);
+  for (let i = 0; i < n; i++) {
+    let v = pcm[i] / 32768;
+    if ((flags & 1) && i < FADE) v *= i / FADE;
+    if ((flags & 2) && i >= n - FADE) v *= (n - 1 - i) / FADE;
+    f32[i] = v;
+  }
+  const ab = playCtx.createBuffer(1, n, outSr); ab.copyToChannel(f32, 0);
+  const src = playCtx.createBufferSource(); src.buffer = ab; src.connect(voiceGain);
+  if (seq === 0) playTime = Math.max(playTime, playCtx.currentTime + 0.10);          // new sequence: queue after whatever is still playing
+  else if (playTime < playCtx.currentTime) { console.debug("underrun", seq); playTime = playCtx.currentTime + 0.06; }
+  src.start(playTime); playTime += ab.duration; sources.push(src);
+  src.onended = () => { sources = sources.filter(s => s !== src); };
+}
+
+async function start() {
+  userStopped = false;
+  let agentDiv = null, userDiv = null;
+  try {
+    // 1. microphone + capture worklet first: a permission failure must not leave a half-open call behind
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    const settings = stream.getAudioTracks()[0].getSettings();
+    const aec = settings.echoCancellation !== false;
+    ctx = new AudioContext({ sampleRate: 16000 });
+    const code = `class Tap extends AudioWorkletProcessor { constructor(){ super(); this.buf=[]; } process(inputs){ const c=inputs[0][0]; if(!c) return true; this.buf.push(...c); while(this.buf.length>=320){ const f=this.buf.splice(0,320); const i16=new Int16Array(320); let max=0; for(let i=0;i<320;i++){ const v=Math.max(-1,Math.min(1,f[i])); i16[i]=v<0?v*32768:v*32767; max=Math.max(max,Math.abs(v)); } this.port.postMessage({pcm:i16.buffer,max},[i16.buffer]); } return true; } } registerProcessor("tap",Tap);`;
+    await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+    const src = ctx.createMediaStreamSource(stream); worklet = new AudioWorkletNode(ctx, "tap"); src.connect(worklet);
+
+    // 2. playback context
+    playCtx = new AudioContext();                       // device rate; buffers are created at 24 kHz and resampled by the browser
+    voiceGain = playCtx.createGain(); voiceGain.connect(playCtx.destination);
+    playTime = playCtx.currentTime; currentGen = -1; stoppedGen = -1; agentBusy = false;
+
+    // 3. the WebSocket last
+    ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws" + location.search); ws.binaryType = "arraybuffer";
+    const armEndTimer = () => { clearTimeout(endTimer); endTimer = setTimeout(() => stop(), 5000); };
+    ws.onmessage = e => {
+      if (e.data instanceof ArrayBuffer) { playPcm(e.data); return; }
+      const m = JSON.parse(e.data);
+      if (m.type === "ready") { outSr = m.out_sr || OUT_SR_DEFAULT; status("Bağlantı quruldu. Danışın."); }
+      else if (m.type === "agent_start") { currentGen = m.gen; }
+      else if (m.type === "user_text") {
+        if (endTimer) { clearTimeout(endTimer); endTimer = null; }
+        const meta = `STT ${m.stt_ms} ms (dekod ${m.stt_total_ms} ms) · ${m.audio_ms} ms səs`;
+        if (m.replace && userDiv) { userDiv.firstChild.textContent = m.text || "(anlaşılmadı)"; userDiv.lastChild.textContent = meta; }  // late continuation merged into the previous bubble
+        else userDiv = addMsg("user", m.text || "(anlaşılmadı)", meta);
+        $("m-stt").textContent = m.stt_ms + " ms"; agentDiv = null; status("Cavab hazırlanır…");
+      }
+      else if (m.type === "agent_text") {
+        if (m.filler || !agentDiv) { agentDiv = addMsg("agent", ""); if (m.filler) status("Operator cavab verir…"); }
+        const node = agentDiv.firstChild;
+        node.textContent += m.append ? m.text : ((node.textContent ? " " : "") + m.text);
+        $("log").scrollTop = 1e9;
+      }
+      else if (m.type === "metric" && m.first_audio_ms) $("m-first").textContent = m.first_audio_ms + " ms";
+      else if (m.type === "agent_done") { $("m-total").textContent = m.total_ms + " ms"; status("Dinləyirəm…"); }
+      else if (m.type === "interrupted") { stopPlayback(); status("Buyurun, dinləyirəm…"); }
+      else if (m.type === "listening") { status("Dinləyirəm…"); }
+      else if (m.type === "call_end") { status("Operator zəngi bitdi"); armEndTimer(); }
+      else if (m.type === "pong") { /* keep-alive */ }
+    };
+    ws.onclose = () => { if (!userStopped) { teardown(); status("Bağlantı kəsildi"); } };   // server went away: release mic, contexts, timers
+    ws.onopen = () => { pingTimer = setInterval(() => { if (ws && ws.readyState === 1) ws.send(JSON.stringify({ type: "ping" })); }, 10000); };
+    if (!aec) status("Exo ləğvi aktiv deyil. Qulaqlıq istifadə etməyiniz tövsiyə olunur.");
+
+    // ---- envelope detector: local early-stop only; the server decides the real barge-in.
+    // "busy" follows the playback timeline (audio still scheduled), not agent_done: the last seconds of a reply
+    // are played after the server has already finished sending it.
+    let env = 0, floor = 0.01, ring = new Array(8).fill(false), ringIdx = 0, lastInterrupt = 0;
+    const floorMul = aec ? 4 : 8;
+    worklet.port.onmessage = ev => {
+      const peak = ev.data.max;
+      $("level").style.width = Math.min(100, peak * 160) + "%";
+      if (ws && ws.readyState === 1) ws.send(ev.data.pcm);
+      agentBusy = isPlaying();
+      env = Math.max(peak, env * 0.85);
+      floor = agentBusy ? floor : Math.min(floor * 1.002, env);
+      ring[ringIdx] = env > Math.max(floor * floorMul, 0.03); ringIdx = (ringIdx + 1) % 8;
+      if (agentBusy) {
+        let hits = 0; for (const b of ring) if (b) hits++;
+        const now = performance.now();
+        if (hits >= 6 && now - lastInterrupt > 500) { lastInterrupt = now; if (ws && ws.readyState === 1) ws.send(JSON.stringify({ type: "interrupt" })); stopPlayback(); }
+      }
+    };
+    $("start").style.display = "none"; $("stop").style.display = "";
+  } catch (e) {
+    teardown();                                          // mic denied / worklet failed: nothing may stay open
+    status("Xəta: " + e.message);
+  }
+}
+function teardown() {
+  clearInterval(pingTimer); pingTimer = null; clearTimeout(endTimer); endTimer = null;
+  if (ws) { const w = ws; ws = null; w.onclose = null; try { w.close(); } catch {} }
+  if (worklet) { try { worklet.port.onmessage = null; worklet.disconnect(); } catch {} worklet = null; }
+  if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; }
+  if (ctx) { try { ctx.close(); } catch {} ctx = null; }
+  stopPlayback(false);
+  if (playCtx) { const p = playCtx; playCtx = null; voiceGain = null; setTimeout(() => { try { p.close(); } catch {} }, 80); }  // after the stop timer
+  agentBusy = false; currentGen = -1; stoppedGen = -1; playTime = 0;
+  $("start").style.display = ""; $("stop").style.display = "none";
+}
+function stop() {
+  userStopped = true;
+  teardown();
+  status("Zəng bitdi");
+}
+$("start").onclick = () => start(); $("stop").onclick = stop;
+</script>
+</body>
+</html>

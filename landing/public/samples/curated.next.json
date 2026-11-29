@@ -1,0 +1,70 @@
+{
+ "voices": [
+  {
+   "id": "male",
+   "name": "Avaz · kişi",
+   "desc": "Seçilmiş kişi səsi"
+  },
+  {
+   "id": "female",
+   "name": "Avaz · qadın",
+   "desc": "Seçilmiş qadın səsi"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "ecommerce",
+   "title": "E-ticarət",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+     "src": "/samples/v2mp3/curated-00-male.mp3",
+     "duration": 5.47
+    },
+    {
+     "voice": "female",
+     "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+     "src": "/samples/v2mp3/curated-01-female.mp3",
+     "duration": 4.19
+    }
+   ]
+  },
+  {
+   "id": "clinic",
+   "title": "Klinika",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda Nizami küçəsindəki filialımızda.",
+     "src": "/samples/v2mp3/curated-02-male.mp3",
+     "duration": 7.79
+    },
+    {
+     "voice": "male",
+     "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda Nizami küçəsindəki filialımızda.",
+     "src": "/samples/v2mp3/curated-03-male.mp3",
+     "duration": 7.79
+    }
+   ]
+  },
+  {
+   "id": "bank",
+   "title": "Bank",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+     "src": "/samples/v2mp3/curated-04-male.mp3",
+     "duration": 5.55
+    },
+    {
+     "voice": "male",
+     "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+     "src": "/samples/v2mp3/curated-05-male.mp3",
+     "duration": 5.55
+    }
+   ]
+  }
+ ]
+}

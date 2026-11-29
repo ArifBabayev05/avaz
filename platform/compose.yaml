@@ -1,0 +1,124 @@
+services:
+  model-init:
+    build:
+      context: ./engine
+      target: runtime
+    command: azcall-bootstrap-models
+    restart: "no"
+    user: "0:0"
+    environment:
+      AZCALL_DIARIZATION_DIR: /models/diarization
+      AZCALL_ASR_DIR: /models/asr/primary
+      AZCALL_ASR_MODEL_ID: ${AZCALL_ASR_MODEL_ID:-deepdml/faster-whisper-large-v3-turbo-ct2}
+      AZCALL_SORTFORMER_ENABLED: ${AZCALL_SORTFORMER_ENABLED:-true}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    volumes:
+      - azcall-diarization-models:/models/diarization
+      - azcall-asr-models:/models/asr
+
+  api:
+    build:
+      context: ./engine
+      target: runtime
+    command: azcall-api
+    restart: unless-stopped
+    environment:
+      AZCALL_API_HOST: 0.0.0.0
+      AZCALL_API_PORT: 8080
+      AZCALL_STORAGE_DIR: /data
+      AZCALL_TENANT_KEYS_JSON: ${AZCALL_TENANT_KEYS_JSON:?required}
+      AZCALL_TENANT_PII_KEYS_JSON: ${AZCALL_TENANT_PII_KEYS_JSON:-{}}
+      AZCALL_TENANT_DATA_KEYS_JSON: ${AZCALL_TENANT_DATA_KEYS_JSON:?required}
+      AZCALL_INLINE_PROCESSING: "false"
+      AZCALL_RETAIN_AUDIO: ${AZCALL_RETAIN_AUDIO:-false}
+      AZCALL_WORKER_CLOUD_ENSEMBLE_ENABLED: ${AZCALL_CLOUD_ENSEMBLE_ENABLED:-false}
+    volumes:
+      - azcall-data:/data
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+    depends_on:
+      model-init:
+        condition: service_completed_successfully
+
+  worker:
+    build:
+      context: ./engine
+      target: sortformer-worker
+    command: azcall-worker
+    restart: unless-stopped
+    environment:
+      AZCALL_STORAGE_DIR: /data
+      AZCALL_TENANT_DATA_KEYS_JSON: ${AZCALL_TENANT_DATA_KEYS_JSON:?required}
+      AZCALL_SEGMENTATION_MODEL: /models/diarization/segmentation.onnx
+      AZCALL_EMBEDDING_MODEL: /models/diarization/speaker-embedding.onnx
+      AZCALL_SORTFORMER_ENABLED: ${AZCALL_SORTFORMER_ENABLED:-true}
+      AZCALL_SORTFORMER_MODEL: /models/diarization/sortformer-v2.1.nemo
+      AZCALL_SORTFORMER_ONSET: ${AZCALL_SORTFORMER_ONSET:-0.45}
+      AZCALL_SORTFORMER_OFFSET: ${AZCALL_SORTFORMER_OFFSET:-0.45}
+      AZCALL_SORTFORMER_CONSERVATIVE_ONSET: ${AZCALL_SORTFORMER_CONSERVATIVE_ONSET:-0.55}
+      AZCALL_SORTFORMER_CONSERVATIVE_OFFSET: ${AZCALL_SORTFORMER_CONSERVATIVE_OFFSET:-0.45}
+      AZCALL_SORTFORMER_RECOVERY_ONSET: ${AZCALL_SORTFORMER_RECOVERY_ONSET:-0.35}
+      AZCALL_SORTFORMER_RECOVERY_OFFSET: ${AZCALL_SORTFORMER_RECOVERY_OFFSET:-0.25}
+      AZCALL_SORTFORMER_MIN_SPEECH_COVERAGE: ${AZCALL_SORTFORMER_MIN_SPEECH_COVERAGE:-0.5}
+      AZCALL_SORTFORMER_MIN_SECOND_SPEAKER_SHARE: ${AZCALL_SORTFORMER_MIN_SECOND_SPEAKER_SHARE:-0.15}
+      AZCALL_WHISPER_MODEL: /models/asr/primary
+      AZCALL_FALLBACK_WHISPER_MODEL: ${AZCALL_FALLBACK_WHISPER_MODEL:-}
+      AZCALL_DEVICE: ${AZCALL_DEVICE:-cpu}
+      AZCALL_COMPUTE_TYPE: ${AZCALL_COMPUTE_TYPE:-int8}
+      AZCALL_RETAIN_AUDIO: ${AZCALL_RETAIN_AUDIO:-false}
+      AZCALL_REQUEUE_PROCESSING_ON_START: "true"
+      AZCALL_WORKER_LEASE_SEC: ${AZCALL_WORKER_LEASE_SEC:-600}
+      AZCALL_WORKER_HEARTBEAT_SEC: ${AZCALL_WORKER_HEARTBEAT_SEC:-30}
+      AZCALL_ENABLE_SELECTIVE_REPAIR: ${AZCALL_ENABLE_SELECTIVE_REPAIR:-false}
+      AZCALL_REQUIRE_VERIFIED_ROLES: ${AZCALL_REQUIRE_VERIFIED_ROLES:-true}
+      AZCALL_OVERLAP_DETECTOR_ENABLED: ${AZCALL_OVERLAP_DETECTOR_ENABLED:-false}
+      AZCALL_OVERLAP_PROBABILITY_THRESHOLD: ${AZCALL_OVERLAP_PROBABILITY_THRESHOLD:-0.2}
+      AZCALL_CLOUD_ENSEMBLE_ENABLED: ${AZCALL_CLOUD_ENSEMBLE_ENABLED:-false}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      AZCALL_GEMINI_ACOUSTIC_ADJUDICATOR_ENABLED: ${AZCALL_GEMINI_ACOUSTIC_ADJUDICATOR_ENABLED:-true}
+      AZCALL_GEMINI_ACOUSTIC_ADJUDICATOR_MODEL: ${AZCALL_GEMINI_ACOUSTIC_ADJUDICATOR_MODEL:-gemini-3.7-flash}
+      AZCALL_VALIDATED_SELECTOR_ENABLED: ${AZCALL_VALIDATED_SELECTOR_ENABLED:-true}
+      AZCALL_VALIDATED_SELECTOR_TRANSCRIBE_MODEL: ${AZCALL_VALIDATED_SELECTOR_TRANSCRIBE_MODEL:-gemini-3.5-transcribe}
+      AZCALL_VALIDATED_SELECTOR_LEVEL_MODEL: ${AZCALL_VALIDATED_SELECTOR_LEVEL_MODEL:-google/gemini-3.7-flash}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}
+      AZCALL_ELEVENLABS_TEXT_ONLY: ${AZCALL_ELEVENLABS_TEXT_ONLY:-true}
+      SONIOX_API_KEY: ${SONIOX_API_KEY:-}
+      AZCALL_SONIOX_ENABLED: ${AZCALL_SONIOX_ENABLED:-false}
+      AZCALL_SONIOX_MODEL: ${AZCALL_SONIOX_MODEL:-stt-async-v5}
+      AZCALL_SONIOX_LANGUAGE_HINTS: ${AZCALL_SONIOX_LANGUAGE_HINTS:-az}
+      AZCALL_ENSEMBLE_STT_MODELS: ${AZCALL_ENSEMBLE_STT_MODELS:-google/chirp-3}
+      AZCALL_ROLE_AWARE_AUDIO_MODELS: ${AZCALL_ROLE_AWARE_AUDIO_MODELS:-google/gemini-3.7-flash,google/gemini-3.5-flash,google/gemini-3.1-pro-preview}
+      AZCALL_ROVER_ENABLED: ${AZCALL_ROVER_ENABLED:-true}
+      AZCALL_GUARDED_PAIRWISE_FALLBACK_ENABLED: ${AZCALL_GUARDED_PAIRWISE_FALLBACK_ENABLED:-false}
+      AZCALL_GUARDED_PAIRWISE_MIN_AGREEMENT: ${AZCALL_GUARDED_PAIRWISE_MIN_AGREEMENT:-0.85}
+      AZCALL_REQUIRE_MEASURED_ROUTE: ${AZCALL_REQUIRE_MEASURED_ROUTE:-true}
+      AZCALL_EXCLUDE_SYSTEM_PROMPTS: ${AZCALL_EXCLUDE_SYSTEM_PROMPTS:-true}
+      AZCALL_ROLE_AUDIT_MODELS: ${AZCALL_ROLE_AUDIT_MODELS:-openai/gpt-5.4-nano,google/gemini-3.1-flash-lite,google/gemini-3.5-flash-lite}
+      AZCALL_CONTEXT_ROLE_MODELS: ${AZCALL_CONTEXT_ROLE_MODELS:-openai/gpt-5.4-nano,google/gemini-3.1-flash-lite}
+      AZCALL_ENSEMBLE_MIN_TEXT_CONFIDENCE: ${AZCALL_ENSEMBLE_MIN_TEXT_CONFIDENCE:-0.82}
+      AZCALL_ROLE_AUDIT_MIN_CONFIDENCE: ${AZCALL_ROLE_AUDIT_MIN_CONFIDENCE:-0.8}
+      AZCALL_CONTEXT_ROLE_MIN_CONFIDENCE: ${AZCALL_CONTEXT_ROLE_MIN_CONFIDENCE:-0.9}
+      AZCALL_CLOUD_TIMEOUT_SEC: ${AZCALL_CLOUD_TIMEOUT_SEC:-240}
+      AZCALL_CLOUD_MAX_ATTEMPTS: ${AZCALL_CLOUD_MAX_ATTEMPTS:-3}
+      AZCALL_CLOUD_RETRY_BACKOFF_SEC: ${AZCALL_CLOUD_RETRY_BACKOFF_SEC:-2}
+      AZCALL_ELEVENLABS_KEYTERMS: ${AZCALL_ELEVENLABS_KEYTERMS:-}
+    volumes:
+      - azcall-data:/data
+      - azcall-diarization-models:/models/diarization:ro
+      - azcall-asr-models:/models/asr:ro
+    depends_on:
+      model-init:
+        condition: service_completed_successfully
+      api:
+        condition: service_healthy
+
+volumes:
+  azcall-data:
+  azcall-diarization-models:
+  azcall-asr-models:

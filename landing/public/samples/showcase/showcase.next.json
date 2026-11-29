@@ -1,0 +1,238 @@
+{
+ "calls": [
+  {
+   "id": "bank",
+   "title": "Bank · itmiş kart",
+   "src": "/samples/showcase/bank.mp3",
+   "duration": 54.45,
+   "turns": [
+    {
+     "role": "operator",
+     "start": 0.35,
+     "end": 4.86,
+     "text": "Salam, dəstək xəttinə xoş gəlmisiniz. Mənim adım Avazdır, sizə necə kömək edə bilərəm?"
+    },
+    {
+     "role": "customer",
+     "start": 5.17,
+     "end": 10.07,
+     "text": "Salam. Deyəsən kartımı itirmişəm, səhərdən tapa bilmirəm. Çox narahatam."
+    },
+    {
+     "role": "operator",
+     "start": 10.58,
+     "end": 15.51,
+     "text": "Narahat olmayın, indi birlikdə həll edəcəyik. Kartınızın son dörd rəqəmini deyə bilərsiniz?"
+    },
+    {
+     "role": "customer",
+     "start": 15.79,
+     "end": 17.87,
+     "text": "Hə, dörd, yeddi, iki, bir."
+    },
+    {
+     "role": "operator",
+     "start": 18.23,
+     "end": 22.4,
+     "text": "Təşəkkür edirəm. Kartınız artıq bloklanıb, heç kim ondan istifadə edə bilməz."
+    },
+    {
+     "role": "customer",
+     "start": 22.92,
+     "end": 25.94,
+     "text": "Sağ olun, ürəyim yerinə gəldi. Bəs pulum yerindədir?"
+    },
+    {
+     "role": "operator",
+     "start": 26.3,
+     "end": 32.56,
+     "text": "Bəli, bütün vəsait hesabınızda qalır. Son ödəniş dünən axşam marketdə olub, on iki manat. Bunu siz etmisiniz?"
+    },
+    {
+     "role": "customer",
+     "start": 32.83,
+     "end": 34.5,
+     "text": "Hə, o mənəm, çörək almışdım."
+    },
+    {
+     "role": "operator",
+     "start": 34.73,
+     "end": 38.67,
+     "text": "Çox gözəl. Yeni kartı ünvanınıza göndərək, yoxsa filialdan götürəcəksiniz?"
+    },
+    {
+     "role": "customer",
+     "start": 38.92,
+     "end": 42.06,
+     "text": "Filialdan götürərəm, Nərimanovdakından."
+    },
+    {
+     "role": "operator",
+     "start": 42.43,
+     "end": 49.13,
+     "text": "Oldu. Yeni kartınız üç iş günü ərzində Nərimanov filialında hazır olacaq, hazır olanda sizə mesaj gələcək."
+    },
+    {
+     "role": "customer",
+     "start": 49.67,
+     "end": 51.67,
+     "text": "Çox sağ olun, çox kömək etdiniz."
+    },
+    {
+     "role": "operator",
+     "start": 52.09,
+     "end": 53.95,
+     "text": "Dəyməz. Xoş gün arzulayıram!"
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "title": "Çatdırılma · gecikən sifariş",
+   "src": "/samples/showcase/delivery.mp3",
+   "duration": 46.38,
+   "turns": [
+    {
+     "role": "operator",
+     "start": 0.35,
+     "end": 3.11,
+     "text": "Salam, çatdırılma xidmətidir, sizi eşidirəm."
+    },
+    {
+     "role": "customer",
+     "start": 3.4,
+     "end": 7.61,
+     "text": "Salam. Dünən sifariş vermişdim, bu gün gəlməli idi, hələ yoxdur."
+    },
+    {
+     "role": "operator",
+     "start": 8.06,
+     "end": 11.54,
+     "text": "Başa düşürəm, gözləmək xoş deyil. Sifariş nömrənizi deyə bilərsiniz?"
+    },
+    {
+     "role": "customer",
+     "start": 11.91,
+     "end": 14.72,
+     "text": "Bir saniyə... Hə, səkkiz yüz qırx beş."
+    },
+    {
+     "role": "operator",
+     "start": 15.26,
+     "end": 19.51,
+     "text": "Tapdım. Kuryerimiz artıq yoldadır, təxminən iyirmi dəqiqəyə ünvanınızda olacaq."
+    },
+    {
+     "role": "customer",
+     "start": 19.9,
+     "end": 23.39,
+     "text": "İyirmi dəqiqə? Mən on beş dəqiqəyə evdən çıxmalıyam axı."
+    },
+    {
+     "role": "operator",
+     "start": 23.88,
+     "end": 29.08,
+     "text": "Elədirsə, sifarişi qonşunuza təhvil verək, yoxsa axşam saat yeddidən sonraya keçirək?"
+    },
+    {
+     "role": "customer",
+     "start": 29.37,
+     "end": 32.22,
+     "text": "Axşama keçirin, yeddidən sonra evdəyəm."
+    },
+    {
+     "role": "operator",
+     "start": 32.48,
+     "end": 40.94,
+     "text": "Oldu, çatdırılmanı bu axşam saat yeddi ilə doqquz arasına keçirdim. Gecikməyə görə üzr istəyirik, növbəti sifarişinizə on faiz endirim də əlavə etdim."
+    },
+    {
+     "role": "customer",
+     "start": 41.47,
+     "end": 43.37,
+     "text": "Ay, nə yaxşı! Təşəkkür edirəm."
+    },
+    {
+     "role": "operator",
+     "start": 43.68,
+     "end": 45.88,
+     "text": "Biz təşəkkür edirik. Xoş axşamlar!"
+    }
+   ]
+  },
+  {
+   "id": "clinic",
+   "title": "Klinika · həkim qəbulu",
+   "src": "/samples/showcase/clinic.mp3",
+   "duration": 42.63,
+   "turns": [
+    {
+     "role": "operator",
+     "start": 0.35,
+     "end": 4.49,
+     "text": "Salam, klinikanın qeydiyyat xidmətidir. Sizə necə kömək edə bilərəm?"
+    },
+    {
+     "role": "customer",
+     "start": 4.78,
+     "end": 9.1,
+     "text": "Salam, uşaq həkiminə yazılmaq istəyirəm. Qızım iki gündür öskürür."
+    },
+    {
+     "role": "operator",
+     "start": 9.69,
+     "end": 11.68,
+     "text": "Keçmiş olsun. Qızınızın neçə yaşı var?"
+    },
+    {
+     "role": "customer",
+     "start": 12.01,
+     "end": 12.94,
+     "text": "Beş yaşı var."
+    },
+    {
+     "role": "operator",
+     "start": 13.16,
+     "end": 19.44,
+     "text": "Aydındır. Sabah doktor Leyla Məmmədova qəbul edir. Səhər saat onda gəlmək sizə uyğundur, yoxsa günortadan sonra?"
+    },
+    {
+     "role": "customer",
+     "start": 19.76,
+     "end": 21.88,
+     "text": "Səhər olsa, daha yaxşıdır."
+    },
+    {
+     "role": "operator",
+     "start": 22.19,
+     "end": 26.12,
+     "text": "Yaxşı, sizi sabah saat ona yazdım. Qızınızın adını deyə bilərsiniz?"
+    },
+    {
+     "role": "customer",
+     "start": 26.41,
+     "end": 28.17,
+     "text": "Aysel. Aysel Həsənova."
+    },
+    {
+     "role": "operator",
+     "start": 28.4,
+     "end": 36.59,
+     "text": "Təşəkkür edirəm. Aysel sabah saat onda, ikinci mərtəbədə, iki yüz on ikinci otaqda gözlənilir. Zəhmət olmasa, on dəqiqə tez gəlin."
+    },
+    {
+     "role": "customer",
+     "start": 37.07,
+     "end": 39.12,
+     "text": "Oldu, mütləq gələcəyik. Sağ olun."
+    },
+    {
+     "role": "operator",
+     "start": 39.37,
+     "end": 42.13,
+     "text": "Sağlam olun, qızınıza da şəfa arzulayıram."
+    }
+   ]
+  }
+ ]
+}

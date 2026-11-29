@@ -1,0 +1,17 @@
+{
+ "id": "arifbabayev0520025/azcall-pack-labels",
+ "title": "azcall-pack-labels",
+ "code_file": "pack_labels.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "arifbabayev0520025/azcall-secrets"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

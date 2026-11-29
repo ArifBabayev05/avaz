@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Avaz — Azərbaycanca danışan səsli süni intellekt." />
+  <title>Avaz — Azərbaycanca səsli süni intellekt</title>
+  <link rel="icon" type="image/png" href="/assets/avaz-favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/avaz-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header class="nav"><a class="brand" href="#top"><span class="brand-mark"><img src="/assets/avaz-mark.png" alt=""></span>Avaz</a><nav><a href="#voices">Səslər</a><a href="#how">Necə işləyir</a><a href="#products">Məhsullar</a></nav><div class="nav-actions"><a class="link" href="#contact">Müraciət</a><button class="button small js-register">Ödənişsiz sınayın</button></div></header>
+  <main id="top">
+    <section class="hero section-grid">
+      <h1 class="hero-word">AVAZ</h1>
+      <div class="orb-shell" aria-hidden="true"><canvas id="orb"></canvas><div class="orb-fallback"></div><div class="orb-ring"></div><div class="orb-wave"><img src="/assets/avaz-mark.png" alt=""></div></div>
+      <div class="hero-copy"><h2>Azərbaycanca danışan<br><em>səsli süni intellekt.</em></h2><p>Mətni təbii səsə çevirir, telefon zənglərini anlayır və müştərinizlə canlı danışır.</p><div class="hero-actions"><button class="button js-register">Ödənişsiz sınayın <span>↗</span></button><a class="button ghost" href="#voices">Səsləri dinləyin <span>↓</span></a></div></div>
+      <div class="hero-meta"><span>01 / 05</span><span>Səsdən başlayan<br>yerli texnologiya</span></div>
+    </section>
+
+    <section class="facts" id="facts"></section>
+
+    <section class="section section-grid" id="voices">
+      <div class="section-kicker">01 — Səslər</div><div class="section-title"><h2>Süni yox,<br><em>tanış səslənir.</em></h2><p>Bankdan klinikaya — real xidmət cümlələrini kişi və qadın Avaz səsində dinləyin.</p></div>
+      <div class="playground">
+        <div class="play-head"><div id="scenario-tabs" class="tabs"></div><div class="voice-switch"><button data-voice="male" class="active">Kişi</button><button data-voice="female">Qadın</button></div></div>
+        <div class="play-body"><div class="visual"><div class="pulse-disc"><div class="wave-bars"></div><button id="play-featured" aria-label="Səsi oxut">▶</button></div><div><small>Hazırkı səs</small><strong id="voice-name">Avaz · kişi</strong></div></div><div id="voice-lines" class="voice-lines"></div></div>
+      </div>
+    </section>
+
+    <section class="section dark live-call" id="live-call" hidden><div class="section-kicker">02 — Canlı zəng</div><div class="live-grid"><div class="live-copy"><h2>Zəngi Avaz<br><em>özü aparır.</em></h2><p>Bu dialoqlarda hər iki tərəf — həm müştəri, həm operator — Avaz modeli ilə səsləndirilib. Diktor yoxdur, montaj yoxdur: sual intonasiyası, empatiya, rəqəmlər və tarixlər modelin özündəndir.</p><ul class="live-legend"><li><i class="dot c"></i>Müştəri</li><li><i class="dot a"></i>Avaz</li></ul></div><div class="phone"><div class="phone-head"><div id="live-tabs" class="live-tabs"></div></div><div class="phone-bar"><button id="live-play" aria-label="Zəngi oxut">▶</button><div class="live-meta"><b id="live-title">Canlı zəng</b><small id="live-time">00:00</small></div><div class="live-progress"><span id="live-progress"></span></div></div><div id="live-chat" class="live-chat" aria-live="polite"></div></div></div></section>
+    <section class="section dark" id="hoa"><div class="section-kicker">03 — Kiçik sınaq</div><div class="hoa-grid"><div><h2>İnsan,<br>yoxsa <em>Avaz?</em></h2><p>Qısa səsi dinləyin. Hansının insan olduğunu tapa biləcəksiniz?</p><div class="score" id="hoa-score">0 / 0 doğru</div></div><div class="game-card"><div class="game-progress"><span id="game-num">Səs 01</span><span id="game-dots"></span></div><button class="game-play" id="hoa-play">▶</button><p id="hoa-text">Səsi dinləyib seçiminizi edin.</p><div class="guess"><button data-guess="human">İnsan</button><button data-guess="ai">Avaz</button></div><div id="hoa-result"></div></div></div></section>
+
+    <section class="section section-grid" id="call"><div class="section-kicker">04 — Zəng təhlili</div><div class="section-title"><h2>Hər zəngdən<br><em>aydın nəticə.</em></h2><p>Adi 8 kHz telefon səsində operator və müştəri ayrılır, dialoq mətnə və əməli nəticəyə çevrilir.</p></div><div class="call-demo"><div class="call-player"><div class="call-top"><button id="call-play">▶</button><div><b>Nümunə bank zəngi</b><small>8 kHz · mono · 00:52</small></div><span>AI TƏHLİL</span></div><div class="timeline" id="call-timeline"></div><div class="transcript" id="transcript"></div></div><aside class="analysis" id="analysis"></aside></div></section>
+
+    <section class="section how" id="how"><div class="section-kicker">05 — Necə işləyir</div><div class="how-grid"><div class="how-copy"><h2>Bir axın.<br><em>Altı ağıllı addım.</em></h2><p>Səs sistemə daxil olur, məna və rol qazanır, cavab olaraq geri dönür.</p><ol id="pipeline-list"></ol></div><div class="iso-wrap" id="iso-wrap"></div></div></section>
+
+    <section class="section section-grid" id="products"><div class="section-kicker">06 — Məhsullar</div><div class="section-title"><h2>Səs üçün nə<br>lazımdırsa, <em>burada.</em></h2></div><div class="product-grid"><article><span>01</span><i>Aa → )))</i><h3>Mətn → Səs</h3><p>Azərbaycan dilində təbii kişi və qadın səsi.</p><button class="text-link js-register">Sınayın ↗</button></article><article><span>02</span><i>⌁ → ≡</i><h3>Səs → Mətn</h3><p>8 kHz zəng, danışanlar və rollar ayrılmış mətn.</p><button class="text-link js-register">Sınayın ↗</button></article><article><span>03</span><i>))) ⇄ )))</i><h3>Səsdən səsə</h3><p>Sözləri saxlayıb səsi seçdiyiniz Avaz səsinə çevirin.</p><button class="text-link js-studio-preview" data-studio-section="sts" data-studio-title="Səsdən səsə">Burada sınayın ↗</button></article><article class="lime"><span>04</span><i>● LIVE</i><h3>Canlı səsli agent</h3><p>Müştərini dinləyən, anlayan və təxminən 3 saniyəyə cavablayan agent.</p><button class="text-link js-studio-preview" data-studio-section="agent" data-studio-title="Canlı səsli agent">Burada danışın ↗</button></article></div></section>
+
+    <section class="marquee"><div>Bank · Telekom · E-ticarət · Klinika · Dövlət xidmətləri · Sığorta · Bank · Telekom · E-ticarət · </div><div>Çağrı mərkəzi · Çatdırılma · Rezervasiya · Satış · Sorğu · Dəstək · Çağrı mərkəzi · Çatdırılma · </div></section>
+
+    <section class="big-cta"><div><small>İlk addım cəmi bir dəqiqədir</small><h2>Avaz-ı öz şirkətinizdə <em>sınayın.</em></h2><button class="button dark-button js-register">Ödənişsiz başlayın ↗</button></div><div class="cta-orb" aria-hidden="true"><span class="brand-symbol"></span></div></section>
+
+    <section class="section contact" id="contact"><div><div class="section-kicker">Müraciət</div><h2>Bizə ehtiyacınızı<br><em>danışın.</em></h2><p>Komandanız və ssenariniz haqqında qısa məlumat verin. Sizinlə əlaqə saxlayaq.</p></div><form id="lead-form"><div class="two"><label>Adınız *<input name="name" required></label><label>Şirkət<input name="company"></label></div><div class="two"><label>E-poçt *<input name="email" type="email" required></label><label>Telefon<input name="phone"></label></div><label>Maraq sahəsi<select name="interest"><option>Mətn → Səs</option><option>Zəng analizi</option><option>Canlı agent</option><option>Digər</option></select></label><label>Mesajınız *<textarea name="message" rows="4" required></textarea></label><input class="hp" name="website" tabindex="-1" autocomplete="off"><label class="check"><input type="checkbox" name="consent" required> Məlumatlarımın əlaqə üçün saxlanmasına razıyam.</label><button class="button" type="submit">Müraciəti göndərin ↗</button><p class="form-state"></p></form></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark"><img src="/assets/avaz-mark.png" alt=""></span>Avaz</a><p>Azərbaycanca səsli süni intellekt.<br>Azərbaycanda hazırlanıb.</p><div><a href="#voices">Səslər</a><a href="#products">Məhsullar</a><a href="#contact">Müraciət</a><a href="/admin.html">Admin</a></div><small>© 2026 Avaz. Yüklənən səs yazıları emaldan sonra silinir.</small></footer>
+
+  <dialog id="register-modal"><button class="modal-close" aria-label="Bağla">×</button><div class="modal-tag">AVAZ MVP</div><h2>Avaz-ı sınayın</h2><p>Məlumatlarınızı daxil edin, Studio dərhal açılsın.</p><form id="register-form"><label>Adınız *<input name="name" required autofocus></label><label>E-poçt *<input name="email" type="email" required></label><div class="two"><label>Şirkət<input name="company"></label><label>Telefon<input name="phone"></label></div><label>İstifadə məqsədi<select name="use_case"><option>Mətn → Səs</option><option>Səs → Mətn</option><option>Səsdən səsə</option><option>Zəng analizi</option><option>Canlı agent</option><option>Digər</option></select></label><label class="check"><input type="checkbox" name="consent" required> Məlumatlarımın sınaq və əlaqə üçün saxlanmasına razıyam.</label><button class="button" type="submit">Studio-ya keçin ↗</button><p class="form-state"></p></form></dialog>
+  <dialog id="studio-frame-modal" class="studio-frame-modal"><header><div><small>AVAZ STUDIO</small><b id="studio-frame-title">Səsdən səsə</b></div><button class="studio-frame-close" aria-label="Studio pəncərəsini bağla">×</button></header><div class="studio-frame-loading">Studio açılır…</div><iframe id="studio-frame" title="Avaz Studio" allow="microphone; autoplay" loading="lazy"></iframe></dialog>
+  <audio id="audio" preload="none"></audio><audio id="live-audio" preload="none"></audio><audio id="call-audio" preload="none"></audio>
+</body>
+</html>

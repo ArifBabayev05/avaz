@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "privacy": "Aggregate metrics only; no audio, transcript text or caller identifiers.",
+  "summary": {
+    "call_count": 9,
+    "adaptive_selected_accepted": 0,
+    "adaptive_selected_review": 9,
+    "adaptive_quality_floor": 0.78,
+    "fallback_calls": 1,
+    "selected_domain_calls": 8,
+    "selected_large_v3_calls": 1,
+    "domain_provisional_accepted": 0,
+    "large_v3_provisional_accepted": 0,
+    "strict_consensus_accepted": 0,
+    "strict_consensus_review": 9,
+    "mean_token_agreement": 0.5645,
+    "mean_speaker_token_agreement": 0.5645,
+    "mean_role_token_agreement": 0.0,
+    "role_identity_verified_calls": 0,
+    "numeric_exact_calls": 1,
+    "role_consensus_accepted": 0,
+    "role_consensus_review": 9,
+    "role_consensus_unanimous": 7,
+    "role_consensus_split": 2
+  }
+}

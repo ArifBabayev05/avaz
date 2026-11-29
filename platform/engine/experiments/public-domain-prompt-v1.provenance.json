@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "prompt_file": "public-domain-prompt-v1.txt",
+  "prompt_normalized_sha256": "7c8f6de8bcd82d786a4c6d4bfe368828895bbaa2c5de1e3d90d1d95ba01b8ef8",
+  "term_count": 17,
+  "gold_used": false,
+  "private_audio_used": false,
+  "selection_method": "Fixed brand and customer-service vocabulary selected from public Kontakt pages and generic call-center concepts before Whisper Gold evaluation.",
+  "terms": [
+    "Kontakt",
+    "Kontakt Home",
+    "çağrı mərkəzi",
+    "sifariş",
+    "çatdırılma",
+    "məhsul",
+    "mebel",
+    "divan",
+    "soyuducu",
+    "ünvan",
+    "mağaza",
+    "müraciət",
+    "quraşdırılma",
+    "servis",
+    "zəmanət",
+    "kampaniya",
+    "qiymətləndirmə"
+  ],
+  "public_sources": [
+    {
+      "url": "https://kontakt.az/",
+      "supports": ["Kontakt", "mağaza", "kampaniya", "divan", "soyuducu"]
+    },
+    {
+      "url": "https://kontakt.az/catdirilma-ve-odeme",
+      "supports": [
+        "sifariş",
+        "çatdırılma",
+        "məhsul",
+        "mebel",
+        "ünvan",
+        "quraşdırılma"
+      ]
+    },
+    {
+      "url": "https://kontakt.az/faq",
+      "supports": ["sifariş", "ünvan", "servis", "zəmanət", "kampaniya"]
+    },
+    {
+      "url": "https://kontakt.az/zemanetler",
+      "supports": ["məhsul", "mağaza", "servis", "zəmanət"]
+    }
+  ],
+  "source_license_observation": "Kontakt page footers state CC BY 4.0; this file records vocabulary only and does not reproduce page prose.",
+  "retrieved_on": "2026-08-30",
+  "accuracy_claim": null,
+  "production_eligible": false
+}

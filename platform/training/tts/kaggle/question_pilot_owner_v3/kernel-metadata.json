@@ -1,0 +1,18 @@
+{
+  "id": "arifbabayev0520025/avaz-question-pilot-20261019-research",
+  "title": "Avaz Question Pilot 20261019 Research",
+  "code_file": "question_pilot.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_internet": true,
+  "dataset_sources": [
+    "arifbabayev0520025/azcall-secrets",
+    "arifbabayev0520025/avaz-question-pilot-20261019-owner-v3"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

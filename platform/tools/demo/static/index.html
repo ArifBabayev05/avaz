@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AzCall Demo</title>
+<style>
+  :root { --bg:#f6f5f1; --panel:#fff; --ink:#1d1d1b; --muted:#6b6a65; --line:#e4e2db; --accent:#1f6feb; --rec:#d93025; --ok:#1a7f37;
+          --op:#e8f0fe; --cu:#fdf0e6; --warn:#fff4c2; --warnline:#e0b100; --bad:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1e1e1c; --ink:#ecebe6; --muted:#a09f99; --line:#33322e; --accent:#6ea8fe;
+          --rec:#ff6b5e; --ok:#4ac26b; --op:#1c2a44; --cu:#3a2a1c; --warn:#3d3410; --warnline:#c9a000; --bad:#ff6b5e; } }
+  * { box-sizing:border-box } body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif }
+  main { max-width:860px; margin:0 auto; padding:20px 16px 60px }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap }
+  h1 { font-size:22px; margin:0 } .muted { color:var(--muted); font-size:14px } h2 { font-size:18px; margin:0 0 6px }
+  .pills { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px } .pill { font-size:13px; padding:3px 10px; border-radius:99px; border:1px solid var(--line); background:var(--panel) }
+  .pill.ok::before { content:"● "; color:var(--ok) } .pill.no::before { content:"● "; color:var(--bad) }
+  nav { display:flex; gap:6px; margin-top:16px; flex-wrap:wrap }
+  nav button { flex:1 1 150px } nav button.on { background:var(--accent); border-color:var(--accent); color:#fff }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:14px }
+  select { font:inherit; border:1px solid var(--line); background:var(--panel); color:var(--ink); padding:10px 12px; border-radius:10px }
+  button, .btn { font:inherit; font-weight:600; border:1px solid var(--line); background:var(--panel); color:var(--ink); padding:11px 16px; border-radius:10px; cursor:pointer; text-decoration:none; display:inline-block }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff } button.rec { background:var(--rec); border-color:var(--rec); color:#fff }
+  button:disabled { opacity:.5; cursor:not-allowed } .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:12px }
+  textarea { width:100%; min-height:130px; font:inherit; padding:12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); resize:vertical }
+  .chips button { font-weight:400; font-size:14px; padding:6px 10px }
+  .bar { height:10px; background:var(--line); border-radius:5px; overflow:hidden; margin:10px 0 6px } .bar > div { height:100%; width:0; background:var(--accent); transition:width .4s }
+  .bar.indet > div { width:30% !important; animation:slide 1.4s infinite ease-in-out } @keyframes slide { 0% { margin-left:-30% } 100% { margin-left:100% } }
+  .job { display:none } .job.show { display:block } .err { color:var(--bad) } audio { width:100%; margin-top:10px }
+  .drop { border:2px dashed var(--line); border-radius:12px; padding:22px; text-align:center; cursor:pointer } .drop.over { border-color:var(--accent) }
+  .turns { display:flex; flex-direction:column; gap:8px; margin-top:12px }
+  .turn { padding:10px 14px; border-radius:12px; border:1px solid transparent; max-width:92% }
+  .turn.operator, .turn.s0 { background:var(--op); align-self:flex-start } .turn.customer, .turn.s1 { background:var(--cu); align-self:flex-end }
+  .turn.unsure { border:2px dashed var(--warnline) } .turn .who { font-size:13px; font-weight:700 } .turn .why { font-size:12px; color:var(--muted) }
+  .badge { display:inline-block; font-size:13px; font-weight:700; padding:3px 10px; border-radius:8px; background:var(--op); margin-right:6px }
+  .decision { border-radius:12px; padding:12px 14px; margin-top:12px; border:1px solid var(--line) } .decision.high { border-color:var(--ok) } .decision.medium, .decision.low { background:var(--warn); border-color:var(--warnline) }
+  .decision ul { margin:6px 0 0; padding-left:20px; font-size:14px }
+  .legend { font-size:13px; color:var(--muted); margin-top:8px } .legend span { border:2px dashed var(--warnline); padding:0 6px; border-radius:6px }
+  iframe { width:100%; height:760px; border:1px solid var(--line); border-radius:14px; background:var(--panel); margin-top:12px }
+  .timer { font-variant-numeric:tabular-nums; font-weight:700 } .hidden { display:none !important }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1>AzCall Demo</h1><div class="muted">Daxili sınaq · Azərbaycan dilində səs və mətn</div></div>
+    <form method="post" action="/logout"><button type="submit">Çıxış</button></form>
+  </header>
+  <div class="pills" id="pills"><span class="pill">Yoxlanılır…</span></div>
+  <nav id="tabs">
+    <button data-tab="tts" class="on">Mətn → Səs</button>
+    <button data-tab="stt">Səs → Mətn</button>
+    <button data-tab="call">Zəng yüklə</button>
+    <button data-tab="live">Səsdən səsə</button>
+  </nav>
+
+  <!-- 1. text to speech -->
+  <section id="tab-tts">
+    <div class="panel">
+      <h2>Mətni səsləndir</h2>
+      <div class="muted">Azərbaycan dilində mətn yazın, məhsul səsimiz onu oxuyacaq. <b>Ən aydın</b> rejimdə hər cümlə 3 dəfə hazırlanır və ən aydın alınanı seçilir (hərf sürüşməsi xeyli az olur, amma 3–4 dəfə yavaşdır). <b>Sürətli</b> rejimdə bir dəfə hazırlanır.</div>
+      <textarea id="tts-text" maxlength="{{MAX_TTS_CHARS}}" placeholder="Məsələn: Salam, Kontakt çağrı mərkəzidir. Sizə necə kömək edə bilərəm?"></textarea>
+      <div class="row chips" id="tts-samples">
+        <button>Salam, Kontakt çağrı mərkəzidir. Sizə necə kömək edə bilərəm?</button>
+        <button>Sifarişiniz sabah saat on ikiyə qədər çatdırılacaq.</button>
+        <button>Hissəli ödəniş 3, 6 və 12 aya mümkündür, ilkin ödəniş tələb olunmur.</button>
+      </div>
+      <div class="row"><select id="tts-quality" aria-label="Keyfiyyət"><option value="best" selected>Ən aydın (yavaş)</option><option value="fast">Sürətli</option></select><button class="primary" id="tts-go">Səsləndir</button><span class="muted" id="tts-count">0 / {{MAX_TTS_CHARS}}</span><span class="muted" id="tts-est"></span></div>
+    </div>
+    <div class="panel job" id="tts-job"></div>
+  </section>
+
+  <!-- 2. speech to text -->
+  <section id="tab-stt" class="hidden">
+    <div class="panel">
+      <h2>Səsi mətnə çevir</h2>
+      <div class="muted">Mikrofona danışın (ən çoxu 5 dəqiqə) və ya səs faylı seçin. İki nəfər danışırsa, kim nə dediyi ayrıca göstərilir. 1 dəqiqəlik səs ≈ 30–60 saniyəyə hazır olur.</div>
+      <div class="row">
+        <button class="primary" id="rec-start">🎙 Yazmağa başla</button>
+        <button class="rec hidden" id="rec-stop">■ Dayandır</button>
+        <span class="timer hidden" id="rec-timer">0:00</span>
+        <label class="btn">📁 Fayl seç<input type="file" id="stt-file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.flac,.webm" hidden></label>
+      </div>
+      <div id="stt-preview" class="hidden"><audio id="stt-audio" controls></audio>
+        <div class="row"><button class="primary" id="stt-go">Mətnə çevir</button><span class="muted" id="stt-info"></span></div></div>
+    </div>
+    <div class="panel job" id="stt-job"></div>
+  </section>
+
+  <!-- 3. call upload -->
+  <section id="tab-call" class="hidden">
+    <div class="panel">
+      <h2>Zəng faylını yüklə</h2>
+      <div class="muted">Operator ilə müştərinin danışığı (mono və ya stereo, ən çoxu 15 dəqiqə, {{MAX_UPLOAD_MB}} MB). Stereo zəngdə hər tərəf öz kanalındadır — kim nə dedi dəqiq bilinir. Mono zəngdə səslər ayrılır və şübhəli yerlər sarı ilə göstərilir. 3 dəqiqəlik zəng ≈ 2–4 dəqiqəyə hazır olur.</div>
+      <div class="drop" id="call-drop" style="margin-top:12px">Faylı bura atın və ya <u>seçmək üçün klikləyin</u><input type="file" id="call-file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.flac" hidden></div>
+      <div class="row"><button class="primary" id="call-go" disabled>Göndər</button><span class="muted" id="call-info"></span></div>
+    </div>
+    <div class="panel job" id="call-job"></div>
+  </section>
+
+  <!-- 4. speech to speech -->
+  <section id="tab-live" class="hidden">
+    <div class="panel">
+      <h2>Səsli agentlə danış</h2>
+      <div class="muted">Arif — Kontakt.az operatoru. İstənilən mövzuda danışa bilərsiniz. Bu kompüterdə cavab 7–20 saniyə çəkə bilər (səsin hazırlanması yavaşdır); gözləyərkən "bir saniyə" kimi qısa sözlər eşidəcəksiniz. Qulaqcıqla danışmaq daha yaxşıdır. Bir zəng ən çoxu <span id="live-max">10</span> dəqiqə; eyni anda yalnız bir nəfər danışa bilər, zəng zamanı digər işlər gözləyir.</div>
+      <div class="row"><button class="primary" id="live-open">Zəng pəncərəsini aç</button><span class="muted" id="live-info"></span></div>
+    </div>
+    <div id="live-frame"></div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = s => { s = Math.max(0, Math.round(s)); return s < 60 ? `${s} san` : `${Math.floor(s / 60)} dəq ${s % 60} san`; };
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+let speed = { tts_rtf: 2.6, stt_factor: 0.55 };
+
+// ---- tabs
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  ["tts", "stt", "call", "live"].forEach(t => $("tab-" + t).classList.toggle("hidden", t !== b.dataset.tab));
+});
+
+// ---- status
+async function refreshStatus() {
+  try {
+    const r = await fetch("/api/status"); if (r.status === 401) { location.href = "/login"; return; }
+    const s = await r.json(); speed = s.speed || speed;
+    const q = s.queue, items = [
+      [s.tts, s.tts ? "Səs modeli hazırdır" : "Səs modeli yüklənir / işləmir"],
+      [true, "Mətnə çevirmə hazırdır"],
+      [s.live, s.live ? "Səsli agent hazırdır" : "Səsli agent yüklənir / işləmir"],
+    ];
+    let html = items.map(([ok, t]) => `<span class="pill ${ok ? "ok" : "no"}">${t}</span>`).join("");
+    html += `<span class="pill">Növbə: ${q.queued} iş${q.running ? " · biri işləyir" : ""}${q.live_active ? " · canlı zəng gedir" : ""}</span>`;
+    $("pills").innerHTML = html; $("live-max").textContent = s.limits.live_max_min;
+  } catch { $("pills").innerHTML = '<span class="pill no">Serverə qoşulmaq olmur</span>'; }
+}
+refreshStatus(); setInterval(refreshStatus, 5000);
+
+async function api(path, body, headers = {}) {
+  const r = await fetch(path, { method: "POST", body, headers: { "X-Demo": "1", ...headers } });
+  if (r.status === 401) { location.href = "/login"; throw new Error("Giriş tələb olunur."); }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || "Xəta baş verdi.");
+  return data;
+}
+
+// ---- job card: progress, queue position, time left; calls done(view) once
+function trackJob(box, view, done) {
+  box.classList.add("show");
+  const kindName = { tts: "Səs hazırlanır", stt: "Mətn çıxarılır", call: "Zəng işlənir" }[view.kind];
+  const render = v => {
+    if (v.state === "queued") {
+      box.innerHTML = `<h2>${kindName}</h2><div>Növbədəsiniz: <b>${v.position}</b>-ci yer. ${v.paused_for_live ? "Hazırda canlı zəng gedir, o bitəndən sonra başlayacaq." : ""}</div>
+        <div class="bar indet"><div></div></div><div class="muted">Təxmini gözləmə + iş: ${fmt(v.remaining_s)}</div>`;
+    } else if (v.state === "running") {
+      box.innerHTML = `<h2>${kindName}</h2><div>${esc(v.stage)}</div><div class="bar"><div style="width:${Math.round(v.progress * 100)}%"></div></div>
+        <div class="muted">${Math.round(v.progress * 100)}% · keçən vaxt ${fmt(v.elapsed_s)} · təxminən ${fmt(v.remaining_s)} qalıb</div>`;
+    } else if (v.state === "error") {
+      box.innerHTML = `<h2>${kindName}</h2><div class="err">Alınmadı: ${esc(v.error)}</div>`;
+    }
+  };
+  render(view);
+  const poll = async () => {
+    try {
+      const r = await fetch("/api/jobs/" + view.id); const v = await r.json();
+      if (!r.ok) { box.innerHTML = `<div class="err">${esc(v.error || "Xəta")}</div>`; return; }
+      if (v.state === "done") { done(v); return; }
+      render(v); if (v.state !== "error") setTimeout(poll, 1000);
+    } catch { setTimeout(poll, 3000); }
+  };
+  setTimeout(poll, 800);
+}
+
+// ---- 1. TTS
+const ttsText = $("tts-text");
+const ttsCount = () => { const n = ttsText.value.length; $("tts-count").textContent = `${n} / {{MAX_TTS_CHARS}}`;
+  const rtf = $("tts-quality").value === "best" ? (speed.tts_rtf_best || speed.tts_rtf * 2.7) : speed.tts_rtf;
+  $("tts-est").textContent = n ? `· təxminən ${fmt(3 + (0.065 * n + 0.3) * rtf)}` : ""; };
+ttsText.oninput = ttsCount; $("tts-quality").onchange = ttsCount;
+document.querySelectorAll("#tts-samples button").forEach(b => b.onclick = () => { ttsText.value = b.textContent; ttsCount(); });
+$("tts-go").onclick = async () => {
+  const text = ttsText.value.trim(); if (!text) return;
+  $("tts-go").disabled = true;
+  try {
+    const v = await api("/api/tts", JSON.stringify({ text, quality: $("tts-quality").value }), { "Content-Type": "application/json" });
+    trackJob($("tts-job"), v, d => {
+      $("tts-go").disabled = false;
+      $("tts-job").innerHTML = `<h2>Hazırdır</h2><div class="muted">${d.result.audio_s} san səs · ${d.took_s} saniyəyə hazırlandı</div>
+        <audio controls autoplay src="/api/jobs/${d.id}/audio"></audio>
+        <div class="row"><a class="btn" href="/api/jobs/${d.id}/audio?download=1">⬇ WAV yüklə</a></div>`;
+    });
+    const check = setInterval(async () => { const r = await fetch("/api/jobs/" + v.id).then(r => r.json()).catch(() => ({}));
+      if (r.state === "error" || r.state === "done" || r.error) { $("tts-go").disabled = false; clearInterval(check); } }, 2000);
+  } catch (e) { $("tts-go").disabled = false; $("tts-job").classList.add("show"); $("tts-job").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+};
+
+// ---- recording: AudioWorklet -> 16 kHz mono WAV
+let rec = null;
+function encodeWav(f32, sr) {
+  const buf = new ArrayBuffer(44 + f32.length * 2), dv = new DataView(buf);
+  const w = (o, s) => { for (let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+  w(0, "RIFF"); dv.setUint32(4, 36 + f32.length * 2, true); w(8, "WAVE"); w(12, "fmt "); dv.setUint32(16, 16, true);
+  dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, sr, true); dv.setUint32(28, sr * 2, true);
+  dv.setUint16(32, 2, true); dv.setUint16(34, 16, true); w(36, "data"); dv.setUint32(40, f32.length * 2, true);
+  for (let i = 0; i < f32.length; i++) { const v = Math.max(-1, Math.min(1, f32[i])); dv.setInt16(44 + i * 2, v < 0 ? v * 32768 : v * 32767, true); }
+  return new Blob([buf], { type: "audio/wav" });
+}
+function resample(chunks, from, to) {
+  const n = chunks.reduce((a, c) => a + c.length, 0), x = new Float32Array(n); let o = 0; chunks.forEach(c => { x.set(c, o); o += c.length; });
+  if (from === to) return x;
+  const m = Math.floor(n * to / from), y = new Float32Array(m), r = from / to;
+  for (let i = 0; i < m; i++) { const p = i * r, k = Math.floor(p), f = p - k; y[i] = (x[k] || 0) * (1 - f) + (x[k + 1] || 0) * f; }
+  return y;
+}
+let sttBlob = null, sttName = "yazi.wav";
+$("rec-start").onclick = async () => {
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true } });
+    const ctx = new AudioContext(); const chunks = [];
+    const code = `class T extends AudioWorkletProcessor { process(i){ const c=i[0][0]; if(c) this.port.postMessage(c.slice(0)); return true; } } registerProcessor("t",T);`;
+    await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code], { type: "application/javascript" })));
+    const src = ctx.createMediaStreamSource(stream), node = new AudioWorkletNode(ctx, "t"); src.connect(node);
+    node.port.onmessage = e => chunks.push(e.data);
+    const t0 = Date.now();
+    rec = { stream, ctx, chunks, timer: setInterval(() => { const s = (Date.now() - t0) / 1000;
+      $("rec-timer").textContent = `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`; if (s >= 300) $("rec-stop").click(); }, 250) };
+    $("rec-start").classList.add("hidden"); $("rec-stop").classList.remove("hidden"); $("rec-timer").classList.remove("hidden"); $("stt-preview").classList.add("hidden");
+  } catch (e) { alert("Mikrofona icazə verilmədi: " + e.message); }
+};
+$("rec-stop").onclick = async () => {
+  if (!rec) return; clearInterval(rec.timer); rec.stream.getTracks().forEach(t => t.stop());
+  const sr = rec.ctx.sampleRate; await rec.ctx.close();
+  sttBlob = encodeWav(resample(rec.chunks, sr, 16000), 16000); sttName = "yazi.wav"; rec = null;
+  $("rec-start").classList.remove("hidden"); $("rec-stop").classList.add("hidden"); $("rec-timer").classList.add("hidden");
+  showSttPreview();
+};
+$("stt-file").onchange = e => { const f = e.target.files[0]; if (!f) return; sttBlob = f; sttName = f.name; showSttPreview(); };
+function showSttPreview() {
+  $("stt-audio").src = URL.createObjectURL(sttBlob); $("stt-preview").classList.remove("hidden");
+  $("stt-info").textContent = `${(sttBlob.size / 1048576).toFixed(1)} MB`;
+}
+$("stt-go").onclick = async () => {
+  if (!sttBlob) return; $("stt-go").disabled = true;
+  try {
+    const v = await api("/api/stt", sttBlob, { "X-Filename": encodeURIComponent(sttName), "Content-Type": "application/octet-stream" });
+    trackJob($("stt-job"), v, d => { $("stt-go").disabled = false; renderStt(d); });
+    watchError(v.id, () => $("stt-go").disabled = false);
+  } catch (e) { $("stt-go").disabled = false; $("stt-job").classList.add("show"); $("stt-job").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+};
+function watchError(id, fn) { const t = setInterval(async () => { const r = await fetch("/api/jobs/" + id).then(r => r.json()).catch(() => ({}));
+  if (r.state !== "queued" && r.state !== "running") { fn(); clearInterval(t); } }, 2000); }
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+function renderStt(d) {
+  const r = d.result, box = $("stt-job");
+  let html = `<h2>Mətn</h2><div class="muted">${r.audio.duration_s} san səs · ${d.took_s} saniyəyə hazırlandı · ${r.speakers >= 2 ? "2 danışan" : "1 danışan"}</div>`;
+  if (r.speakers >= 2) {
+    html += `<div class="legend">${esc(r.diarization_note)} <span>Sarı çərçivə</span> = kimin danışdığı dəqiq deyil.</div><div class="turns">` +
+      r.turns.map(t => `<div class="turn s${t.speaker ?? 0} ${t.speaker_certain ? "" : "unsure"}"><div class="who">${r.audio.kind === "stereo" ? `${(t.speaker ?? 0) + 1}-ci kanal` : `Danışan ${(t.speaker ?? 0) + 1}`}${t.speaker_certain ? "" : " ?"} <span class="muted">${mmss(t.start)}</span></div>${esc(t.text)}${t.why && t.why.length ? `<div class="why">${esc(t.why.join("; "))}</div>` : ""}</div>`).join("") + "</div>";
+  } else {
+    html += `<p style="white-space:pre-wrap">${esc(r.text || "(danışıq tapılmadı)")}</p>`;
+  }
+  html += `<div class="row"><button id="stt-copy">Mətni kopyala</button></div>`;
+  box.innerHTML = html;
+  $("stt-copy").onclick = () => navigator.clipboard.writeText(r.speakers >= 2 ? r.turns.map(t => `Danışan ${(t.speaker ?? 0) + 1}: ${t.text}`).join("\n") : r.text);
+}
+
+// ---- 3. call upload
+let callFile = null;
+const drop = $("call-drop");
+drop.onclick = () => $("call-file").click();
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); }; drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); pickCall(e.dataTransfer.files[0]); };
+$("call-file").onchange = e => pickCall(e.target.files[0]);
+function pickCall(f) {
+  if (!f) return; callFile = f; $("call-go").disabled = false;
+  $("call-info").textContent = `${f.name} · ${(f.size / 1048576).toFixed(1)} MB`;
+  if (f.size > {{MAX_UPLOAD_MB}} * 1048576) { $("call-info").textContent += " — çox böyükdür"; $("call-go").disabled = true; }
+}
+$("call-go").onclick = async () => {
+  if (!callFile) return; $("call-go").disabled = true;
+  try {
+    const v = await api("/api/call", callFile, { "X-Filename": encodeURIComponent(callFile.name), "Content-Type": "application/octet-stream" });
+    trackJob($("call-job"), v, d => { $("call-go").disabled = false; renderCall(d, false); });
+    watchError(v.id, () => $("call-go").disabled = false);
+  } catch (e) { $("call-go").disabled = false; $("call-job").classList.add("show"); $("call-job").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+};
+const KIND = { stereo: "Stereo zəng (2 ayrı kanal)", mono: "Mono zəng (1 kanal)", dual_mono: "Stereo fayl, amma iki kanal eynidir → mono kimi işləndi" };
+const STRENGTH = { high: "Əminlik: yüksək", medium: "Əminlik: orta — zəhmət olmasa yoxlayın", low: "Əminlik: aşağı — mütləq yoxlayın", none: "" };
+function renderCall(d, swapped) {
+  const r = d.result, box = $("call-job"), stereo = r.audio.kind === "stereo", roles = r.roles;
+  const op = roles.operator === null ? null : (swapped ? 1 - roles.operator : roles.operator);
+  const roleOf = t => (op === null || t.speaker === null || t.speaker === undefined) ? null : (t.speaker === op ? "operator" : "customer");
+  const who = t => { const role = roleOf(t), src = stereo ? `${(t.speaker ?? 0) + 1}-ci kanal` : `Danışan ${(t.speaker ?? 0) + 1}`;
+    return role ? `${role === "operator" ? "Operator" : "Müştəri"} <span class="muted">(${src})</span>` : src; };
+  // a turn is shown as certain only when its speaker is certain AND the role decision is strong AND not overridden by hand
+  const sure = t => t.speaker_certain && (roles.strength === "high" || swapped || op === null);
+  let html = `<h2>Nəticə</h2><div><span class="badge">${KIND[r.audio.kind]}</span><span class="muted">${r.audio.duration_s} san · ${d.took_s} saniyəyə hazırlandı</span></div>`;
+  if (op !== null) {
+    html += `<div class="decision ${swapped ? "high" : roles.strength}"><b>Operator: ${stereo ? `${op + 1}-ci kanal` : `Danışan ${op + 1}`}</b>
+      ${swapped ? " — siz əl ilə dəyişdiniz" : ` · ${STRENGTH[roles.strength]}`}
+      ${swapped ? "" : `<ul>${roles.reasons.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`}
+      <div class="row"><button id="call-swap">⇄ Rolları dəyiş (Operator ↔ Müştəri)</button></div></div>`;
+  } else {
+    html += `<div class="decision low">${esc(roles.reasons.join(" "))}</div>`;
+  }
+  html += `<div class="legend">${esc(r.diarization_note)}${stereo ? "" : " <span>Sarı çərçivə</span> = danışan və ya rol dəqiq deyil, yoxlayın."}</div><div class="turns">`;
+  html += r.turns.map(t => { const role = roleOf(t), s = sure(t);
+    return `<div class="turn ${role || "s" + (t.speaker ?? 0)} ${s ? "" : "unsure"}"><div class="who">${who(t)}${s ? "" : " ?"} <span class="muted">${mmss(t.start)}</span></div>${esc(t.text)}${!stereo && t.why && t.why.length ? `<div class="why">${esc(t.why.join("; "))}</div>` : ""}</div>`; }).join("");
+  html += `</div><div class="row"><button id="call-txt">⬇ Mətni yüklə (.txt)</button></div>`;
+  box.innerHTML = html;
+  if ($("call-swap")) $("call-swap").onclick = () => renderCall(d, !swapped);
+  $("call-txt").onclick = () => {
+    const lines = r.turns.map(t => { const role = roleOf(t); const name = role ? (role === "operator" ? "Operator" : "Müştəri") : `Danışan ${(t.speaker ?? 0) + 1}`;
+      return `[${mmss(t.start)}] ${name}${sure(t) ? "" : " (?)"}: ${t.text}`; });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([`${KIND[r.audio.kind]}\n\n` + lines.join("\n")], { type: "text/plain" }));
+    a.download = "zeng-metni.txt"; a.click();
+  };
+}
+
+// ---- 4. live agent
+$("live-open").onclick = () => {
+  $("live-frame").innerHTML = '<iframe src="/live/" allow="microphone; autoplay" title="Səsli agent"></iframe>';
+  $("live-open").disabled = true; $("live-info").textContent = "Pəncərədə \"Zəngi başlat\" düyməsini basın.";
+};
+</script>
+</body>
+</html>

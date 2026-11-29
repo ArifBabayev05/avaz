@@ -1,0 +1,384 @@
+{
+ "voices": [
+  {
+   "id": "male",
+   "name": "Avaz · kişi",
+   "desc": "Bakı operatoru, sakit və aydın"
+  },
+  {
+   "id": "female",
+   "name": "Avaz · qadın",
+   "desc": "Mehriban, peşəkar operator səsi"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "bank",
+   "title": "Bank",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Qalıq borcunuz qırx beş manat iyirmi beş qəpikdir. Ödənişi kartla və ya nağd edə bilərsiniz.",
+     "src": "/samples/bank-d05-male.m4a",
+     "duration": 6.12
+    },
+    {
+     "voice": "female",
+     "text": "Qalıq borcunuz qırx beş manat iyirmi beş qəpikdir. Ödənişi kartla və ya nağd edə bilərsiniz.",
+     "src": "/samples/bank-d05-female.m4a",
+     "duration": 7.32
+    },
+    {
+     "voice": "male",
+     "text": "Başa düşdüm, kartınız itib və siz onu təcili bloklamaq istəyirsiniz. Narahat olmayın, bunu indi birlikdə edəcəyik. Zəhmət olmasa, şəxsiyyət vəsiqənizin son dörd rəqəmini və doğum tarixinizi deyin.",
+     "src": "/samples/bank-l01-male.m4a",
+     "duration": 12.06
+    },
+    {
+     "voice": "female",
+     "text": "Başa düşdüm, kartınız itib və siz onu təcili bloklamaq istəyirsiniz. Narahat olmayın, bunu indi birlikdə edəcəyik. Zəhmət olmasa, şəxsiyyət vəsiqənizin son dörd rəqəmini və doğum tarixinizi deyin.",
+     "src": "/samples/bank-l01-female.m4a",
+     "duration": 15.7
+    },
+    {
+     "voice": "male",
+     "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+     "src": "/samples/bank-d08-male.m4a",
+     "duration": 6.32
+    },
+    {
+     "voice": "female",
+     "text": "Kartınız bloklandı. Yeni kart üç iş günü ərzində hazır olacaq, hazır olanda sizə mesaj gələcək.",
+     "src": "/samples/bank-d08-female.m4a",
+     "duration": 8.4
+    },
+    {
+     "voice": "male",
+     "text": "Hə, indi görürəm, ödəniş sistemdə hələ əks olunmayıb. Bəzən bank köçürmələri bir iş günü çəkir, ona görə narahat olmayın. Sabah günortaya qədər görünməsə, bizə yenidən zəng edin, mən şəxsən yoxlayaram.",
+     "src": "/samples/bank-l06-male.m4a",
+     "duration": 12.54
+    },
+    {
+     "voice": "female",
+     "text": "Hə, indi görürəm, ödəniş sistemdə hələ əks olunmayıb. Bəzən bank köçürmələri bir iş günü çəkir, ona görə narahat olmayın. Sabah günortaya qədər görünməsə, bizə yenidən zəng edin, mən şəxsən yoxlayaram.",
+     "src": "/samples/bank-l06-female.m4a",
+     "duration": 15.74
+    }
+   ]
+  },
+  {
+   "id": "telecom",
+   "title": "Telekom",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Düz başa düşdümmü, siz tarifinizi dəyişmək, amma internet paketinizi saxlamaq istəyirsiniz? Onda sizə aylıq iyirmi manatlıq yeni tarifi təklif edərdim. Bu tarifdə zənglər limitsizdir, internet isə on beş giqabaytdır.",
+     "src": "/samples/telecom-l04-male.m4a",
+     "duration": 12.98
+    },
+    {
+     "voice": "female",
+     "text": "Düz başa düşdümmü, siz tarifinizi dəyişmək, amma internet paketinizi saxlamaq istəyirsiniz? Onda sizə aylıq iyirmi manatlıq yeni tarifi təklif edərdim. Bu tarifdə zənglər limitsizdir, internet isə on beş giqabaytdır.",
+     "src": "/samples/telecom-l04-female.m4a",
+     "duration": 17.02
+    },
+    {
+     "voice": "male",
+     "text": "Narahat olmayın, bu problemi indi birlikdə həll edəcəyik. Əvvəlcə telefonu bir dəfə söndürüb yandırın.",
+     "src": "/samples/telecom-d04-male.m4a",
+     "duration": 7.28
+    },
+    {
+     "voice": "female",
+     "text": "Narahat olmayın, bu problemi indi birlikdə həll edəcəyik. Əvvəlcə telefonu bir dəfə söndürüb yandırın.",
+     "src": "/samples/telecom-d04-female.m4a",
+     "duration": 7.48
+    },
+    {
+     "voice": "male",
+     "text": "Üzr istəyirəm ki, sizi bir az gözlətdim, bu gün zənglər həqiqətən çoxdur. Müraciətinizi qeydə aldım, texniki komandamız problemi araşdıracaq və iki iş günü ərzində sizinlə özü əlaqə saxlayacaq.",
+     "src": "/samples/telecom-l03-male.m4a",
+     "duration": 12.15
+    },
+    {
+     "voice": "female",
+     "text": "Üzr istəyirəm ki, sizi bir az gözlətdim, bu gün zənglər həqiqətən çoxdur. Müraciətinizi qeydə aldım, texniki komandamız problemi araşdıracaq və iki iş günü ərzində sizinlə özü əlaqə saxlayacaq.",
+     "src": "/samples/telecom-l03-female.m4a",
+     "duration": 13.83
+    }
+   ]
+  },
+  {
+   "id": "ecommerce",
+   "title": "E-ticarət",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Bir saniyə gözləyin, məlumatlarınıza baxıram... Hə, tapdım. Sifarişiniz artıq yola çıxıb.",
+     "src": "/samples/ecommerce-d02-male.m4a",
+     "duration": 5.68
+    },
+    {
+     "voice": "female",
+     "text": "Bir saniyə gözləyin, məlumatlarınıza baxıram... Hə, tapdım. Sifarişiniz artıq yola çıxıb.",
+     "src": "/samples/ecommerce-d02-female.m4a",
+     "duration": 7.48
+    },
+    {
+     "voice": "male",
+     "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+     "src": "/samples/ecommerce-d03-male.m4a",
+     "duration": 5.8
+    },
+    {
+     "voice": "female",
+     "text": "Kuryer sabah saat on birdən on dördə qədər ünvanınıza çatacaq. Bu vaxt sizə uyğundur?",
+     "src": "/samples/ecommerce-d03-female.m4a",
+     "duration": 7.28
+    },
+    {
+     "voice": "male",
+     "text": "Sifarişiniz sabah saat 11:00-da ünvanınıza çatdırılacaq.",
+     "src": "/samples/ecommerce-t02-male.m4a",
+     "duration": 3.66
+    },
+    {
+     "voice": "female",
+     "text": "Sifarişiniz sabah saat 11:00-da ünvanınıza çatdırılacaq.",
+     "src": "/samples/ecommerce-t02-female.m4a",
+     "duration": 5.02
+    }
+   ]
+  },
+  {
+   "id": "clinic",
+   "title": "Klinika",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda, Nizami küçəsindəki filialımızda. Zəhmət olmasa, şəxsiyyət vəsiqənizi də götürün və on dəqiqə əvvəl gəlin.",
+     "src": "/samples/clinic-l05-male.m4a",
+     "duration": 12.53
+    },
+    {
+     "voice": "female",
+     "text": "Görüş vaxtınızı təsdiq edirəm: iyirmi doqquz oktyabr, çərşənbə axşamı, saat on altı otuzda, Nizami küçəsindəki filialımızda. Zəhmət olmasa, şəxsiyyət vəsiqənizi də götürün və on dəqiqə əvvəl gəlin.",
+     "src": "/samples/clinic-l05-female.m4a",
+     "duration": 16.81
+    },
+    {
+     "voice": "male",
+     "text": "Başa düşdüm, müraciətinizi qeyd edirəm, sizə 2 iş günü ərzində geri zəng olunacaq.",
+     "src": "/samples/clinic-t05-male.m4a",
+     "duration": 5.02
+    },
+    {
+     "voice": "female",
+     "text": "Başa düşdüm, müraciətinizi qeyd edirəm, sizə 2 iş günü ərzində geri zəng olunacaq.",
+     "src": "/samples/clinic-t05-female.m4a",
+     "duration": 7.46
+    }
+   ]
+  },
+  {
+   "id": "service",
+   "title": "Müştəri xidməti",
+   "lines": [
+    {
+     "voice": "male",
+     "text": "Üzr istəyirəm, bu gün zənglər çoxdur, bir az gözlətdim. İndi sizinləyəm, buyurun.",
+     "src": "/samples/service-d06-male.m4a",
+     "duration": 4.74
+    },
+    {
+     "voice": "female",
+     "text": "Üzr istəyirəm, bu gün zənglər çoxdur, bir az gözlətdim. İndi sizinləyəm, buyurun.",
+     "src": "/samples/service-d06-female.m4a",
+     "duration": 4.62
+    },
+    {
+     "voice": "male",
+     "text": "Bəli, başa düşdüm. Zəhmət olmasa, adınızı və soyadınızı deyin, mən sistemdə yoxlayım.",
+     "src": "/samples/service-d01-male.m4a",
+     "duration": 4.9
+    },
+    {
+     "voice": "female",
+     "text": "Bəli, başa düşdüm. Zəhmət olmasa, adınızı və soyadınızı deyin, mən sistemdə yoxlayım.",
+     "src": "/samples/service-d01-female.m4a",
+     "duration": 6.66
+    },
+    {
+     "voice": "male",
+     "text": "Üzr istəyirik, bu gün növbə çoxdur, zəngimiz ən geci 20 dəqiqəyə olacaq.",
+     "src": "/samples/service-t08-male.m4a",
+     "duration": 4.38
+    },
+    {
+     "voice": "female",
+     "text": "Üzr istəyirik, bu gün növbə çoxdur, zəngimiz ən geci 20 dəqiqəyə olacaq.",
+     "src": "/samples/service-t08-female.m4a",
+     "duration": 5.86
+    },
+    {
+     "voice": "male",
+     "text": "Başqa sualınız varmı? Yoxdursa, bizə zəng etdiyiniz üçün təşəkkür edirəm, sağ olun, xoş gün arzulayıram!",
+     "src": "/samples/service-d09-male.m4a",
+     "duration": 6.52
+    },
+    {
+     "voice": "female",
+     "text": "Başqa sualınız varmı? Yoxdursa, bizə zəng etdiyiniz üçün təşəkkür edirəm, sağ olun, xoş gün arzulayıram!",
+     "src": "/samples/service-d09-female.m4a",
+     "duration": 8.04
+    }
+   ]
+  }
+ ],
+ "humanOrAi": [
+  {
+   "src": "/samples/hoa-h0.m4a",
+   "answer": "human",
+   "text": "Həə, başa düşdüm. Kartla çəkilib, yoxsa nağd?"
+  },
+  {
+   "src": "/samples/hoa-a1.m4a",
+   "answer": "ai",
+   "text": "Oldu, gördüm. Sizdə dəyişmə istəyi var, yoxsa order status soruşursuz?"
+  },
+  {
+   "src": "/samples/hoa-a2.m4a",
+   "answer": "ai",
+   "text": "Status soruşuram, çünki mesaj gəlməyib. Dostum dedi, stok maybe dəyişib."
+  },
+  {
+   "src": "/samples/hoa-h1.m4a",
+   "answer": "human",
+   "text": "Oldu, gördüm. Sizdə dəyişmə istəyi var, yoxsa order status soruşursuz?"
+  },
+  {
+   "src": "/samples/hoa-h2.m4a",
+   "answer": "human",
+   "text": "Status soruşuram, çünki mesaj gəlməyib. Dostum dedi, stok maybe dəyişib."
+  },
+  {
+   "src": "/samples/hoa-a3.m4a",
+   "answer": "ai",
+   "text": "Salam, bala, mənim SİM kart blok olub, zəng getmir. Mən Gülzar xanımam, Sabunçu rayonu."
+  },
+  {
+   "src": "/samples/hoa-a0.m4a",
+   "answer": "ai",
+   "text": "Həə, başa düşdüm. Kartla çəkilib, yoxsa nağd?"
+  },
+  {
+   "src": "/samples/hoa-h3.m4a",
+   "answer": "human",
+   "text": "Salam, bala, mənim SİM kart blok olub, zəng getmir. Mən Gülzar xanımam, Sabunçu rayonu."
+  }
+ ],
+ "call": {
+  "src": "/samples/call-8k.m4a",
+  "duration": 51.87,
+  "note": "Avaz səsləri ilə sintez edilmiş nümunə zəng, 8 kHz telefon keyfiyyəti",
+  "turns": [
+   {
+    "start": 0.25,
+    "end": 6.13,
+    "role": "operator",
+    "text": "Salam, müştəri xidmətinə xoş gəlmisiniz, mən Leylayam. Sizə necə kömək edə bilərəm?"
+   },
+   {
+    "start": 6.58,
+    "end": 10.24,
+    "role": "customer",
+    "text": "Salam, kartımı itirmişəm, onu təcili bloklamaq istəyirəm."
+   },
+   {
+    "start": 10.82,
+    "end": 19.26,
+    "role": "operator",
+    "text": "Narahat olmayın, indi birlikdə bloklayacağıq. Zəhmət olmasa, adınızı və doğum tarixinizi deyin."
+   },
+   {
+    "start": 19.95,
+    "end": 23.45,
+    "role": "customer",
+    "text": "Rəşad Məmmədov, on iki mart, min doqquz yüz səksən səkkiz."
+   },
+   {
+    "start": 23.9,
+    "end": 31.62,
+    "role": "operator",
+    "text": "Təşəkkür edirəm, Rəşad bəy. Kartınız artıq bloklandı. Yeni kart üç iş günü ərzində hazır olacaq."
+   },
+   {
+    "start": 32.2,
+    "end": 35.58,
+    "role": "customer",
+    "text": "Çox sağ olun. Yeni kartı hansı filialdan götürə bilərəm?"
+   },
+   {
+    "start": 36.28,
+    "end": 42.94,
+    "role": "operator",
+    "text": "İstədiyiniz filialdan götürə bilərsiniz, kart hazır olanda sizə mesaj gələcək. Başqa sualınız varmı?"
+   },
+   {
+    "start": 43.39,
+    "end": 45.85,
+    "role": "customer",
+    "text": "Yox, hər şey aydındır, sağ olun."
+   },
+   {
+    "start": 46.42,
+    "end": 51.16,
+    "role": "operator",
+    "text": "Bizə zəng etdiyiniz üçün təşəkkür edirik, xoş gün arzulayıram!"
+   }
+  ],
+  "analysis": {
+   "summary": "Müştəri kartını itirdiyini bildirib təcili bloklanmasını istədi. Operator ad və doğum tarixi ilə identifikasiya apararaq kartı blokladı, yeni kartın üç iş günü ərzində hazır olacağını və istənilən filialdan götürülə biləcəyini bildirdi. Müştəri məmnun qaldı.",
+   "customer_intent": "İtirilmiş kartı təcili bloklatmaq və yeni kartı necə əldə edəcəyini öyrənmək.",
+   "customer_sentiment": "müsbət",
+   "resolved": "bəli",
+   "operator_score": 8,
+   "operator_strengths": [
+    "Nəzakətli salamlaşma və sağollaşma",
+    "Müştərini sakitləşdirdi və tez hərəkət etdi",
+    "Yeni kartın müddəti və götürülmə qaydası barədə aydın məlumat verdi"
+   ],
+   "operator_improvements": [
+    "İdentifikasiya yalnız ad və doğum tarixi ilə aparıldı, əlavə təhlükəsizlik yoxlaması edilmədi",
+    "Son əməliyyatlarda şübhəli/icazəsiz ödəniş olub-olmadığını soruşmadı",
+    "Yeni kart üçün ödəniş/komissiya olub-olmadığını qeyd etmədi"
+   ],
+   "next_steps": [
+    "Yeni kartın hazırlanmasını izləmək",
+    "Kart hazır olanda müştəriyə SMS bildirişi göndərmək"
+   ],
+   "risk_flags": [
+    "Zəif identifikasiya: kart yalnız ad və doğum tarixi ilə bloklandı və yeni kart sifariş edildi",
+    "İtirilmiş kart üzrə mümkün icazəsiz əməliyyatlar yoxlanılmadı"
+   ]
+  }
+ },
+ "facts": [
+  {
+   "value": "270+",
+   "label": "saat real Azərbaycan danışığı ilə öyrədilib"
+  },
+  {
+   "value": "2",
+   "label": "səs: kişi və qadın"
+  },
+  {
+   "value": "8 kHz",
+   "label": "telefon zənglərini tanıyır, operatoru müştəridən ayırır"
+  },
+  {
+   "value": "~3 san",
+   "label": "canlı agentin ilk cavabı"
+  }
+ ]
+}

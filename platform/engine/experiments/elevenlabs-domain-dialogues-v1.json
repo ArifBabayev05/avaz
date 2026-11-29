@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "language": "az",
+  "purpose": "research-only Azerbaijani call-center lexical adaptation pilot",
+  "production_eligible": false,
+  "dialogues": [
+    {
+      "dialogue_id": "stock-phone-01",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, Kontakt çağrı mərkəzidir, buyurun, sizə necə kömək edə bilərəm?"},
+        {"role": "customer", "text": "Salam, Honor markalı telefonun narıncı rəngi Naxçıvan filialında varmı?"},
+        {"role": "operator", "text": "Bir qədər gözləyin, zəhmət olmasa, məhsulun stok vəziyyətini yoxlayım."},
+        {"role": "customer", "text": "Əgər həmin filialda yoxdursa, onlayn sifariş və çatdırılma da olar."}
+      ]
+    },
+    {
+      "dialogue_id": "delivery-status-02",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, sifariş və çatdırılma şöbəsidir, buyurun."},
+        {"role": "customer", "text": "Dünən verdiyim sifarişin nə vaxt çatacağını öyrənmək istəyirəm."},
+        {"role": "operator", "text": "Sifariş nömrəsini sözlə deyə bilərsiniz, zəhmət olmasa?"},
+        {"role": "customer", "text": "Sifariş nömrəsi min iki yüz qırx beşdir, ünvan isə Xırdalan şəhəridir."}
+      ]
+    },
+    {
+      "dialogue_id": "warranty-washer-03",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Servis xidmətinə xoş gəlmisiniz, müraciətinizi dinləyirəm."},
+        {"role": "customer", "text": "Paltaryuyan maşın işləyəndə güclü səs verir və suyu tam boşaltmır."},
+        {"role": "operator", "text": "Məhsulun zəmanəti qüvvədədirsə, usta baxışı üçün müraciət yarada bilərik."},
+        {"role": "customer", "text": "Bəli, zəmanət talonu məndədir, ustanın evə gəlməsini istəyirəm."}
+      ]
+    },
+    {
+      "dialogue_id": "furniture-install-04",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, mebel quraşdırılması üzrə dəstək xəttidir."},
+        {"role": "customer", "text": "Divan bu gün gəlib, amma ayaqları və birləşdirici hissələri quraşdırılmayıb."},
+        {"role": "operator", "text": "Çatdırılma zamanı quraşdırma xidməti sifarişə əlavə edilmişdimi?"},
+        {"role": "customer", "text": "Bəli, ödənişdə quraşdırılma da qeyd olunmuşdu, ona görə usta gözləyirəm."}
+      ]
+    },
+    {
+      "dialogue_id": "installment-credit-05",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, kredit və taksit məlumatları üçün buyurun."},
+        {"role": "customer", "text": "Soyuducunu on iki aylıq taksitlə almaq istəyirəm, ilkin ödəniş varmı?"},
+        {"role": "operator", "text": "Şərtlər seçilən banka və məhsula görə dəyişir, mağazada şəxsiyyət vəsiqəsi ilə yoxlanılır."},
+        {"role": "customer", "text": "Başa düşdüm, aylıq ödəniş məbləğini də mağazada hesablayacaqlar, eləmi?"}
+      ]
+    },
+    {
+      "dialogue_id": "return-exchange-06",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Müştəri xidmətləridir, salam, buyurun."},
+        {"role": "customer", "text": "Aldığım qulaqlığın bir tərəfi işləmir, dəyişdirmək istəyirəm."},
+        {"role": "operator", "text": "Qəbz və məhsulun komplekti sizdədirsə, servis yoxlamasından sonra dəyişmə mümkündür."},
+        {"role": "customer", "text": "Qəbz də, qutusu da məndədir, bu gün mağazaya yaxınlaşacağam."}
+      ]
+    },
+    {
+      "dialogue_id": "campaign-price-07",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, kampaniyalar barədə məlumat xəttidir, eşidirəm sizi."},
+        {"role": "customer", "text": "Saytda televizor üçün endirim gördüm, mağazada da həmin qiymət keçərlidir?"},
+        {"role": "operator", "text": "Kampaniya yalnız seçilmiş modellərə aiddir, məhsul kodunu desəniz dəqiqləşdirim."},
+        {"role": "customer", "text": "Kodun sonunda səkkiz yüz on iki yazılıb, ekran ölçüsü əlli beş düymdür."}
+      ]
+    },
+    {
+      "dialogue_id": "fridge-features-08",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, məhsul seçimi ilə bağlı sizə necə dəstək olum?"},
+        {"role": "customer", "text": "Az enerji sərf edən, səssiz işləyən ikiqapılı soyuducu axtarıram."},
+        {"role": "operator", "text": "İnverter mühərrikli modellər daha səssizdir və enerji sərfiyyatı aşağı olur."},
+        {"role": "customer", "text": "Həmin modellərin çatdırılması və köhnə soyuducunun aparılması mümkündür?"}
+      ]
+    },
+    {
+      "dialogue_id": "late-delivery-09",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, çatdırılma dəstəyidir, müraciətinizi deyə bilərsiniz."},
+        {"role": "customer", "text": "Mənə səhər çatdırılacağı deyilmişdi, amma hələ heç kim zəng etməyib."},
+        {"role": "operator", "text": "Gecikməyə görə üzr istəyirik, kuryer şöbəsindən dəqiq vaxtı soruşuram."},
+        {"role": "customer", "text": "Zəhmət olmasa, bu gün gələcəksə ən azı bir saat əvvəl məlumat versinlər."}
+      ]
+    },
+    {
+      "dialogue_id": "cancel-order-10",
+      "split": "train",
+      "turns": [
+        {"role": "operator", "text": "Salam, onlayn sifariş şöbəsidir, buyurun."},
+        {"role": "customer", "text": "Səhv rəng seçmişəm, sifarişi ləğv edib yenidən vermək istəyirəm."},
+        {"role": "operator", "text": "Məhsul hələ kuryerə təhvil verilməyibsə, ləğv etmək mümkündür."},
+        {"role": "customer", "text": "Yaxşı, ödəniş karta neçə iş günü ərzində geri qaytarılacaq?"}
+      ]
+    },
+    {
+      "dialogue_id": "branch-hours-11",
+      "split": "validation",
+      "turns": [
+        {"role": "operator", "text": "Salam, məlumat mərkəzidir, buyurun."},
+        {"role": "customer", "text": "Gənclik filialı bazar günü saat neçəyə qədər açıq olur?"},
+        {"role": "operator", "text": "Filial bazar günü axşam saat doqquza qədər xidmət göstərir."},
+        {"role": "customer", "text": "Çox sağ olun, məhsulu bron etmək üçün əvvəlcədən zəng etmək lazımdır?"}
+      ]
+    },
+    {
+      "dialogue_id": "service-appointment-12",
+      "split": "validation",
+      "turns": [
+        {"role": "operator", "text": "Texniki servis xəttidir, salam, sizə necə kömək edək?"},
+        {"role": "customer", "text": "Kondisioner soyutmur, usta baxışı üçün uyğun gün seçmək istəyirəm."},
+        {"role": "operator", "text": "Sabah günortadan sonra və ya birigün səhər üçün boş vaxtımız var."},
+        {"role": "customer", "text": "Birigün səhər daha uyğundur, zəhmət olmasa müraciəti həmin vaxta qeyd edin."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AzCall Səs Studiyası</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a65; --line: #e4e2db;
+    --accent: #1f6feb; --rec: #d93025; --ok: #1a7f37; --warn: #b26a00;
+    --op: #e8f0fe; --op-ink: #1a4fb4; --cu: #fdf0e6; --cu-ink: #9a4a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413; --panel: #1e1e1c; --ink: #ecebe6; --muted: #a09f99; --line: #33322e;
+      --accent: #6ea8fe; --rec: #ff6b5e; --ok: #4ac26b; --warn: #e3a33b;
+      --op: #1c2a44; --op-ink: #9cc0ff; --cu: #3a2a1c; --cu-ink: #ffc08a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 { font-size: 22px; margin: 0; }
+  .muted { color: var(--muted); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  input[type=text] { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+                     background: var(--bg); color: var(--ink); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+  .goal { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-top: 10px; }
+  .goal > div { height: 100%; background: var(--ok); width: 0; transition: width .4s; }
+  .role { display: inline-block; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+  .role.operator { background: var(--op); color: var(--op-ink); }
+  .role.customer { background: var(--cu); color: var(--cu-ink); }
+  .context { color: var(--muted); font-size: 15px; margin: 10px 0 0; font-style: italic; }
+  #prompt { font-size: 28px; line-height: 1.4; margin: 14px 0 6px; padding: 6px; border-radius: 8px;
+            outline: none; min-height: 1.4em; }
+  #prompt:focus { background: var(--bg); box-shadow: 0 0 0 2px var(--accent); }
+  .hint { font-size: 13px; color: var(--muted); }
+  .meter { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; margin: 16px 0 8px; }
+  .meter > div { height: 100%; width: 0; background: var(--ok); transition: width .05s; }
+  button { font: inherit; font-weight: 600; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+           padding: 12px 18px; border-radius: 10px; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.rec { background: var(--rec); border-color: var(--rec); color: #fff; min-width: 190px; }
+  kbd { font-size: 12px; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 6px; opacity: .8; }
+  #status { min-height: 1.5em; margin-top: 10px; font-size: 14px; }
+  .ok { color: var(--ok); } .warn { color: var(--warn); } .err { color: var(--rec); }
+  details { margin-top: 16px; }
+  li { margin: 4px 0; }
+  @media (max-width: 560px) { #prompt { font-size: 22px; } .stats { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AzCall Səs Studiyası</h1>
+    <nav><a href="/" style="color:var(--accent);text-decoration:none;margin-left:14px">Səs yazısı</a><a href="/ab" style="color:var(--accent);text-decoration:none;margin-left:14px">Səs seçimi</a><a href="/lexicon" style="color:var(--accent);text-decoration:none;margin-left:14px">Tələffüz</a></nav>
+    <span class="muted">Azərbaycan çağrı mərkəzi STT modeli üçün data</span>
+  </header>
+
+  <section class="panel" id="setup">
+    <div class="row">
+      <label>Danışan: <input type="text" id="speaker" placeholder="məs. arif" size="14"></label>
+      <label><input type="checkbox" id="consent"> Səsimin AzCall modelinin təlimi üçün istifadəsinə razıyam</label>
+    </div>
+    <p class="hint">Hər danışan öz adı ilə yazsın. Ailə üzvləri, dostlar da qoşula bilər — müxtəlif səslər modeli xeyli gücləndirir (hər kəs öz razılığını versin).</p>
+  </section>
+
+  <section class="panel">
+    <div class="stats">
+      <div class="stat"><span class="muted">Sizin klipləriniz</span><b id="s-clips">0</b></div>
+      <div class="stat"><span class="muted">Sizin dəqiqələriniz</span><b id="s-min">0</b></div>
+      <div class="stat"><span class="muted">Hamısı (dəq.)</span><b id="s-all">0</b></div>
+    </div>
+    <div class="goal" title="Hədəf: 120 dəqiqə"><div id="goal"></div></div>
+    <p class="hint" id="goal-text">Hədəf: hər danışan üçün 120 dəqiqə</p>
+  </section>
+
+  <section class="panel">
+    <span class="role" id="role">—</span>
+    <p class="context" id="context"></p>
+    <div id="prompt" contenteditable="true" spellcheck="false">Yüklənir…</div>
+    <p class="hint">Səhv oxusanız, mətni elə burada <b>dediyiniz kimi</b> düzəldin — model eşitdiyi ilə yazılanın eyni olmasını tələb edir.</p>
+
+    <div class="meter"><div id="level"></div></div>
+    <div class="row">
+      <button class="rec" id="btn-rec">● Yazmağa başla<kbd>Space</kbd></button>
+      <button id="btn-play" disabled>▶ Dinlə<kbd>P</kbd></button>
+      <button class="primary" id="btn-save" disabled>✓ Saxla, növbəti<kbd>Enter</kbd></button>
+      <button id="btn-skip">Keç<kbd>S</kbd></button>
+      <button id="btn-undo">Sonuncunu sil</button>
+    </div>
+    <div id="status"></div>
+  </section>
+
+  <section class="panel">
+    <div class="row">
+      <button id="btn-sync">☁ Azure-a göndər</button>
+      <span class="hint" id="sync-status">Yazılar əvvəl kompüterinizdə saxlanır; bu düymə onları Azure Blob-a köçürür.</span>
+    </div>
+    <details>
+      <summary>Necə oxumalı?</summary>
+      <ul>
+        <li><b>Telefonda danışırmış kimi</b>, təbii tempdə oxuyun. Diktor kimi deyil.</li>
+        <li>Operator cümlələrini nəzakətli operator kimi, müştəri cümlələrini adi insan kimi deyin.</li>
+        <li>Rəqəmləri yazıldığı kimi deyin. Bəzən telefonu uzaq tutun, bəzən ayaq üstə, bəzən səs-küylü otaqda yazın — müxtəliflik faydalıdır.</li>
+        <li>Mikrofon: noutbukun öz mikrofonu da olar, qulaqlıq mikrofonu da. Hər ikisi ilə yazmaq daha yaxşıdır.</li>
+        <li>Klavişlər: <kbd>Space</kbd> başla/dayandır, <kbd>Enter</kbd> saxla, <kbd>P</kbd> dinlə, <kbd>S</kbd> keç.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const TARGET_RATE = 16000;
+let prompt = null, originalText = "", stream = null, ctx = null, node = null, source = null;
+let chunks = [], inputRate = 48000, recording = false, wavBlob = null, wavBase64 = null, peak = 0;
+
+try {
+  $("speaker").value = localStorage.getItem("azcall.speaker") || "";
+  $("consent").checked = localStorage.getItem("azcall.consent") === "1";
+} catch {}
+$("speaker").addEventListener("change", () => { try { localStorage.setItem("azcall.speaker", $("speaker").value); } catch {} loadNext(); });
+$("consent").addEventListener("change", () => { try { localStorage.setItem("azcall.consent", $("consent").checked ? "1" : "0"); } catch {} });
+
+const speaker = () => ($("speaker").value || "owner").trim();
+const status = (text, cls = "") => { $("status").textContent = text; $("status").className = cls; };
+
+function showStats(s) {
+  $("s-clips").textContent = s.clips;
+  $("s-min").textContent = s.minutes;
+  $("s-all").textContent = s.all_minutes;
+  $("goal").style.width = Math.min(100, s.minutes / 120 * 100) + "%";
+  $("goal-text").textContent = `Hədəf: hər danışan üçün 120 dəqiqə · danışanlar: ${s.speakers.join(", ") || "—"}`;
+}
+
+async function api(path, body) {
+  const response = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  const data = await response.json();
+  if (!response.ok || data.error) throw new Error(data.error || response.statusText);
+  return data;
+}
+
+async function loadNext() {
+  const data = await api(`/api/next?speaker=${encodeURIComponent(speaker())}`);
+  showStats(data.stats);
+  prompt = data.prompt;
+  resetTake();
+  if (!prompt) { $("prompt").textContent = "Bütün mətnlər oxunub — çox sağ olun! Yeni mətnlər əlavə edəcəyəm."; $("role").textContent = "—"; return; }
+  $("role").textContent = prompt.role === "operator" ? "Operator" : "Müştəri";
+  $("role").className = "role " + prompt.role;
+  $("context").textContent = prompt.context && prompt.context.length ? "Əvvəlki replika: “" + prompt.context.join(" ") + "”" : "";
+  $("prompt").textContent = prompt.text;
+  originalText = prompt.text;
+}
+
+function resetTake() {
+  wavBlob = null; wavBase64 = null; peak = 0;
+  $("btn-play").disabled = true; $("btn-save").disabled = true;
+  $("level").style.width = "0";
+}
+
+async function startRecording() {
+  if (!$("consent").checked) { status("Əvvəlcə razılıq qutusunu işarələyin.", "warn"); return; }
+  if (!stream) {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+  }
+  ctx = new AudioContext();
+  inputRate = ctx.sampleRate;
+  const worklet = `class Tap extends AudioWorkletProcessor { process(inputs) { const c = inputs[0][0]; if (c) this.port.postMessage(c.slice(0)); return true; } } registerProcessor("tap", Tap);`;
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([worklet], { type: "text/javascript" })));
+  source = ctx.createMediaStreamSource(stream);
+  node = new AudioWorkletNode(ctx, "tap");
+  chunks = []; peak = 0;
+  node.port.onmessage = (event) => {
+    const data = event.data; chunks.push(data);
+    let max = 0; for (let i = 0; i < data.length; i++) { const v = Math.abs(data[i]); if (v > max) max = v; }
+    peak = Math.max(peak, max);
+    $("level").style.width = Math.min(100, max * 140) + "%";
+    $("level").style.background = max > 0.98 ? "var(--rec)" : "var(--ok)";
+  };
+  source.connect(node);
+  recording = true;
+  $("btn-rec").textContent = "■ Dayandır"; $("btn-rec").appendChild(Object.assign(document.createElement("kbd"), { textContent: "Space" }));
+  status("Yazılır… oxuyun", "");
+}
+
+function stopRecording() {
+  recording = false;
+  source.disconnect(); node.disconnect(); ctx.close();
+  $("btn-rec").textContent = "● Yenidən yaz"; $("btn-rec").appendChild(Object.assign(document.createElement("kbd"), { textContent: "Space" }));
+  const total = chunks.reduce((n, c) => n + c.length, 0);
+  const merged = new Float32Array(total); let offset = 0;
+  for (const c of chunks) { merged.set(c, offset); offset += c.length; }
+  const pcm = downsample(merged, inputRate, TARGET_RATE);
+  const seconds = pcm.length / TARGET_RATE;
+  wavBlob = encodeWav(pcm, TARGET_RATE);
+  const reader = new FileReader();
+  reader.onload = () => { wavBase64 = reader.result.split(",")[1]; };
+  reader.readAsDataURL(wavBlob);
+  $("btn-play").disabled = false;
+  if (seconds < 0.6) { status("Çox qısadır — yenidən yazın.", "warn"); return; }
+  if (peak < 0.02) { status("Səs çox zəifdir və ya mikrofon işləmir — yenidən yoxlayın.", "warn"); return; }
+  if (peak > 0.99) status(`${seconds.toFixed(1)} san. · Səs bir az həddən artıq yüksəkdir (kəsilmə). İstəsəniz yenidən yazın.`, "warn");
+  else status(`${seconds.toFixed(1)} san. yazıldı. Dinləyin və ya Enter ilə saxlayın.`, "ok");
+  $("btn-save").disabled = false;
+}
+
+function downsample(input, from, to) {
+  if (from === to) return input;
+  const ratio = from / to, length = Math.floor(input.length / ratio), out = new Float32Array(length);
+  for (let i = 0; i < length; i++) {
+    const start = Math.floor(i * ratio), end = Math.min(input.length, Math.floor((i + 1) * ratio));
+    let sum = 0; for (let j = start; j < end; j++) sum += input[j];
+    out[i] = sum / Math.max(1, end - start);
+  }
+  return out;
+}
+
+function encodeWav(samples, rate) {
+  const buffer = new ArrayBuffer(44 + samples.length * 2), view = new DataView(buffer);
+  const text = (o, s) => { for (let i = 0; i < s.length; i++) view.setUint8(o + i, s.charCodeAt(i)); };
+  text(0, "RIFF"); view.setUint32(4, 36 + samples.length * 2, true); text(8, "WAVE"); text(12, "fmt ");
+  view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+  view.setUint32(24, rate, true); view.setUint32(28, rate * 2, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+  text(36, "data"); view.setUint32(40, samples.length * 2, true);
+  for (let i = 0; i < samples.length; i++) { const v = Math.max(-1, Math.min(1, samples[i])); view.setInt16(44 + i * 2, v < 0 ? v * 0x8000 : v * 0x7fff, true); }
+  return new Blob([view], { type: "audio/wav" });
+}
+
+async function save() {
+  if (!wavBase64 || !prompt) return;
+  const text = $("prompt").textContent.trim();
+  try {
+    const s = await api("/api/save", { speaker: speaker(), consent: $("consent").checked, prompt_id: prompt.id, role: prompt.role,
+      kind: prompt.kind, text, edited: text !== originalText, wav_base64: wavBase64 });
+    showStats(s); status("Saxlanıldı ✓", "ok"); await loadNext();
+  } catch (error) { status("Xəta: " + error.message, "err"); }
+}
+
+$("btn-rec").onclick = () => (recording ? stopRecording() : startRecording().catch((e) => status("Mikrofon açılmadı: " + e.message, "err")));
+$("btn-play").onclick = () => wavBlob && new Audio(URL.createObjectURL(wavBlob)).play();
+$("btn-save").onclick = save;
+$("btn-skip").onclick = async () => { if (!prompt) return; showStats(await api("/api/skip", { speaker: speaker(), prompt_id: prompt.id })); await loadNext(); };
+$("btn-undo").onclick = async () => { showStats(await api("/api/undo", { speaker: speaker() })); status("Son yazı silindi.", ""); };
+$("btn-sync").onclick = async () => {
+  $("sync-status").textContent = "Göndərilir…";
+  try { const r = await api("/api/sync", {}); $("sync-status").textContent = "Azure-a göndərildi · " + r.at; }
+  catch (e) { $("sync-status").textContent = "Xəta: " + e.message; }
+};
+document.addEventListener("keydown", (event) => {
+  if (event.target.isContentEditable || event.target.tagName === "INPUT") return;
+  if (event.code === "Space") { event.preventDefault(); $("btn-rec").click(); }
+  else if (event.key === "Enter" && !$("btn-save").disabled) { event.preventDefault(); save(); }
+  else if (event.key.toLowerCase() === "p") $("btn-play").click();
+  else if (event.key.toLowerCase() === "s") $("btn-skip").click();
+});
+loadNext().catch((e) => status("Server cavab vermir: " + e.message, "err"));
+</script>
+</body>
+</html>

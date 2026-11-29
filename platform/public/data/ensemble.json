@@ -1,0 +1,137 @@
+{
+  "schema_version": 2,
+  "privacy": "Aggregate and pseudonymous production metrics only; no audio, transcript text, source hashes, or caller identifiers.",
+  "summary": {
+    "call_count": 9,
+    "completed_without_provider_failure_count": 9,
+    "provider_failure_count": 0,
+    "word_count": 2873,
+    "primary_model_counts": {
+      "gemini-3.7-flash": 9
+    },
+    "excluded_output_count": 0,
+    "applied_change_count": 0,
+    "blocked_change_count": 0,
+    "disagreement_region_count": 0,
+    "review_region_count": 0,
+    "role_review_segment_count": 23,
+    "resolved_disagreement_ratio": 0.0,
+    "known_role_ratio": 0.9822,
+    "unknown_role_word_count": 51,
+    "system_word_count": 18,
+    "median_alignment_ratio": 0.7749,
+    "automatic_accept_count": 0,
+    "human_gold_call_count": 0,
+    "accuracy_status": "awaiting_adjudicated_human_gold"
+  },
+  "calls": [
+    {
+      "id": "call_01",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 286,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.986,
+      "sequence_match_ratio": 0.823,
+      "status": "review_required"
+    },
+    {
+      "id": "call_02",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 304,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9441,
+      "sequence_match_ratio": 0.8013,
+      "status": "review_required"
+    },
+    {
+      "id": "call_03",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 110,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9727,
+      "sequence_match_ratio": 0.771,
+      "status": "review_required"
+    },
+    {
+      "id": "call_04",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 503,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9622,
+      "sequence_match_ratio": 0.7457,
+      "status": "review_required"
+    },
+    {
+      "id": "call_05",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 579,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9983,
+      "sequence_match_ratio": 0.7749,
+      "status": "review_required"
+    },
+    {
+      "id": "call_06",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 388,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9897,
+      "sequence_match_ratio": 0.8475,
+      "status": "review_required"
+    },
+    {
+      "id": "call_07",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 327,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 1.0,
+      "sequence_match_ratio": 0.7296,
+      "status": "review_required"
+    },
+    {
+      "id": "call_08",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 190,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 0.9842,
+      "sequence_match_ratio": 0.7387,
+      "status": "review_required"
+    },
+    {
+      "id": "call_09",
+      "primary_model": "gemini-3.7-flash",
+      "selected_model_count": 1,
+      "excluded_models": [],
+      "word_count": 186,
+      "applied_change_count": 0,
+      "review_region_count": 0,
+      "known_role_ratio": 1.0,
+      "sequence_match_ratio": 0.8,
+      "status": "review_required"
+    }
+  ]
+}

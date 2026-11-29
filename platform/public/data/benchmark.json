@@ -1,0 +1,3660 @@
+{
+  "schema_version": 4,
+  "privacy": "Anonymized metrics only; no transcript text or caller identifiers.",
+  "summary": {
+    "call_count": 9,
+    "duration_sec": 1517.056,
+    "mono_8khz_count": 9,
+    "primary_retry_required": 0,
+    "auto_recovered_with_retry": 0,
+    "hallucination_regressions_cleared": 3,
+    "current_pipeline_calls": 9,
+    "selected_accepted": 0,
+    "selected_review_required": 9,
+    "selected_retry_unresolved": 0,
+    "total_overlap_sec": 63.86,
+    "review_region_count": 53,
+    "review_region_duration_sec": 211.02
+  },
+  "calls": [
+    {
+      "duration_sec": 172.032,
+      "speech_duration_sec": 116.877,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 36.56,
+      "overlap_sec": 6.515,
+      "overlap_pct": 3.79,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 250,
+          "words_per_speech_second": 2.139,
+          "lexical_entropy_ratio": 0.9261,
+          "mean_word_probability": 0.806,
+          "low_confidence_word_count": 40,
+          "low_confidence_word_ratio": 0.16,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.0,
+              "end": 5.51,
+              "duration_sec": 5.51,
+              "low_confidence_words": 5,
+              "total_words": 12,
+              "mean_probability": 0.7004,
+              "overlap_words": 0,
+              "priority_score": 0.8787
+            },
+            {
+              "start": 27.04,
+              "end": 30.85,
+              "duration_sec": 3.81,
+              "low_confidence_words": 2,
+              "total_words": 6,
+              "mean_probability": 0.7091,
+              "overlap_words": 0,
+              "priority_score": 0.9308
+            },
+            {
+              "start": 40.45,
+              "end": 44.47,
+              "duration_sec": 4.02,
+              "low_confidence_words": 5,
+              "total_words": 12,
+              "mean_probability": 0.6452,
+              "overlap_words": 1,
+              "priority_score": 1.2534
+            },
+            {
+              "start": 90.24,
+              "end": 91.84,
+              "duration_sec": 1.6,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.5664,
+              "overlap_words": 1,
+              "priority_score": 0.4728
+            },
+            {
+              "start": 136.12,
+              "end": 146.18,
+              "duration_sec": 10.06,
+              "low_confidence_words": 5,
+              "total_words": 17,
+              "mean_probability": 0.7698,
+              "overlap_words": 1,
+              "priority_score": 1.2586
+            },
+            {
+              "start": 148.85,
+              "end": 156.09,
+              "duration_sec": 7.24,
+              "low_confidence_words": 5,
+              "total_words": 12,
+              "mean_probability": 0.6688,
+              "overlap_words": 2,
+              "priority_score": 1.6406
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.02,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 85.99,
+            "level_separation_db": 36.56
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 6.515,
+            "overlap_speech_ratio": 0.0557
+          },
+          "speaker_attribution": {
+            "total_words": 250,
+            "assigned_words": 231,
+            "ambiguous_overlap_words": 19,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.924
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 250,
+            "words_per_speech_second": 2.139,
+            "lexical_entropy_ratio": 0.9261,
+            "mean_word_probability": 0.806,
+            "low_confidence_word_count": 40,
+            "low_confidence_word_ratio": 0.16,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 0.0,
+                "end": 5.51,
+                "duration_sec": 5.51,
+                "low_confidence_words": 5,
+                "total_words": 12,
+                "mean_probability": 0.7004,
+                "overlap_words": 0,
+                "priority_score": 0.8787
+              },
+              {
+                "start": 27.04,
+                "end": 30.85,
+                "duration_sec": 3.81,
+                "low_confidence_words": 2,
+                "total_words": 6,
+                "mean_probability": 0.7091,
+                "overlap_words": 0,
+                "priority_score": 0.9308
+              },
+              {
+                "start": 40.45,
+                "end": 44.47,
+                "duration_sec": 4.02,
+                "low_confidence_words": 5,
+                "total_words": 12,
+                "mean_probability": 0.6452,
+                "overlap_words": 1,
+                "priority_score": 1.2534
+              },
+              {
+                "start": 90.24,
+                "end": 91.84,
+                "duration_sec": 1.6,
+                "low_confidence_words": 2,
+                "total_words": 5,
+                "mean_probability": 0.5664,
+                "overlap_words": 1,
+                "priority_score": 0.4728
+              },
+              {
+                "start": 136.12,
+                "end": 146.18,
+                "duration_sec": 10.06,
+                "low_confidence_words": 5,
+                "total_words": 17,
+                "mean_probability": 0.7698,
+                "overlap_words": 1,
+                "priority_score": 1.2586
+              },
+              {
+                "start": 148.85,
+                "end": 156.09,
+                "duration_sec": 7.24,
+                "low_confidence_words": 5,
+                "total_words": 12,
+                "mean_probability": 0.6688,
+                "overlap_words": 2,
+                "priority_score": 1.6406
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.02,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 85.99,
+              "level_separation_db": 36.56
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 6.515,
+              "overlap_speech_ratio": 0.0557
+            },
+            "speaker_attribution": {
+              "total_words": 250,
+              "assigned_words": 231,
+              "ambiguous_overlap_words": 19,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.924
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 17.6,
+            "1": 0.036
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 0.0,
+          "end": 5.51,
+          "duration_sec": 5.51,
+          "low_confidence_words": 5,
+          "total_words": 12,
+          "mean_probability": 0.7004,
+          "overlap_words": 0,
+          "priority_score": 0.8787
+        },
+        {
+          "start": 27.04,
+          "end": 30.85,
+          "duration_sec": 3.81,
+          "low_confidence_words": 2,
+          "total_words": 6,
+          "mean_probability": 0.7091,
+          "overlap_words": 0,
+          "priority_score": 0.9308
+        },
+        {
+          "start": 40.45,
+          "end": 44.47,
+          "duration_sec": 4.02,
+          "low_confidence_words": 5,
+          "total_words": 12,
+          "mean_probability": 0.6452,
+          "overlap_words": 1,
+          "priority_score": 1.2534
+        },
+        {
+          "start": 90.24,
+          "end": 91.84,
+          "duration_sec": 1.6,
+          "low_confidence_words": 2,
+          "total_words": 5,
+          "mean_probability": 0.5664,
+          "overlap_words": 1,
+          "priority_score": 0.4728
+        },
+        {
+          "start": 136.12,
+          "end": 146.18,
+          "duration_sec": 10.06,
+          "low_confidence_words": 5,
+          "total_words": 17,
+          "mean_probability": 0.7698,
+          "overlap_words": 1,
+          "priority_score": 1.2586
+        },
+        {
+          "start": 148.85,
+          "end": 156.09,
+          "duration_sec": 7.24,
+          "low_confidence_words": 5,
+          "total_words": 12,
+          "mean_probability": 0.6688,
+          "overlap_words": 2,
+          "priority_score": 1.6406
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 3.838,
+      "id": "call_01",
+      "baseline_quality": {
+        "decision": "retry_required",
+        "score": 0.32,
+        "critical": [
+          "REPETITION_HALLUCINATION",
+          "LOW_LEXICAL_ENTROPY"
+        ],
+        "warnings": [],
+        "metrics": {
+          "word_count": 329,
+          "words_per_speech_second": 2.8149,
+          "lexical_entropy_ratio": 0.3668,
+          "mean_word_probability": 0.8758,
+          "low_confidence_word_count": 23,
+          "low_confidence_word_ratio": 0.0699,
+          "repetition": {
+            "max_count": 85,
+            "duplicate_ratio": 0.7761,
+            "top": [
+              {
+                "count": 85
+              },
+              {
+                "count": 81
+              },
+              {
+                "count": 80
+              },
+              {
+                "count": 4
+              },
+              {
+                "count": 3
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 17.53,
+              "end": 26.46,
+              "duration_sec": 8.93,
+              "low_confidence_words": 6,
+              "total_words": 14,
+              "mean_probability": 0.6316,
+              "overlap_words": 0,
+              "priority_score": 1.8417
+            },
+            {
+              "start": 37.15,
+              "end": 42.79,
+              "duration_sec": 5.64,
+              "low_confidence_words": 4,
+              "total_words": 11,
+              "mean_probability": 0.5193,
+              "overlap_words": 0,
+              "priority_score": 1.9311
+            },
+            {
+              "start": 82.38,
+              "end": 84.72,
+              "duration_sec": 2.34,
+              "low_confidence_words": 2,
+              "total_words": 4,
+              "mean_probability": 0.3787,
+              "overlap_words": 0,
+              "priority_score": 0.9889
+            },
+            {
+              "start": 106.37,
+              "end": 108.89,
+              "duration_sec": 2.52,
+              "low_confidence_words": 3,
+              "total_words": 6,
+              "mean_probability": 0.5125,
+              "overlap_words": 0,
+              "priority_score": 1.6063
+            },
+            {
+              "start": 140.68,
+              "end": 147.53,
+              "duration_sec": 6.85,
+              "low_confidence_words": 3,
+              "total_words": 3,
+              "mean_probability": 0.0639,
+              "overlap_words": 0,
+              "priority_score": 1.6982
+            },
+            {
+              "start": 170.39,
+              "end": 172.032,
+              "duration_sec": 1.642,
+              "low_confidence_words": 4,
+              "total_words": 61,
+              "mean_probability": 0.837,
+              "overlap_words": 0,
+              "priority_score": 2.1243
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 171.008,
+      "speech_duration_sec": 135.51,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 42.25,
+      "overlap_sec": 8.117,
+      "overlap_pct": 4.75,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "UNASSIGNED_SPEAKER_WORDS",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 286,
+          "words_per_speech_second": 2.1105,
+          "lexical_entropy_ratio": 0.9149,
+          "mean_word_probability": 0.8152,
+          "low_confidence_word_count": 33,
+          "low_confidence_word_ratio": 0.1174,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.0,
+              "end": 1.21,
+              "duration_sec": 1.21,
+              "low_confidence_words": 1,
+              "total_words": 1,
+              "mean_probability": 0.0005,
+              "overlap_words": 0,
+              "priority_score": 0.6295
+            },
+            {
+              "start": 49.09,
+              "end": 51.51,
+              "duration_sec": 2.42,
+              "low_confidence_words": 4,
+              "total_words": 10,
+              "mean_probability": 0.6392,
+              "overlap_words": 0,
+              "priority_score": 0.9491
+            },
+            {
+              "start": 72.07,
+              "end": 76.33,
+              "duration_sec": 4.26,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.7038,
+              "overlap_words": 3,
+              "priority_score": 0.3741
+            },
+            {
+              "start": 97.16,
+              "end": 105.72,
+              "duration_sec": 8.56,
+              "low_confidence_words": 9,
+              "total_words": 25,
+              "mean_probability": 0.7178,
+              "overlap_words": 3,
+              "priority_score": 2.3418
+            },
+            {
+              "start": 113.01,
+              "end": 115.77,
+              "duration_sec": 2.76,
+              "low_confidence_words": 2,
+              "total_words": 4,
+              "mean_probability": 0.5604,
+              "overlap_words": 0,
+              "priority_score": 0.3622
+            },
+            {
+              "start": 127.12,
+              "end": 130.38,
+              "duration_sec": 3.26,
+              "low_confidence_words": 2,
+              "total_words": 9,
+              "mean_probability": 0.7664,
+              "overlap_words": 5,
+              "priority_score": 0.4138
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.01,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 87.93,
+            "level_separation_db": 42.25
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 8.117,
+            "overlap_speech_ratio": 0.0599
+          },
+          "speaker_attribution": {
+            "total_words": 281,
+            "assigned_words": 254,
+            "ambiguous_overlap_words": 26,
+            "unassigned_words": 1,
+            "reliable_attribution_ratio": 0.9039
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "UNASSIGNED_SPEAKER_WORDS",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 286,
+            "words_per_speech_second": 2.1105,
+            "lexical_entropy_ratio": 0.9149,
+            "mean_word_probability": 0.8152,
+            "low_confidence_word_count": 33,
+            "low_confidence_word_ratio": 0.1174,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 0.0,
+                "end": 1.21,
+                "duration_sec": 1.21,
+                "low_confidence_words": 1,
+                "total_words": 1,
+                "mean_probability": 0.0005,
+                "overlap_words": 0,
+                "priority_score": 0.6295
+              },
+              {
+                "start": 49.09,
+                "end": 51.51,
+                "duration_sec": 2.42,
+                "low_confidence_words": 4,
+                "total_words": 10,
+                "mean_probability": 0.6392,
+                "overlap_words": 0,
+                "priority_score": 0.9491
+              },
+              {
+                "start": 72.07,
+                "end": 76.33,
+                "duration_sec": 4.26,
+                "low_confidence_words": 2,
+                "total_words": 8,
+                "mean_probability": 0.7038,
+                "overlap_words": 3,
+                "priority_score": 0.3741
+              },
+              {
+                "start": 97.16,
+                "end": 105.72,
+                "duration_sec": 8.56,
+                "low_confidence_words": 9,
+                "total_words": 25,
+                "mean_probability": 0.7178,
+                "overlap_words": 3,
+                "priority_score": 2.3418
+              },
+              {
+                "start": 113.01,
+                "end": 115.77,
+                "duration_sec": 2.76,
+                "low_confidence_words": 2,
+                "total_words": 4,
+                "mean_probability": 0.5604,
+                "overlap_words": 0,
+                "priority_score": 0.3622
+              },
+              {
+                "start": 127.12,
+                "end": 130.38,
+                "duration_sec": 3.26,
+                "low_confidence_words": 2,
+                "total_words": 9,
+                "mean_probability": 0.7664,
+                "overlap_words": 5,
+                "priority_score": 0.4138
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.01,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 87.93,
+              "level_separation_db": 42.25
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 8.117,
+              "overlap_speech_ratio": 0.0599
+            },
+            "speaker_attribution": {
+              "total_words": 281,
+              "assigned_words": 254,
+              "ambiguous_overlap_words": 26,
+              "unassigned_words": 1,
+              "reliable_attribution_ratio": 0.9039
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 5.6,
+            "1": 5.513
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 0.0,
+          "end": 1.21,
+          "duration_sec": 1.21,
+          "low_confidence_words": 1,
+          "total_words": 1,
+          "mean_probability": 0.0005,
+          "overlap_words": 0,
+          "priority_score": 0.6295
+        },
+        {
+          "start": 49.09,
+          "end": 51.51,
+          "duration_sec": 2.42,
+          "low_confidence_words": 4,
+          "total_words": 10,
+          "mean_probability": 0.6392,
+          "overlap_words": 0,
+          "priority_score": 0.9491
+        },
+        {
+          "start": 72.07,
+          "end": 76.33,
+          "duration_sec": 4.26,
+          "low_confidence_words": 2,
+          "total_words": 8,
+          "mean_probability": 0.7038,
+          "overlap_words": 3,
+          "priority_score": 0.3741
+        },
+        {
+          "start": 97.16,
+          "end": 105.72,
+          "duration_sec": 8.56,
+          "low_confidence_words": 9,
+          "total_words": 25,
+          "mean_probability": 0.7178,
+          "overlap_words": 3,
+          "priority_score": 2.3418
+        },
+        {
+          "start": 113.01,
+          "end": 115.77,
+          "duration_sec": 2.76,
+          "low_confidence_words": 2,
+          "total_words": 4,
+          "mean_probability": 0.5604,
+          "overlap_words": 0,
+          "priority_score": 0.3622
+        },
+        {
+          "start": 127.12,
+          "end": 130.38,
+          "duration_sec": 3.26,
+          "low_confidence_words": 2,
+          "total_words": 9,
+          "mean_probability": 0.7664,
+          "overlap_words": 5,
+          "priority_score": 0.4138
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 4.051,
+      "id": "call_02",
+      "baseline_quality": {
+        "decision": "accepted",
+        "score": 0.9,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "metrics": {
+          "word_count": 274,
+          "words_per_speech_second": 2.022,
+          "lexical_entropy_ratio": 0.8785,
+          "mean_word_probability": 0.8501,
+          "low_confidence_word_count": 24,
+          "low_confidence_word_ratio": 0.0892,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0148,
+            "top": [
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 19.92,
+              "end": 22.44,
+              "duration_sec": 2.52,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.7425,
+              "overlap_words": 0,
+              "priority_score": 0.3055
+            },
+            {
+              "start": 34.41,
+              "end": 37.77,
+              "duration_sec": 3.36,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.6267,
+              "overlap_words": 0,
+              "priority_score": 0.4533
+            },
+            {
+              "start": 60.61,
+              "end": 66.13,
+              "duration_sec": 5.52,
+              "low_confidence_words": 3,
+              "total_words": 10,
+              "mean_probability": 0.7533,
+              "overlap_words": 0,
+              "priority_score": 0.6638
+            },
+            {
+              "start": 100.78,
+              "end": 102.44,
+              "duration_sec": 1.66,
+              "low_confidence_words": 1,
+              "total_words": 5,
+              "mean_probability": 0.8342,
+              "overlap_words": 0,
+              "priority_score": 0.4037
+            },
+            {
+              "start": 132.66,
+              "end": 135.44,
+              "duration_sec": 2.78,
+              "low_confidence_words": 3,
+              "total_words": 7,
+              "mean_probability": 0.6488,
+              "overlap_words": 0,
+              "priority_score": 0.6329
+            },
+            {
+              "start": 161.78,
+              "end": 163.18,
+              "duration_sec": 1.4,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.5403,
+              "overlap_words": 0,
+              "priority_score": 0.5831
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 118.272,
+      "speech_duration_sec": 46.829,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 34.93,
+      "overlap_sec": 1.098,
+      "overlap_pct": 0.93,
+      "selected_pass": "model_fallback",
+      "selected_model": "large-v3",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 90,
+          "words_per_speech_second": 1.9219,
+          "lexical_entropy_ratio": 0.9469,
+          "mean_word_probability": 0.7887,
+          "low_confidence_word_count": 10,
+          "low_confidence_word_ratio": 0.1124,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 6.53,
+              "end": 9.79,
+              "duration_sec": 3.26,
+              "low_confidence_words": 3,
+              "total_words": 8,
+              "mean_probability": 0.5287,
+              "overlap_words": 0,
+              "priority_score": 1.4801
+            },
+            {
+              "start": 10.79,
+              "end": 15.21,
+              "duration_sec": 4.42,
+              "low_confidence_words": 3,
+              "total_words": 13,
+              "mean_probability": 0.7086,
+              "overlap_words": 0,
+              "priority_score": 0.9204
+            },
+            {
+              "start": 21.03,
+              "end": 22.87,
+              "duration_sec": 1.84,
+              "low_confidence_words": 1,
+              "total_words": 2,
+              "mean_probability": 0.7355,
+              "overlap_words": 0,
+              "priority_score": 0.1327
+            },
+            {
+              "start": 103.84,
+              "end": 105.16,
+              "duration_sec": 1.32,
+              "low_confidence_words": 1,
+              "total_words": 7,
+              "mean_probability": 0.7319,
+              "overlap_words": 5,
+              "priority_score": 0.466
+            },
+            {
+              "start": 113.24,
+              "end": 116.38,
+              "duration_sec": 3.14,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.8497,
+              "overlap_words": 0,
+              "priority_score": 0.2768
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.1,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 51.14,
+            "level_separation_db": 34.93
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 1.098,
+            "overlap_speech_ratio": 0.0234
+          },
+          "speaker_attribution": {
+            "total_words": 89,
+            "assigned_words": 79,
+            "ambiguous_overlap_words": 10,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.8876
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.56,
+          "critical": [
+            "LOW_WORD_CONFIDENCE"
+          ],
+          "warnings": [
+            "WEAK_MEAN_ACOUSTIC_SUPPORT"
+          ],
+          "metrics": {
+            "word_count": 92,
+            "words_per_speech_second": 1.9646,
+            "lexical_entropy_ratio": 0.9608,
+            "mean_word_probability": 0.754,
+            "low_confidence_word_count": 19,
+            "low_confidence_word_ratio": 0.2065,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 0.67,
+                "end": 2.69,
+                "duration_sec": 2.02,
+                "low_confidence_words": 1,
+                "total_words": 3,
+                "mean_probability": 0.5528,
+                "overlap_words": 0,
+                "priority_score": 0.411
+              },
+              {
+                "start": 5.01,
+                "end": 8.35,
+                "duration_sec": 3.34,
+                "low_confidence_words": 3,
+                "total_words": 11,
+                "mean_probability": 0.6709,
+                "overlap_words": 0,
+                "priority_score": 0.6539
+              },
+              {
+                "start": 10.83,
+                "end": 13.65,
+                "duration_sec": 2.82,
+                "low_confidence_words": 3,
+                "total_words": 9,
+                "mean_probability": 0.6762,
+                "overlap_words": 0,
+                "priority_score": 0.7701
+              },
+              {
+                "start": 28.13,
+                "end": 29.93,
+                "duration_sec": 1.8,
+                "low_confidence_words": 1,
+                "total_words": 3,
+                "mean_probability": 0.7401,
+                "overlap_words": 0,
+                "priority_score": 0.2111
+              },
+              {
+                "start": 103.84,
+                "end": 111.18,
+                "duration_sec": 7.34,
+                "low_confidence_words": 8,
+                "total_words": 27,
+                "mean_probability": 0.7414,
+                "overlap_words": 0,
+                "priority_score": 2.1287
+              },
+              {
+                "start": 113.4,
+                "end": 116.66,
+                "duration_sec": 3.26,
+                "low_confidence_words": 3,
+                "total_words": 10,
+                "mean_probability": 0.6905,
+                "overlap_words": 0,
+                "priority_score": 1.3019
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.1,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 51.14,
+              "level_separation_db": 34.93
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 1.098,
+              "overlap_speech_ratio": 0.0234
+            }
+          },
+          "role_confidence": null
+        },
+        {
+          "name": "model_fallback",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 90,
+            "words_per_speech_second": 1.9219,
+            "lexical_entropy_ratio": 0.9469,
+            "mean_word_probability": 0.7887,
+            "low_confidence_word_count": 10,
+            "low_confidence_word_ratio": 0.1124,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 6.53,
+                "end": 9.79,
+                "duration_sec": 3.26,
+                "low_confidence_words": 3,
+                "total_words": 8,
+                "mean_probability": 0.5287,
+                "overlap_words": 0,
+                "priority_score": 1.4801
+              },
+              {
+                "start": 10.79,
+                "end": 15.21,
+                "duration_sec": 4.42,
+                "low_confidence_words": 3,
+                "total_words": 13,
+                "mean_probability": 0.7086,
+                "overlap_words": 0,
+                "priority_score": 0.9204
+              },
+              {
+                "start": 21.03,
+                "end": 22.87,
+                "duration_sec": 1.84,
+                "low_confidence_words": 1,
+                "total_words": 2,
+                "mean_probability": 0.7355,
+                "overlap_words": 0,
+                "priority_score": 0.1327
+              },
+              {
+                "start": 103.84,
+                "end": 105.16,
+                "duration_sec": 1.32,
+                "low_confidence_words": 1,
+                "total_words": 7,
+                "mean_probability": 0.7319,
+                "overlap_words": 5,
+                "priority_score": 0.466
+              },
+              {
+                "start": 113.24,
+                "end": 116.38,
+                "duration_sec": 3.14,
+                "low_confidence_words": 2,
+                "total_words": 8,
+                "mean_probability": 0.8497,
+                "overlap_words": 0,
+                "priority_score": 0.2768
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.1,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 51.14,
+              "level_separation_db": 34.93
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 1.098,
+              "overlap_speech_ratio": 0.0234
+            },
+            "speaker_attribution": {
+              "total_words": 89,
+              "assigned_words": 79,
+              "ambiguous_overlap_words": 10,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.8876
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 0.953,
+            "1": 5.614
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 6.53,
+          "end": 9.79,
+          "duration_sec": 3.26,
+          "low_confidence_words": 3,
+          "total_words": 8,
+          "mean_probability": 0.5287,
+          "overlap_words": 0,
+          "priority_score": 1.4801
+        },
+        {
+          "start": 10.79,
+          "end": 15.21,
+          "duration_sec": 4.42,
+          "low_confidence_words": 3,
+          "total_words": 13,
+          "mean_probability": 0.7086,
+          "overlap_words": 0,
+          "priority_score": 0.9204
+        },
+        {
+          "start": 21.03,
+          "end": 22.87,
+          "duration_sec": 1.84,
+          "low_confidence_words": 1,
+          "total_words": 2,
+          "mean_probability": 0.7355,
+          "overlap_words": 0,
+          "priority_score": 0.1327
+        },
+        {
+          "start": 103.84,
+          "end": 105.16,
+          "duration_sec": 1.32,
+          "low_confidence_words": 1,
+          "total_words": 7,
+          "mean_probability": 0.7319,
+          "overlap_words": 5,
+          "priority_score": 0.466
+        },
+        {
+          "start": 113.24,
+          "end": 116.38,
+          "duration_sec": 3.14,
+          "low_confidence_words": 2,
+          "total_words": 8,
+          "mean_probability": 0.8497,
+          "overlap_words": 0,
+          "priority_score": 0.2768
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 7.547,
+      "id": "call_03",
+      "baseline_quality": {
+        "decision": "review_required",
+        "score": 0.66,
+        "critical": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "warnings": [],
+        "metrics": {
+          "word_count": 106,
+          "words_per_speech_second": 2.2636,
+          "lexical_entropy_ratio": 0.9348,
+          "mean_word_probability": 0.7727,
+          "low_confidence_word_count": 19,
+          "low_confidence_word_ratio": 0.1845,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0097,
+            "top": [
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.0,
+              "end": 2.73,
+              "duration_sec": 2.73,
+              "low_confidence_words": 2,
+              "total_words": 7,
+              "mean_probability": 0.652,
+              "overlap_words": 0,
+              "priority_score": 0.4018
+            },
+            {
+              "start": 4.99,
+              "end": 15.29,
+              "duration_sec": 10.3,
+              "low_confidence_words": 10,
+              "total_words": 28,
+              "mean_probability": 0.6364,
+              "overlap_words": 0,
+              "priority_score": 2.7711
+            },
+            {
+              "start": 24.93,
+              "end": 27.65,
+              "duration_sec": 2.72,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.5998,
+              "overlap_words": 0,
+              "priority_score": 0.3305
+            },
+            {
+              "start": 29.03,
+              "end": 30.59,
+              "duration_sec": 1.56,
+              "low_confidence_words": 1,
+              "total_words": 2,
+              "mean_probability": 0.5665,
+              "overlap_words": 0,
+              "priority_score": 0.3129
+            },
+            {
+              "start": 103.84,
+              "end": 107.78,
+              "duration_sec": 3.94,
+              "low_confidence_words": 3,
+              "total_words": 17,
+              "mean_probability": 0.8094,
+              "overlap_words": 0,
+              "priority_score": 0.3044
+            },
+            {
+              "start": 109.66,
+              "end": 112.94,
+              "duration_sec": 3.28,
+              "low_confidence_words": 2,
+              "total_words": 10,
+              "mean_probability": 0.8089,
+              "overlap_words": 0,
+              "priority_score": 0.5112
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 196.096,
+      "speech_duration_sec": 167.654,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 38.29,
+      "overlap_sec": 18.357,
+      "overlap_pct": 9.36,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "HIGH_SPEAKER_OVERLAP",
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 413,
+          "words_per_speech_second": 2.4634,
+          "lexical_entropy_ratio": 0.8953,
+          "mean_word_probability": 0.8341,
+          "low_confidence_word_count": 45,
+          "low_confidence_word_ratio": 0.1092,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0024,
+            "top": [
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 18.8,
+              "end": 22.24,
+              "duration_sec": 3.44,
+              "low_confidence_words": 3,
+              "total_words": 9,
+              "mean_probability": 0.6498,
+              "overlap_words": 2,
+              "priority_score": 0.9581
+            },
+            {
+              "start": 44.8,
+              "end": 47.88,
+              "duration_sec": 3.08,
+              "low_confidence_words": 4,
+              "total_words": 12,
+              "mean_probability": 0.6935,
+              "overlap_words": 0,
+              "priority_score": 1.0027
+            },
+            {
+              "start": 59.7,
+              "end": 63.02,
+              "duration_sec": 3.32,
+              "low_confidence_words": 3,
+              "total_words": 11,
+              "mean_probability": 0.7048,
+              "overlap_words": 5,
+              "priority_score": 1.2992
+            },
+            {
+              "start": 71.74,
+              "end": 78.79,
+              "duration_sec": 7.05,
+              "low_confidence_words": 5,
+              "total_words": 19,
+              "mean_probability": 0.7212,
+              "overlap_words": 6,
+              "priority_score": 1.5435
+            },
+            {
+              "start": 157.34,
+              "end": 162.26,
+              "duration_sec": 4.92,
+              "low_confidence_words": 5,
+              "total_words": 17,
+              "mean_probability": 0.7249,
+              "overlap_words": 3,
+              "priority_score": 1.4502
+            },
+            {
+              "start": 182.09,
+              "end": 184.83,
+              "duration_sec": 2.74,
+              "low_confidence_words": 3,
+              "total_words": 10,
+              "mean_probability": 0.693,
+              "overlap_words": 4,
+              "priority_score": 0.9065
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.0,
+            "clipped_sample_pct": 0.0011,
+            "vad_speech_pct": 91.24,
+            "level_separation_db": 38.29
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 18.357,
+            "overlap_speech_ratio": 0.1095
+          },
+          "speaker_attribution": {
+            "total_words": 412,
+            "assigned_words": 352,
+            "ambiguous_overlap_words": 60,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.8544
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "HIGH_SPEAKER_OVERLAP",
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 413,
+            "words_per_speech_second": 2.4634,
+            "lexical_entropy_ratio": 0.8953,
+            "mean_word_probability": 0.8341,
+            "low_confidence_word_count": 45,
+            "low_confidence_word_ratio": 0.1092,
+            "repetition": {
+              "max_count": 2,
+              "duplicate_ratio": 0.0024,
+              "top": [
+                {
+                  "count": 2
+                }
+              ]
+            },
+            "uncertainty_regions": [
+              {
+                "start": 18.8,
+                "end": 22.24,
+                "duration_sec": 3.44,
+                "low_confidence_words": 3,
+                "total_words": 9,
+                "mean_probability": 0.6498,
+                "overlap_words": 2,
+                "priority_score": 0.9581
+              },
+              {
+                "start": 44.8,
+                "end": 47.88,
+                "duration_sec": 3.08,
+                "low_confidence_words": 4,
+                "total_words": 12,
+                "mean_probability": 0.6935,
+                "overlap_words": 0,
+                "priority_score": 1.0027
+              },
+              {
+                "start": 59.7,
+                "end": 63.02,
+                "duration_sec": 3.32,
+                "low_confidence_words": 3,
+                "total_words": 11,
+                "mean_probability": 0.7048,
+                "overlap_words": 5,
+                "priority_score": 1.2992
+              },
+              {
+                "start": 71.74,
+                "end": 78.79,
+                "duration_sec": 7.05,
+                "low_confidence_words": 5,
+                "total_words": 19,
+                "mean_probability": 0.7212,
+                "overlap_words": 6,
+                "priority_score": 1.5435
+              },
+              {
+                "start": 157.34,
+                "end": 162.26,
+                "duration_sec": 4.92,
+                "low_confidence_words": 5,
+                "total_words": 17,
+                "mean_probability": 0.7249,
+                "overlap_words": 3,
+                "priority_score": 1.4502
+              },
+              {
+                "start": 182.09,
+                "end": 184.83,
+                "duration_sec": 2.74,
+                "low_confidence_words": 3,
+                "total_words": 10,
+                "mean_probability": 0.693,
+                "overlap_words": 4,
+                "priority_score": 0.9065
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.0,
+              "clipped_sample_pct": 0.0011,
+              "vad_speech_pct": 91.24,
+              "level_separation_db": 38.29
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 18.357,
+              "overlap_speech_ratio": 0.1095
+            },
+            "speaker_attribution": {
+              "total_words": 412,
+              "assigned_words": 352,
+              "ambiguous_overlap_words": 60,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.8544
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 12.7,
+            "1": 0.102
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 18.8,
+          "end": 22.24,
+          "duration_sec": 3.44,
+          "low_confidence_words": 3,
+          "total_words": 9,
+          "mean_probability": 0.6498,
+          "overlap_words": 2,
+          "priority_score": 0.9581
+        },
+        {
+          "start": 44.8,
+          "end": 47.88,
+          "duration_sec": 3.08,
+          "low_confidence_words": 4,
+          "total_words": 12,
+          "mean_probability": 0.6935,
+          "overlap_words": 0,
+          "priority_score": 1.0027
+        },
+        {
+          "start": 59.7,
+          "end": 63.02,
+          "duration_sec": 3.32,
+          "low_confidence_words": 3,
+          "total_words": 11,
+          "mean_probability": 0.7048,
+          "overlap_words": 5,
+          "priority_score": 1.2992
+        },
+        {
+          "start": 71.74,
+          "end": 78.79,
+          "duration_sec": 7.05,
+          "low_confidence_words": 5,
+          "total_words": 19,
+          "mean_probability": 0.7212,
+          "overlap_words": 6,
+          "priority_score": 1.5435
+        },
+        {
+          "start": 157.34,
+          "end": 162.26,
+          "duration_sec": 4.92,
+          "low_confidence_words": 5,
+          "total_words": 17,
+          "mean_probability": 0.7249,
+          "overlap_words": 3,
+          "priority_score": 1.4502
+        },
+        {
+          "start": 182.09,
+          "end": 184.83,
+          "duration_sec": 2.74,
+          "low_confidence_words": 3,
+          "total_words": 10,
+          "mean_probability": 0.693,
+          "overlap_words": 4,
+          "priority_score": 0.9065
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 5.819,
+      "id": "call_04",
+      "baseline_quality": {
+        "decision": "accepted",
+        "score": 0.9,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "metrics": {
+          "word_count": 395,
+          "words_per_speech_second": 2.356,
+          "lexical_entropy_ratio": 0.868,
+          "mean_word_probability": 0.8482,
+          "low_confidence_word_count": 38,
+          "low_confidence_word_ratio": 0.0964,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0026,
+            "top": [
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 62.55,
+              "end": 65.89,
+              "duration_sec": 3.34,
+              "low_confidence_words": 6,
+              "total_words": 11,
+              "mean_probability": 0.5541,
+              "overlap_words": 0,
+              "priority_score": 1.328
+            },
+            {
+              "start": 71.69,
+              "end": 77.42,
+              "duration_sec": 5.73,
+              "low_confidence_words": 4,
+              "total_words": 14,
+              "mean_probability": 0.7057,
+              "overlap_words": 0,
+              "priority_score": 0.9199
+            },
+            {
+              "start": 80.41,
+              "end": 85.02,
+              "duration_sec": 4.61,
+              "low_confidence_words": 4,
+              "total_words": 8,
+              "mean_probability": 0.596,
+              "overlap_words": 0,
+              "priority_score": 0.8374
+            },
+            {
+              "start": 114.49,
+              "end": 116.03,
+              "duration_sec": 1.54,
+              "low_confidence_words": 1,
+              "total_words": 6,
+              "mean_probability": 0.7263,
+              "overlap_words": 0,
+              "priority_score": 0.6286
+            },
+            {
+              "start": 159.91,
+              "end": 162.41,
+              "duration_sec": 2.5,
+              "low_confidence_words": 3,
+              "total_words": 7,
+              "mean_probability": 0.6067,
+              "overlap_words": 0,
+              "priority_score": 0.6126
+            },
+            {
+              "start": 173.7,
+              "end": 177.7,
+              "duration_sec": 4.0,
+              "low_confidence_words": 2,
+              "total_words": 10,
+              "mean_probability": 0.78,
+              "overlap_words": 0,
+              "priority_score": 0.5887
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 297.472,
+      "speech_duration_sec": 239.372,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 34.68,
+      "overlap_sec": 5.37,
+      "overlap_pct": 1.81,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 541,
+          "words_per_speech_second": 2.2601,
+          "lexical_entropy_ratio": 0.8962,
+          "mean_word_probability": 0.8223,
+          "low_confidence_word_count": 61,
+          "low_confidence_word_ratio": 0.1132,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0112,
+            "top": [
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 44.13,
+              "end": 51.49,
+              "duration_sec": 7.36,
+              "low_confidence_words": 4,
+              "total_words": 13,
+              "mean_probability": 0.6086,
+              "overlap_words": 0,
+              "priority_score": 1.59
+            },
+            {
+              "start": 60.85,
+              "end": 63.71,
+              "duration_sec": 2.86,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.6881,
+              "overlap_words": 0,
+              "priority_score": 0.811
+            },
+            {
+              "start": 132.94,
+              "end": 139.26,
+              "duration_sec": 6.32,
+              "low_confidence_words": 6,
+              "total_words": 19,
+              "mean_probability": 0.7383,
+              "overlap_words": 0,
+              "priority_score": 1.5745
+            },
+            {
+              "start": 149.9,
+              "end": 155.3,
+              "duration_sec": 5.4,
+              "low_confidence_words": 3,
+              "total_words": 12,
+              "mean_probability": 0.7284,
+              "overlap_words": 0,
+              "priority_score": 0.9033
+            },
+            {
+              "start": 249.96,
+              "end": 255.6,
+              "duration_sec": 5.64,
+              "low_confidence_words": 5,
+              "total_words": 18,
+              "mean_probability": 0.7001,
+              "overlap_words": 0,
+              "priority_score": 1.4498
+            },
+            {
+              "start": 263.98,
+              "end": 269.9,
+              "duration_sec": 5.92,
+              "low_confidence_words": 4,
+              "total_words": 17,
+              "mean_probability": 0.78,
+              "overlap_words": 2,
+              "priority_score": 1.1253
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.07,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 90.59,
+            "level_separation_db": 34.68
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 5.37,
+            "overlap_speech_ratio": 0.0224
+          },
+          "speaker_attribution": {
+            "total_words": 539,
+            "assigned_words": 524,
+            "ambiguous_overlap_words": 15,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.9722
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 541,
+            "words_per_speech_second": 2.2601,
+            "lexical_entropy_ratio": 0.8962,
+            "mean_word_probability": 0.8223,
+            "low_confidence_word_count": 61,
+            "low_confidence_word_ratio": 0.1132,
+            "repetition": {
+              "max_count": 2,
+              "duplicate_ratio": 0.0112,
+              "top": [
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                }
+              ]
+            },
+            "uncertainty_regions": [
+              {
+                "start": 44.13,
+                "end": 51.49,
+                "duration_sec": 7.36,
+                "low_confidence_words": 4,
+                "total_words": 13,
+                "mean_probability": 0.6086,
+                "overlap_words": 0,
+                "priority_score": 1.59
+              },
+              {
+                "start": 60.85,
+                "end": 63.71,
+                "duration_sec": 2.86,
+                "low_confidence_words": 2,
+                "total_words": 8,
+                "mean_probability": 0.6881,
+                "overlap_words": 0,
+                "priority_score": 0.811
+              },
+              {
+                "start": 132.94,
+                "end": 139.26,
+                "duration_sec": 6.32,
+                "low_confidence_words": 6,
+                "total_words": 19,
+                "mean_probability": 0.7383,
+                "overlap_words": 0,
+                "priority_score": 1.5745
+              },
+              {
+                "start": 149.9,
+                "end": 155.3,
+                "duration_sec": 5.4,
+                "low_confidence_words": 3,
+                "total_words": 12,
+                "mean_probability": 0.7284,
+                "overlap_words": 0,
+                "priority_score": 0.9033
+              },
+              {
+                "start": 249.96,
+                "end": 255.6,
+                "duration_sec": 5.64,
+                "low_confidence_words": 5,
+                "total_words": 18,
+                "mean_probability": 0.7001,
+                "overlap_words": 0,
+                "priority_score": 1.4498
+              },
+              {
+                "start": 263.98,
+                "end": 269.9,
+                "duration_sec": 5.92,
+                "low_confidence_words": 4,
+                "total_words": 17,
+                "mean_probability": 0.78,
+                "overlap_words": 2,
+                "priority_score": 1.1253
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.07,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 90.59,
+              "level_separation_db": 34.68
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 5.37,
+              "overlap_speech_ratio": 0.0224
+            },
+            "speaker_attribution": {
+              "total_words": 539,
+              "assigned_words": 524,
+              "ambiguous_overlap_words": 15,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.9722
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 1.2,
+            "1": 9.0
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 44.13,
+          "end": 51.49,
+          "duration_sec": 7.36,
+          "low_confidence_words": 4,
+          "total_words": 13,
+          "mean_probability": 0.6086,
+          "overlap_words": 0,
+          "priority_score": 1.59
+        },
+        {
+          "start": 60.85,
+          "end": 63.71,
+          "duration_sec": 2.86,
+          "low_confidence_words": 2,
+          "total_words": 8,
+          "mean_probability": 0.6881,
+          "overlap_words": 0,
+          "priority_score": 0.811
+        },
+        {
+          "start": 132.94,
+          "end": 139.26,
+          "duration_sec": 6.32,
+          "low_confidence_words": 6,
+          "total_words": 19,
+          "mean_probability": 0.7383,
+          "overlap_words": 0,
+          "priority_score": 1.5745
+        },
+        {
+          "start": 149.9,
+          "end": 155.3,
+          "duration_sec": 5.4,
+          "low_confidence_words": 3,
+          "total_words": 12,
+          "mean_probability": 0.7284,
+          "overlap_words": 0,
+          "priority_score": 0.9033
+        },
+        {
+          "start": 249.96,
+          "end": 255.6,
+          "duration_sec": 5.64,
+          "low_confidence_words": 5,
+          "total_words": 18,
+          "mean_probability": 0.7001,
+          "overlap_words": 0,
+          "priority_score": 1.4498
+        },
+        {
+          "start": 263.98,
+          "end": 269.9,
+          "duration_sec": 5.92,
+          "low_confidence_words": 4,
+          "total_words": 17,
+          "mean_probability": 0.78,
+          "overlap_words": 2,
+          "priority_score": 1.1253
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 7.008,
+      "id": "call_05",
+      "baseline_quality": {
+        "decision": "accepted",
+        "score": 0.9,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "metrics": {
+          "word_count": 548,
+          "words_per_speech_second": 2.2893,
+          "lexical_entropy_ratio": 0.8764,
+          "mean_word_probability": 0.8431,
+          "low_confidence_word_count": 48,
+          "low_confidence_word_ratio": 0.0876,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0257,
+            "top": [
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 7.55,
+              "end": 18.41,
+              "duration_sec": 10.86,
+              "low_confidence_words": 9,
+              "total_words": 35,
+              "mean_probability": 0.7205,
+              "overlap_words": 0,
+              "priority_score": 2.3253
+            },
+            {
+              "start": 35.31,
+              "end": 45.25,
+              "duration_sec": 9.94,
+              "low_confidence_words": 6,
+              "total_words": 21,
+              "mean_probability": 0.7188,
+              "overlap_words": 0,
+              "priority_score": 1.537
+            },
+            {
+              "start": 54.03,
+              "end": 57.63,
+              "duration_sec": 3.6,
+              "low_confidence_words": 3,
+              "total_words": 4,
+              "mean_probability": 0.4322,
+              "overlap_words": 0,
+              "priority_score": 0.8023
+            },
+            {
+              "start": 87.7,
+              "end": 94.29,
+              "duration_sec": 6.59,
+              "low_confidence_words": 4,
+              "total_words": 10,
+              "mean_probability": 0.6619,
+              "overlap_words": 0,
+              "priority_score": 0.8383
+            },
+            {
+              "start": 188.37,
+              "end": 190.63,
+              "duration_sec": 2.26,
+              "low_confidence_words": 1,
+              "total_words": 2,
+              "mean_probability": 0.4684,
+              "overlap_words": 0,
+              "priority_score": 0.574
+            },
+            {
+              "start": 286.19,
+              "end": 288.83,
+              "duration_sec": 2.64,
+              "low_confidence_words": 2,
+              "total_words": 7,
+              "mean_probability": 0.648,
+              "overlap_words": 0,
+              "priority_score": 0.9638
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 185.344,
+      "speech_duration_sec": 166.877,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 44.2,
+      "overlap_sec": 8.404,
+      "overlap_pct": 4.53,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 345,
+          "words_per_speech_second": 2.0674,
+          "lexical_entropy_ratio": 0.9187,
+          "mean_word_probability": 0.8488,
+          "low_confidence_word_count": 32,
+          "low_confidence_word_ratio": 0.0936,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0088,
+            "top": [
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.0,
+              "end": 2.58,
+              "duration_sec": 2.58,
+              "low_confidence_words": 1,
+              "total_words": 1,
+              "mean_probability": 0.0006,
+              "overlap_words": 0,
+              "priority_score": 0.6294
+            },
+            {
+              "start": 6.57,
+              "end": 9.79,
+              "duration_sec": 3.22,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.6058,
+              "overlap_words": 2,
+              "priority_score": 0.8967
+            },
+            {
+              "start": 56.91,
+              "end": 60.55,
+              "duration_sec": 3.64,
+              "low_confidence_words": 5,
+              "total_words": 10,
+              "mean_probability": 0.6027,
+              "overlap_words": 0,
+              "priority_score": 1.2326
+            },
+            {
+              "start": 121.93,
+              "end": 127.19,
+              "duration_sec": 5.26,
+              "low_confidence_words": 4,
+              "total_words": 11,
+              "mean_probability": 0.6923,
+              "overlap_words": 0,
+              "priority_score": 0.9693
+            },
+            {
+              "start": 176.31,
+              "end": 179.93,
+              "duration_sec": 3.62,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.6259,
+              "overlap_words": 0,
+              "priority_score": 0.5825
+            },
+            {
+              "start": 182.16,
+              "end": 185.0,
+              "duration_sec": 2.84,
+              "low_confidence_words": 4,
+              "total_words": 8,
+              "mean_probability": 0.5761,
+              "overlap_words": 0,
+              "priority_score": 0.8828
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.0,
+            "clipped_sample_pct": 0.0005,
+            "vad_speech_pct": 90.42,
+            "level_separation_db": 44.2
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 8.404,
+            "overlap_speech_ratio": 0.0504
+          },
+          "speaker_attribution": {
+            "total_words": 342,
+            "assigned_words": 319,
+            "ambiguous_overlap_words": 23,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.9327
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 345,
+            "words_per_speech_second": 2.0674,
+            "lexical_entropy_ratio": 0.9187,
+            "mean_word_probability": 0.8488,
+            "low_confidence_word_count": 32,
+            "low_confidence_word_ratio": 0.0936,
+            "repetition": {
+              "max_count": 2,
+              "duplicate_ratio": 0.0088,
+              "top": [
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                },
+                {
+                  "count": 2
+                }
+              ]
+            },
+            "uncertainty_regions": [
+              {
+                "start": 0.0,
+                "end": 2.58,
+                "duration_sec": 2.58,
+                "low_confidence_words": 1,
+                "total_words": 1,
+                "mean_probability": 0.0006,
+                "overlap_words": 0,
+                "priority_score": 0.6294
+              },
+              {
+                "start": 6.57,
+                "end": 9.79,
+                "duration_sec": 3.22,
+                "low_confidence_words": 2,
+                "total_words": 5,
+                "mean_probability": 0.6058,
+                "overlap_words": 2,
+                "priority_score": 0.8967
+              },
+              {
+                "start": 56.91,
+                "end": 60.55,
+                "duration_sec": 3.64,
+                "low_confidence_words": 5,
+                "total_words": 10,
+                "mean_probability": 0.6027,
+                "overlap_words": 0,
+                "priority_score": 1.2326
+              },
+              {
+                "start": 121.93,
+                "end": 127.19,
+                "duration_sec": 5.26,
+                "low_confidence_words": 4,
+                "total_words": 11,
+                "mean_probability": 0.6923,
+                "overlap_words": 0,
+                "priority_score": 0.9693
+              },
+              {
+                "start": 176.31,
+                "end": 179.93,
+                "duration_sec": 3.62,
+                "low_confidence_words": 2,
+                "total_words": 8,
+                "mean_probability": 0.6259,
+                "overlap_words": 0,
+                "priority_score": 0.5825
+              },
+              {
+                "start": 182.16,
+                "end": 185.0,
+                "duration_sec": 2.84,
+                "low_confidence_words": 4,
+                "total_words": 8,
+                "mean_probability": 0.5761,
+                "overlap_words": 0,
+                "priority_score": 0.8828
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.0,
+              "clipped_sample_pct": 0.0005,
+              "vad_speech_pct": 90.42,
+              "level_separation_db": 44.2
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 8.404,
+              "overlap_speech_ratio": 0.0504
+            },
+            "speaker_attribution": {
+              "total_words": 342,
+              "assigned_words": 319,
+              "ambiguous_overlap_words": 23,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.9327
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 1.2,
+            "1": 1.2
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 0.0,
+          "end": 2.58,
+          "duration_sec": 2.58,
+          "low_confidence_words": 1,
+          "total_words": 1,
+          "mean_probability": 0.0006,
+          "overlap_words": 0,
+          "priority_score": 0.6294
+        },
+        {
+          "start": 6.57,
+          "end": 9.79,
+          "duration_sec": 3.22,
+          "low_confidence_words": 2,
+          "total_words": 5,
+          "mean_probability": 0.6058,
+          "overlap_words": 2,
+          "priority_score": 0.8967
+        },
+        {
+          "start": 56.91,
+          "end": 60.55,
+          "duration_sec": 3.64,
+          "low_confidence_words": 5,
+          "total_words": 10,
+          "mean_probability": 0.6027,
+          "overlap_words": 0,
+          "priority_score": 1.2326
+        },
+        {
+          "start": 121.93,
+          "end": 127.19,
+          "duration_sec": 5.26,
+          "low_confidence_words": 4,
+          "total_words": 11,
+          "mean_probability": 0.6923,
+          "overlap_words": 0,
+          "priority_score": 0.9693
+        },
+        {
+          "start": 176.31,
+          "end": 179.93,
+          "duration_sec": 3.62,
+          "low_confidence_words": 2,
+          "total_words": 8,
+          "mean_probability": 0.6259,
+          "overlap_words": 0,
+          "priority_score": 0.5825
+        },
+        {
+          "start": 182.16,
+          "end": 185.0,
+          "duration_sec": 2.84,
+          "low_confidence_words": 4,
+          "total_words": 8,
+          "mean_probability": 0.5761,
+          "overlap_words": 0,
+          "priority_score": 0.8828
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 5.145,
+      "id": "call_06",
+      "baseline_quality": {
+        "decision": "retry_required",
+        "score": 0.32,
+        "critical": [
+          "REPETITION_HALLUCINATION",
+          "LOW_LEXICAL_ENTROPY"
+        ],
+        "warnings": [],
+        "metrics": {
+          "word_count": 282,
+          "words_per_speech_second": 1.6899,
+          "lexical_entropy_ratio": 0.4653,
+          "mean_word_probability": 0.8983,
+          "low_confidence_word_count": 13,
+          "low_confidence_word_ratio": 0.0463,
+          "repetition": {
+            "max_count": 144,
+            "duplicate_ratio": 0.5341,
+            "top": [
+              {
+                "count": 144
+              },
+              {
+                "count": 3
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 7.49,
+              "end": 8.99,
+              "duration_sec": 1.5,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.5143,
+              "overlap_words": 0,
+              "priority_score": 0.3777
+            },
+            {
+              "start": 35.27,
+              "end": 36.87,
+              "duration_sec": 1.6,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.5431,
+              "overlap_words": 0,
+              "priority_score": 0.2452
+            },
+            {
+              "start": 62.07,
+              "end": 63.63,
+              "duration_sec": 1.56,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.7943,
+              "overlap_words": 0,
+              "priority_score": 0.2672
+            },
+            {
+              "start": 69.23,
+              "end": 71.45,
+              "duration_sec": 2.22,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.8169,
+              "overlap_words": 0,
+              "priority_score": 0.328
+            },
+            {
+              "start": 121.17,
+              "end": 124.03,
+              "duration_sec": 2.86,
+              "low_confidence_words": 2,
+              "total_words": 4,
+              "mean_probability": 0.4995,
+              "overlap_words": 0,
+              "priority_score": 0.7961
+            },
+            {
+              "start": 140.95,
+              "end": 144.77,
+              "duration_sec": 3.82,
+              "low_confidence_words": 2,
+              "total_words": 3,
+              "mean_probability": 0.4211,
+              "overlap_words": 0,
+              "priority_score": 0.74
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 161.792,
+      "speech_duration_sec": 125.13,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 41.81,
+      "overlap_sec": 9.113,
+      "overlap_pct": 5.63,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "UNASSIGNED_SPEAKER_WORDS",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 299,
+          "words_per_speech_second": 2.3895,
+          "lexical_entropy_ratio": 0.9124,
+          "mean_word_probability": 0.8161,
+          "low_confidence_word_count": 33,
+          "low_confidence_word_ratio": 0.1104,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 48.48,
+              "end": 52.67,
+              "duration_sec": 4.19,
+              "low_confidence_words": 3,
+              "total_words": 10,
+              "mean_probability": 0.5825,
+              "overlap_words": 3,
+              "priority_score": 1.005
+            },
+            {
+              "start": 57.08,
+              "end": 61.24,
+              "duration_sec": 4.16,
+              "low_confidence_words": 2,
+              "total_words": 11,
+              "mean_probability": 0.7887,
+              "overlap_words": 4,
+              "priority_score": 0.5577
+            },
+            {
+              "start": 83.12,
+              "end": 90.54,
+              "duration_sec": 7.42,
+              "low_confidence_words": 5,
+              "total_words": 14,
+              "mean_probability": 0.6913,
+              "overlap_words": 4,
+              "priority_score": 0.9514
+            },
+            {
+              "start": 106.89,
+              "end": 114.09,
+              "duration_sec": 7.2,
+              "low_confidence_words": 4,
+              "total_words": 18,
+              "mean_probability": 0.8107,
+              "overlap_words": 1,
+              "priority_score": 1.3278
+            },
+            {
+              "start": 115.67,
+              "end": 118.11,
+              "duration_sec": 2.44,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.7238,
+              "overlap_words": 0,
+              "priority_score": 0.444
+            },
+            {
+              "start": 122.67,
+              "end": 124.13,
+              "duration_sec": 1.46,
+              "low_confidence_words": 1,
+              "total_words": 2,
+              "mean_probability": 0.4319,
+              "overlap_words": 0,
+              "priority_score": 0.4517
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.17,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 84.96,
+            "level_separation_db": 41.81
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 9.113,
+            "overlap_speech_ratio": 0.0728
+          },
+          "speaker_attribution": {
+            "total_words": 299,
+            "assigned_words": 270,
+            "ambiguous_overlap_words": 28,
+            "unassigned_words": 1,
+            "reliable_attribution_ratio": 0.903
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "UNASSIGNED_SPEAKER_WORDS",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 299,
+            "words_per_speech_second": 2.3895,
+            "lexical_entropy_ratio": 0.9124,
+            "mean_word_probability": 0.8161,
+            "low_confidence_word_count": 33,
+            "low_confidence_word_ratio": 0.1104,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 48.48,
+                "end": 52.67,
+                "duration_sec": 4.19,
+                "low_confidence_words": 3,
+                "total_words": 10,
+                "mean_probability": 0.5825,
+                "overlap_words": 3,
+                "priority_score": 1.005
+              },
+              {
+                "start": 57.08,
+                "end": 61.24,
+                "duration_sec": 4.16,
+                "low_confidence_words": 2,
+                "total_words": 11,
+                "mean_probability": 0.7887,
+                "overlap_words": 4,
+                "priority_score": 0.5577
+              },
+              {
+                "start": 83.12,
+                "end": 90.54,
+                "duration_sec": 7.42,
+                "low_confidence_words": 5,
+                "total_words": 14,
+                "mean_probability": 0.6913,
+                "overlap_words": 4,
+                "priority_score": 0.9514
+              },
+              {
+                "start": 106.89,
+                "end": 114.09,
+                "duration_sec": 7.2,
+                "low_confidence_words": 4,
+                "total_words": 18,
+                "mean_probability": 0.8107,
+                "overlap_words": 1,
+                "priority_score": 1.3278
+              },
+              {
+                "start": 115.67,
+                "end": 118.11,
+                "duration_sec": 2.44,
+                "low_confidence_words": 2,
+                "total_words": 5,
+                "mean_probability": 0.7238,
+                "overlap_words": 0,
+                "priority_score": 0.444
+              },
+              {
+                "start": 122.67,
+                "end": 124.13,
+                "duration_sec": 1.46,
+                "low_confidence_words": 1,
+                "total_words": 2,
+                "mean_probability": 0.4319,
+                "overlap_words": 0,
+                "priority_score": 0.4517
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.17,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 84.96,
+              "level_separation_db": 41.81
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 9.113,
+              "overlap_speech_ratio": 0.0728
+            },
+            "speaker_attribution": {
+              "total_words": 299,
+              "assigned_words": 270,
+              "ambiguous_overlap_words": 28,
+              "unassigned_words": 1,
+              "reliable_attribution_ratio": 0.903
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 6.7,
+            "1": 0.106
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 48.48,
+          "end": 52.67,
+          "duration_sec": 4.19,
+          "low_confidence_words": 3,
+          "total_words": 10,
+          "mean_probability": 0.5825,
+          "overlap_words": 3,
+          "priority_score": 1.005
+        },
+        {
+          "start": 57.08,
+          "end": 61.24,
+          "duration_sec": 4.16,
+          "low_confidence_words": 2,
+          "total_words": 11,
+          "mean_probability": 0.7887,
+          "overlap_words": 4,
+          "priority_score": 0.5577
+        },
+        {
+          "start": 83.12,
+          "end": 90.54,
+          "duration_sec": 7.42,
+          "low_confidence_words": 5,
+          "total_words": 14,
+          "mean_probability": 0.6913,
+          "overlap_words": 4,
+          "priority_score": 0.9514
+        },
+        {
+          "start": 106.89,
+          "end": 114.09,
+          "duration_sec": 7.2,
+          "low_confidence_words": 4,
+          "total_words": 18,
+          "mean_probability": 0.8107,
+          "overlap_words": 1,
+          "priority_score": 1.3278
+        },
+        {
+          "start": 115.67,
+          "end": 118.11,
+          "duration_sec": 2.44,
+          "low_confidence_words": 2,
+          "total_words": 5,
+          "mean_probability": 0.7238,
+          "overlap_words": 0,
+          "priority_score": 0.444
+        },
+        {
+          "start": 122.67,
+          "end": 124.13,
+          "duration_sec": 1.46,
+          "low_confidence_words": 1,
+          "total_words": 2,
+          "mean_probability": 0.4319,
+          "overlap_words": 0,
+          "priority_score": 0.4517
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 4.104,
+      "id": "call_07",
+      "baseline_quality": {
+        "decision": "accepted",
+        "score": 0.8819,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "metrics": {
+          "word_count": 299,
+          "words_per_speech_second": 2.3895,
+          "lexical_entropy_ratio": 0.8847,
+          "mean_word_probability": 0.8019,
+          "low_confidence_word_count": 42,
+          "low_confidence_word_ratio": 0.1409,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0135,
+            "top": [
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.0,
+              "end": 1.68,
+              "duration_sec": 1.68,
+              "low_confidence_words": 1,
+              "total_words": 2,
+              "mean_probability": 0.3732,
+              "overlap_words": 0,
+              "priority_score": 0.5943
+            },
+            {
+              "start": 65.79,
+              "end": 67.49,
+              "duration_sec": 1.7,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.6162,
+              "overlap_words": 0,
+              "priority_score": 0.5934
+            },
+            {
+              "start": 68.89,
+              "end": 74.09,
+              "duration_sec": 5.2,
+              "low_confidence_words": 3,
+              "total_words": 11,
+              "mean_probability": 0.7389,
+              "overlap_words": 0,
+              "priority_score": 0.6681
+            },
+            {
+              "start": 76.49,
+              "end": 80.11,
+              "duration_sec": 3.62,
+              "low_confidence_words": 3,
+              "total_words": 6,
+              "mean_probability": 0.6345,
+              "overlap_words": 0,
+              "priority_score": 0.8517
+            },
+            {
+              "start": 83.84,
+              "end": 86.96,
+              "duration_sec": 3.12,
+              "low_confidence_words": 2,
+              "total_words": 6,
+              "mean_probability": 0.6504,
+              "overlap_words": 0,
+              "priority_score": 0.6164
+            },
+            {
+              "start": 142.3,
+              "end": 149.32,
+              "duration_sec": 7.02,
+              "low_confidence_words": 6,
+              "total_words": 23,
+              "mean_probability": 0.7569,
+              "overlap_words": 0,
+              "priority_score": 1.2904
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 126.464,
+      "speech_duration_sec": 78.605,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 39.15,
+      "overlap_sec": 3.24,
+      "overlap_pct": 2.56,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 167,
+          "words_per_speech_second": 2.1245,
+          "lexical_entropy_ratio": 0.9308,
+          "mean_word_probability": 0.7904,
+          "low_confidence_word_count": 25,
+          "low_confidence_word_ratio": 0.1497,
+          "repetition": {
+            "max_count": 2,
+            "duplicate_ratio": 0.0061,
+            "top": [
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 39.86,
+              "end": 43.61,
+              "duration_sec": 3.75,
+              "low_confidence_words": 2,
+              "total_words": 7,
+              "mean_probability": 0.6764,
+              "overlap_words": 0,
+              "priority_score": 0.6521
+            },
+            {
+              "start": 59.59,
+              "end": 61.21,
+              "duration_sec": 1.62,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.5314,
+              "overlap_words": 1,
+              "priority_score": 0.4865
+            },
+            {
+              "start": 94.28,
+              "end": 96.62,
+              "duration_sec": 2.34,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.7631,
+              "overlap_words": 0,
+              "priority_score": 0.3664
+            },
+            {
+              "start": 107.51,
+              "end": 115.07,
+              "duration_sec": 7.56,
+              "low_confidence_words": 5,
+              "total_words": 15,
+              "mean_probability": 0.6934,
+              "overlap_words": 4,
+              "priority_score": 1.3126
+            },
+            {
+              "start": 117.3,
+              "end": 118.8,
+              "duration_sec": 1.5,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.6974,
+              "overlap_words": 0,
+              "priority_score": 0.5349
+            },
+            {
+              "start": 121.2,
+              "end": 126.464,
+              "duration_sec": 5.264,
+              "low_confidence_words": 4,
+              "total_words": 12,
+              "mean_probability": 0.7112,
+              "overlap_words": 0,
+              "priority_score": 1.4702
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.13,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 72.45,
+            "level_separation_db": 39.15
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 3.24,
+            "overlap_speech_ratio": 0.0412
+          },
+          "speaker_attribution": {
+            "total_words": 167,
+            "assigned_words": 155,
+            "ambiguous_overlap_words": 12,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.9281
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 167,
+            "words_per_speech_second": 2.1245,
+            "lexical_entropy_ratio": 0.9308,
+            "mean_word_probability": 0.7904,
+            "low_confidence_word_count": 25,
+            "low_confidence_word_ratio": 0.1497,
+            "repetition": {
+              "max_count": 2,
+              "duplicate_ratio": 0.0061,
+              "top": [
+                {
+                  "count": 2
+                }
+              ]
+            },
+            "uncertainty_regions": [
+              {
+                "start": 39.86,
+                "end": 43.61,
+                "duration_sec": 3.75,
+                "low_confidence_words": 2,
+                "total_words": 7,
+                "mean_probability": 0.6764,
+                "overlap_words": 0,
+                "priority_score": 0.6521
+              },
+              {
+                "start": 59.59,
+                "end": 61.21,
+                "duration_sec": 1.62,
+                "low_confidence_words": 1,
+                "total_words": 4,
+                "mean_probability": 0.5314,
+                "overlap_words": 1,
+                "priority_score": 0.4865
+              },
+              {
+                "start": 94.28,
+                "end": 96.62,
+                "duration_sec": 2.34,
+                "low_confidence_words": 2,
+                "total_words": 8,
+                "mean_probability": 0.7631,
+                "overlap_words": 0,
+                "priority_score": 0.3664
+              },
+              {
+                "start": 107.51,
+                "end": 115.07,
+                "duration_sec": 7.56,
+                "low_confidence_words": 5,
+                "total_words": 15,
+                "mean_probability": 0.6934,
+                "overlap_words": 4,
+                "priority_score": 1.3126
+              },
+              {
+                "start": 117.3,
+                "end": 118.8,
+                "duration_sec": 1.5,
+                "low_confidence_words": 1,
+                "total_words": 3,
+                "mean_probability": 0.6974,
+                "overlap_words": 0,
+                "priority_score": 0.5349
+              },
+              {
+                "start": 121.2,
+                "end": 126.464,
+                "duration_sec": 5.264,
+                "low_confidence_words": 4,
+                "total_words": 12,
+                "mean_probability": 0.7112,
+                "overlap_words": 0,
+                "priority_score": 1.4702
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.13,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 72.45,
+              "level_separation_db": 39.15
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 3.24,
+              "overlap_speech_ratio": 0.0412
+            },
+            "speaker_attribution": {
+              "total_words": 167,
+              "assigned_words": 155,
+              "ambiguous_overlap_words": 12,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.9281
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 4.097,
+            "1": 3.158
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 39.86,
+          "end": 43.61,
+          "duration_sec": 3.75,
+          "low_confidence_words": 2,
+          "total_words": 7,
+          "mean_probability": 0.6764,
+          "overlap_words": 0,
+          "priority_score": 0.6521
+        },
+        {
+          "start": 59.59,
+          "end": 61.21,
+          "duration_sec": 1.62,
+          "low_confidence_words": 1,
+          "total_words": 4,
+          "mean_probability": 0.5314,
+          "overlap_words": 1,
+          "priority_score": 0.4865
+        },
+        {
+          "start": 94.28,
+          "end": 96.62,
+          "duration_sec": 2.34,
+          "low_confidence_words": 2,
+          "total_words": 8,
+          "mean_probability": 0.7631,
+          "overlap_words": 0,
+          "priority_score": 0.3664
+        },
+        {
+          "start": 107.51,
+          "end": 115.07,
+          "duration_sec": 7.56,
+          "low_confidence_words": 5,
+          "total_words": 15,
+          "mean_probability": 0.6934,
+          "overlap_words": 4,
+          "priority_score": 1.3126
+        },
+        {
+          "start": 117.3,
+          "end": 118.8,
+          "duration_sec": 1.5,
+          "low_confidence_words": 1,
+          "total_words": 3,
+          "mean_probability": 0.6974,
+          "overlap_words": 0,
+          "priority_score": 0.5349
+        },
+        {
+          "start": 121.2,
+          "end": 126.464,
+          "duration_sec": 5.264,
+          "low_confidence_words": 4,
+          "total_words": 12,
+          "mean_probability": 0.7112,
+          "overlap_words": 0,
+          "priority_score": 1.4702
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 2.615,
+      "id": "call_08",
+      "baseline_quality": {
+        "decision": "retry_required",
+        "score": 0.56,
+        "critical": [
+          "REPETITION_HALLUCINATION"
+        ],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE"
+        ],
+        "metrics": {
+          "word_count": 219,
+          "words_per_speech_second": 2.7861,
+          "lexical_entropy_ratio": 0.7461,
+          "mean_word_probability": 0.8061,
+          "low_confidence_word_count": 35,
+          "low_confidence_word_ratio": 0.1598,
+          "repetition": {
+            "max_count": 52,
+            "duplicate_ratio": 0.2454,
+            "top": [
+              {
+                "count": 52
+              },
+              {
+                "count": 2
+              },
+              {
+                "count": 2
+              }
+            ]
+          },
+          "uncertainty_regions": [
+            {
+              "start": 39.98,
+              "end": 43.59,
+              "duration_sec": 3.61,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.6322,
+              "overlap_words": 0,
+              "priority_score": 0.7575
+            },
+            {
+              "start": 56.73,
+              "end": 60.83,
+              "duration_sec": 4.1,
+              "low_confidence_words": 2,
+              "total_words": 6,
+              "mean_probability": 0.5946,
+              "overlap_words": 0,
+              "priority_score": 1.158
+            },
+            {
+              "start": 67.48,
+              "end": 73.5,
+              "duration_sec": 6.02,
+              "low_confidence_words": 7,
+              "total_words": 11,
+              "mean_probability": 0.5303,
+              "overlap_words": 0,
+              "priority_score": 2.0186
+            },
+            {
+              "start": 100.93,
+              "end": 104.53,
+              "duration_sec": 3.6,
+              "low_confidence_words": 3,
+              "total_words": 10,
+              "mean_probability": 0.5752,
+              "overlap_words": 0,
+              "priority_score": 1.1447
+            },
+            {
+              "start": 107.43,
+              "end": 115.49,
+              "duration_sec": 8.06,
+              "low_confidence_words": 7,
+              "total_words": 17,
+              "mean_probability": 0.6639,
+              "overlap_words": 0,
+              "priority_score": 1.29
+            },
+            {
+              "start": 125.47,
+              "end": 126.464,
+              "duration_sec": 0.994,
+              "low_confidence_words": 2,
+              "total_words": 59,
+              "mean_probability": 0.9616,
+              "overlap_words": 0,
+              "priority_score": 0.6926
+            }
+          ]
+        }
+      }
+    },
+    {
+      "duration_sec": 88.576,
+      "speech_duration_sec": 67.924,
+      "sample_rate_hz": 8000,
+      "channels": 1,
+      "level_separation_db": 38.54,
+      "overlap_sec": 3.646,
+      "overlap_pct": 4.12,
+      "selected_pass": "primary",
+      "selected_model": "azerbaijani-whisper-turbo-ct2",
+      "selected_quality": {
+        "decision": "review_required",
+        "score": 0.78,
+        "critical": [],
+        "warnings": [
+          "LOW_WORD_CONFIDENCE",
+          "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+          "ROLE_IDENTITY_UNVERIFIED",
+          "ROLE_ATTRIBUTION_UNCERTAIN"
+        ],
+        "metrics": {
+          "word_count": 166,
+          "words_per_speech_second": 2.4439,
+          "lexical_entropy_ratio": 0.9557,
+          "mean_word_probability": 0.8177,
+          "low_confidence_word_count": 22,
+          "low_confidence_word_ratio": 0.1325,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 4.12,
+              "end": 6.1,
+              "duration_sec": 1.98,
+              "low_confidence_words": 2,
+              "total_words": 6,
+              "mean_probability": 0.7451,
+              "overlap_words": 0,
+              "priority_score": 0.4944
+            },
+            {
+              "start": 24.23,
+              "end": 25.93,
+              "duration_sec": 1.7,
+              "low_confidence_words": 2,
+              "total_words": 4,
+              "mean_probability": 0.624,
+              "overlap_words": 0,
+              "priority_score": 0.7312
+            },
+            {
+              "start": 32.31,
+              "end": 34.91,
+              "duration_sec": 2.6,
+              "low_confidence_words": 2,
+              "total_words": 10,
+              "mean_probability": 0.7693,
+              "overlap_words": 0,
+              "priority_score": 0.4802
+            },
+            {
+              "start": 71.16,
+              "end": 74.16,
+              "duration_sec": 3.0,
+              "low_confidence_words": 2,
+              "total_words": 5,
+              "mean_probability": 0.709,
+              "overlap_words": 0,
+              "priority_score": 0.4809
+            },
+            {
+              "start": 79.92,
+              "end": 81.28,
+              "duration_sec": 1.36,
+              "low_confidence_words": 1,
+              "total_words": 5,
+              "mean_probability": 0.6931,
+              "overlap_words": 0,
+              "priority_score": 0.5355
+            },
+            {
+              "start": 85.0,
+              "end": 88.576,
+              "duration_sec": 3.576,
+              "low_confidence_words": 3,
+              "total_words": 11,
+              "mean_probability": 0.6395,
+              "overlap_words": 4,
+              "priority_score": 0.8945
+            }
+          ],
+          "audio_health": {
+            "peak_dbfs": -0.02,
+            "clipped_sample_pct": 0.0,
+            "vad_speech_pct": 83.22,
+            "level_separation_db": 38.54
+          },
+          "speaker_health": {
+            "strategy": "model",
+            "speaker_count": 2,
+            "overlap_duration_sec": 3.646,
+            "overlap_speech_ratio": 0.0537
+          },
+          "speaker_attribution": {
+            "total_words": 166,
+            "assigned_words": 152,
+            "ambiguous_overlap_words": 14,
+            "unassigned_words": 0,
+            "reliable_attribution_ratio": 0.9157
+          }
+        },
+        "role_confidence": 0.0
+      },
+      "attempts": [
+        {
+          "name": "primary",
+          "decision": "review_required",
+          "score": 0.78,
+          "critical": [],
+          "warnings": [
+            "LOW_WORD_CONFIDENCE",
+            "AMBIGUOUS_OVERLAP_ATTRIBUTION",
+            "ROLE_IDENTITY_UNVERIFIED",
+            "ROLE_ATTRIBUTION_UNCERTAIN"
+          ],
+          "metrics": {
+            "word_count": 166,
+            "words_per_speech_second": 2.4439,
+            "lexical_entropy_ratio": 0.9557,
+            "mean_word_probability": 0.8177,
+            "low_confidence_word_count": 22,
+            "low_confidence_word_ratio": 0.1325,
+            "repetition": {
+              "max_count": 1,
+              "duplicate_ratio": 0.0,
+              "top": []
+            },
+            "uncertainty_regions": [
+              {
+                "start": 4.12,
+                "end": 6.1,
+                "duration_sec": 1.98,
+                "low_confidence_words": 2,
+                "total_words": 6,
+                "mean_probability": 0.7451,
+                "overlap_words": 0,
+                "priority_score": 0.4944
+              },
+              {
+                "start": 24.23,
+                "end": 25.93,
+                "duration_sec": 1.7,
+                "low_confidence_words": 2,
+                "total_words": 4,
+                "mean_probability": 0.624,
+                "overlap_words": 0,
+                "priority_score": 0.7312
+              },
+              {
+                "start": 32.31,
+                "end": 34.91,
+                "duration_sec": 2.6,
+                "low_confidence_words": 2,
+                "total_words": 10,
+                "mean_probability": 0.7693,
+                "overlap_words": 0,
+                "priority_score": 0.4802
+              },
+              {
+                "start": 71.16,
+                "end": 74.16,
+                "duration_sec": 3.0,
+                "low_confidence_words": 2,
+                "total_words": 5,
+                "mean_probability": 0.709,
+                "overlap_words": 0,
+                "priority_score": 0.4809
+              },
+              {
+                "start": 79.92,
+                "end": 81.28,
+                "duration_sec": 1.36,
+                "low_confidence_words": 1,
+                "total_words": 5,
+                "mean_probability": 0.6931,
+                "overlap_words": 0,
+                "priority_score": 0.5355
+              },
+              {
+                "start": 85.0,
+                "end": 88.576,
+                "duration_sec": 3.576,
+                "low_confidence_words": 3,
+                "total_words": 11,
+                "mean_probability": 0.6395,
+                "overlap_words": 4,
+                "priority_score": 0.8945
+              }
+            ],
+            "audio_health": {
+              "peak_dbfs": -0.02,
+              "clipped_sample_pct": 0.0,
+              "vad_speech_pct": 83.22,
+              "level_separation_db": 38.54
+            },
+            "speaker_health": {
+              "strategy": "model",
+              "speaker_count": 2,
+              "overlap_duration_sec": 3.646,
+              "overlap_speech_ratio": 0.0537
+            },
+            "speaker_attribution": {
+              "total_words": 166,
+              "assigned_words": 152,
+              "ambiguous_overlap_words": 14,
+              "unassigned_words": 0,
+              "reliable_attribution_ratio": 0.9157
+            }
+          },
+          "role_confidence": 0.0,
+          "role_scores": {
+            "0": 9.351,
+            "1": 1.047
+          }
+        }
+      ],
+      "uncertainty_regions": [
+        {
+          "start": 4.12,
+          "end": 6.1,
+          "duration_sec": 1.98,
+          "low_confidence_words": 2,
+          "total_words": 6,
+          "mean_probability": 0.7451,
+          "overlap_words": 0,
+          "priority_score": 0.4944
+        },
+        {
+          "start": 24.23,
+          "end": 25.93,
+          "duration_sec": 1.7,
+          "low_confidence_words": 2,
+          "total_words": 4,
+          "mean_probability": 0.624,
+          "overlap_words": 0,
+          "priority_score": 0.7312
+        },
+        {
+          "start": 32.31,
+          "end": 34.91,
+          "duration_sec": 2.6,
+          "low_confidence_words": 2,
+          "total_words": 10,
+          "mean_probability": 0.7693,
+          "overlap_words": 0,
+          "priority_score": 0.4802
+        },
+        {
+          "start": 71.16,
+          "end": 74.16,
+          "duration_sec": 3.0,
+          "low_confidence_words": 2,
+          "total_words": 5,
+          "mean_probability": 0.709,
+          "overlap_words": 0,
+          "priority_score": 0.4809
+        },
+        {
+          "start": 79.92,
+          "end": 81.28,
+          "duration_sec": 1.36,
+          "low_confidence_words": 1,
+          "total_words": 5,
+          "mean_probability": 0.6931,
+          "overlap_words": 0,
+          "priority_score": 0.5355
+        },
+        {
+          "start": 85.0,
+          "end": 88.576,
+          "duration_sec": 3.576,
+          "low_confidence_words": 3,
+          "total_words": 11,
+          "mean_probability": 0.6395,
+          "overlap_words": 4,
+          "priority_score": 0.8945
+        }
+      ],
+      "benchmark_source": "live_pipeline_v0.5_strict",
+      "live_elapsed_sec": 2.407,
+      "id": "call_09",
+      "baseline_quality": {
+        "decision": "accepted",
+        "score": 0.937,
+        "critical": [],
+        "warnings": [],
+        "metrics": {
+          "word_count": 155,
+          "words_per_speech_second": 2.1026,
+          "lexical_entropy_ratio": 0.9028,
+          "mean_word_probability": 0.857,
+          "low_confidence_word_count": 12,
+          "low_confidence_word_ratio": 0.0774,
+          "repetition": {
+            "max_count": 1,
+            "duplicate_ratio": 0.0,
+            "top": []
+          },
+          "uncertainty_regions": [
+            {
+              "start": 0.36,
+              "end": 3.66,
+              "duration_sec": 3.3,
+              "low_confidence_words": 3,
+              "total_words": 6,
+              "mean_probability": 0.5168,
+              "overlap_words": 0,
+              "priority_score": 1.1434
+            },
+            {
+              "start": 6.86,
+              "end": 10.78,
+              "duration_sec": 3.92,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.7857,
+              "overlap_words": 0,
+              "priority_score": 0.5371
+            },
+            {
+              "start": 19.4,
+              "end": 20.82,
+              "duration_sec": 1.42,
+              "low_confidence_words": 1,
+              "total_words": 3,
+              "mean_probability": 0.5308,
+              "overlap_words": 0,
+              "priority_score": 0.5765
+            },
+            {
+              "start": 25.65,
+              "end": 27.43,
+              "duration_sec": 1.78,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.7574,
+              "overlap_words": 0,
+              "priority_score": 0.1661
+            },
+            {
+              "start": 56.17,
+              "end": 58.37,
+              "duration_sec": 2.2,
+              "low_confidence_words": 2,
+              "total_words": 8,
+              "mean_probability": 0.7384,
+              "overlap_words": 0,
+              "priority_score": 0.3605
+            },
+            {
+              "start": 60.39,
+              "end": 61.87,
+              "duration_sec": 1.48,
+              "low_confidence_words": 1,
+              "total_words": 4,
+              "mean_probability": 0.6208,
+              "overlap_words": 0,
+              "priority_score": 0.604
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

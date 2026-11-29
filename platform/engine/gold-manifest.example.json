@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "pairs": [
+    {
+      "prediction": "predictions/call-content-hash.json",
+      "gold": "gold/call-content-hash.json"
+    }
+  ]
+}
