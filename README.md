@@ -4,7 +4,7 @@ Azərbaycan dilində danışan səsli süni intellekt: nitqi mətnə çevirən (
 
 *Avaz is an open Azerbaijani speech stack: speech recognition, natural text-to-speech and a live voice agent for phone calls.*
 
-**[Sayt](https://arifbabayev05.github.io/avaz/)** · **[Demo (Hugging Face)](https://huggingface.co/spaces/ArifBabayev/avaz)** · **[Modellər (Hugging Face)](https://huggingface.co/ArifBabayev)** · **[Kaggle](https://www.kaggle.com/models/arifbabayev0520025/avaz-tts)**
+**[Sayt](https://arifbabayev05.github.io/avaz/)** · **[Səs nümunələri](https://arifbabayev05.github.io/avaz/#voices)** · **[Modellər (Hugging Face)](https://huggingface.co/ArifBabayev)** · **[Kaggle](https://www.kaggle.com/models/arifbabayev0520025/avaz-tts)**
 
 ## Nə var
 
@@ -15,6 +15,7 @@ Azərbaycan dilində danışan səsli süni intellekt: nitqi mətnə çevirən (
 | Studio | `platform/tools/demo`, `platform/worker` | Zəng yazısının transkripsiyası, danışanların ayrılması, səsləndirmə |
 | Təlim | `platform/training` | TTS (SFT, DPO), STT (Whisper fine-tune), məlumat hazırlığı |
 | PC pipeline | `pc/` | Bir RTX 4070 SUPER üzərində GPU növbəsi, qiymətləndirmə və kor A/B səhifələri |
+| HF demo | `hf-space/` | Gradio + ZeroGPU demosu, öz Hugging Face hesabınızda işə salmaq üçün |
 | Landinq | `landing/` | https://arifbabayev05.github.io/avaz/ |
 | Tədqiqat | `research-notebooks/` | Sual intonasiyası və kodek eksperimentləri |
 

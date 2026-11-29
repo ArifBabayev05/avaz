@@ -31,8 +31,8 @@ function studioSection(value=''){let section='tts';try{section=new URL(value,loc
 function studioSectionTitle(section){return({tts:'Mətn → Səs',sts:'Səsdən səsə',stt:'Səs → Mətn',call:'Zəng təhlili',agent:'Canlı səsli agent'})[section]||'Avaz Studio'}
 function openStudio(section='tts',title=studioSectionTitle(section),entryUrl='https://azcall-studio.babayevv-arif05.workers.dev/'){if(modal.open)modal.close();studioTitle.textContent=title;studioModal.classList.remove('loaded');const entry=new URL(entryUrl);const url=new URL('/',entry);url.search=entry.search;url.searchParams.set('embed','1');url.hash=section;studioFrame.src=url.toString();if(!studioModal.open)studioModal.showModal();document.body.classList.add('studio-open');track('studio_embed_open',{section})}
 function requestStudio(section='tts',title=studioSectionTitle(section)){pendingStudio={section,title};const useCase=$('[name="use_case"]',modal),labels={tts:'Mətn → Səs',sts:'Səsdən səsə',stt:'Səs → Mətn',call:'Zəng analizi',agent:'Canlı agent'};if(useCase)useCase.value=labels[section]||'Digər';$('.form-state',modal).textContent='';modal.showModal()}
-// public release: Studio (Cloudflare Worker) is not part of it, so every try-it button opens the open demo
-const DEMO='https://huggingface.co/spaces/ArifBabayev/avaz',openDemo=()=>open(DEMO,'_blank','noopener');
+// public release: Studio (Cloudflare Worker) is not part of it, so every try-it button leads to the voice samples
+const openDemo=()=>document.querySelector('#voices')?.scrollIntoView({behavior:'smooth'});
 $$('.js-register').forEach(b=>b.onclick=()=>{track('cta_click',{where:b.textContent.trim()});openDemo()});$('.modal-close').onclick=()=>modal.close();
 $$('.js-studio-preview').forEach(b=>b.onclick=openDemo);
 function closeStudio(){studioModal.close();studioFrame.src='about:blank';document.body.classList.remove('studio-open')}

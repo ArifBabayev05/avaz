@@ -1,0 +1,62 @@
+# Baku spoken forms of loanwords (Russian akanye: an unstressed "o" before the stress is said like "a").
+# The TTS front-end rewrites the WRITTEN STEM (column 1) to the SPOKEN STEM (column 2) at the start of a word, so every
+# suffix follows: komandamız -> kamandamız, operatorun -> aperatorun. Only the synthesiser sees this; transcripts,
+# STT scoring and training data keep the normal spelling. Owner's remark 2026-10-14: "komandamız is said kamandamız".
+# DRAFT - the owner confirms/edits each line (delete a line to turn it off). Lines starting with # are ignored.
+# written	spoken	note
+komand	kamand	komanda
+kompaniya	kampaniya	şirkət mənasında
+kompüter	kampüter
+kompyuter	kampyuter
+kompensasiya	kampensasiya
+komissiya	kamissiya
+kommunal	kamunal
+komfort	kamfort
+komplekt	kamplekt
+konkret	kankret
+konsultasiya	kansultasiya
+konsultant	kansultant
+kontakt	kantakt	brend adı da (Kontakt Home)
+kontrakt	kantrakt
+kontrol	kantrol
+operator	aperator
+operasiya	aperasiya
+problem	prablem
+prospekt	praspekt
+provayder	pravayder
+protokol	pratakol
+poliklinika	paliklinika
+proqram	praqram
+proyekt	prayekt
+prosedur	prasedur
+kolleqa	kaleqa	owner 2026-10-14 (A chosen; comment: 'düzgün amma sürətli')
+konsert	kansert	owner 2026-10-14
+korporativ	karparativ	owner 2026-10-14
+kosmetika	kasmetika	owner 2026-10-14
+kommunikasiya	kamunikasiya	owner 2026-10-14
+kontor	kantor	owner 2026-10-14
+konvert	kanvert	owner 2026-10-14
+kondisioner	kandisioner	owner 2026-10-14 (B chosen; comment: both said 'konsişoner', B separated o/a better)
+konfet	kanfet	owner 2026-10-14
+koridor	karidor	owner 2026-10-14
+kostyum	kastyum	owner 2026-10-14
+kompleks	kampleks	owner 2026-10-14
+kolbasa	kalbasa	owner 2026-10-14
+kotlet	katlet	owner 2026-10-14
+koronavirus	karanavirus	owner 2026-10-14
+modem	madem	owner 2026-10-14
+proses	prases	owner 2026-10-14
+professional	prafessional	owner 2026-10-14
+protez	pratez	owner 2026-10-14
+operativ	aperativ	owner 2026-10-14
+dokument	dakument	owner 2026-10-14
+dostavka	dastavka	owner 2026-10-14
+depozit	depazit	owner 2026-10-14
+lotereya	latereya	owner 2026-10-14
+pomidor	pamidor	owner 2026-10-14
+rozetka	razetka	owner 2026-10-14
+montaj	mantaj	owner 2026-10-14
+posılka	pasılka	owner 2026-10-14
+kontent	kantent	owner 2026-10-14
+pozisiya	pazisiya	owner 2026-10-14
+komendant	kamendant	owner 2026-10-14
