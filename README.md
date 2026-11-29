@@ -4,6 +4,8 @@ Azərbaycan dilində danışan səsli süni intellekt: nitqi mətnə çevirən (
 
 *Avaz is an open Azerbaijani speech stack: speech recognition, natural text-to-speech and a live voice agent for phone calls.*
 
+**[Sayt](https://arifbabayev05.github.io/avaz/)** · **[Demo (Hugging Face)](https://huggingface.co/spaces/ArifBabayev/avaz)** · **[Modellər (Hugging Face)](https://huggingface.co/ArifBabayev)** · **[Kaggle](https://www.kaggle.com/models/arifbabayev0520025/avaz-tts)**
+
 ## Nə var
 
 | Hissə | Qovluq | Qısa |
@@ -13,16 +15,18 @@ Azərbaycan dilində danışan səsli süni intellekt: nitqi mətnə çevirən (
 | Studio | `platform/tools/demo`, `platform/worker` | Zəng yazısının transkripsiyası, danışanların ayrılması, səsləndirmə |
 | Təlim | `platform/training` | TTS (SFT, DPO), STT (Whisper fine-tune), məlumat hazırlığı |
 | PC pipeline | `pc/` | Bir RTX 4070 SUPER üzərində GPU növbəsi, qiymətləndirmə və kor A/B səhifələri |
-| Landinq | `landing/` | https://avaz-ai.vercel.app |
+| Landinq | `landing/` | https://arifbabayev05.github.io/avaz/ |
 | Tədqiqat | `research-notebooks/` | Sual intonasiyası və kodek eksperimentləri |
 
 ## Modellər
 
 Model çəkiləri Hugging Face-dədir (lisenziya: **CC BY-NC 4.0**, yalnız qeyri-kommersiya):
 
-- **Avaz TTS** (`avaz-5`): Chatterbox Multilingual üzərində Azərbaycan dilinə öyrədilmiş səs modeli və müəllifin öz səs nümunəsi.
-- **Avaz STT** (`asr-soup-v124`): Azərbaycan dilinə öyrədilmiş Whisper, CTranslate2 formatında. FLEURS az test: WER 14.1% (baza model 20.5%).
-- **Avaz söhbət beyni** (Gemma 4 E4B + QLoRA): canlı agentin oflayn ehtiyat modeli.
+- **[Avaz TTS](https://huggingface.co/ArifBabayev/avaz-tts)** (`avaz-5`): Chatterbox Multilingual üzərində Azərbaycan dilinə öyrədilmiş səs modeli və müəllifin öz səs nümunəsi.
+- **[Avaz STT](https://huggingface.co/ArifBabayev/avaz-stt)** (`asr-soup-v124`): Azərbaycan dilinə öyrədilmiş Whisper, CTranslate2 formatında. FLEURS az test: WER 14.1% (baza model 20.5%).
+- **[Avaz söhbət beyni](https://huggingface.co/ArifBabayev/avaz-brain-gemma4-e4b)** (Gemma 4 E4B + QLoRA): canlı agentin oflayn ehtiyat modeli.
+
+Eyni modellər Kaggle-da da var: [avaz-tts](https://www.kaggle.com/models/arifbabayev0520025/avaz-tts), [avaz-stt](https://www.kaggle.com/models/arifbabayev0520025/avaz-stt), [avaz-brain-gemma4-e4b](https://www.kaggle.com/models/arifbabayev0520025/avaz-brain-gemma4-e4b).
 
 Əsas ölçmələr və qərarlar `platform/training/tts/` sənədlərindədir.
 
