@@ -33,3 +33,5 @@
 @media (max-width:900px){.live-grid{display:block}.live-copy{margin-bottom:36px}.live-chat{height:400px}}
 @media (max-width:560px){.phone{border-radius:18px}.live-chat{height:380px;padding:16px}.bubble{max-width:90%}.phone-bar{padding:14px 16px}}
 @media (prefers-reduced-motion:reduce){.live-call.playing:before{animation:none}.bubble{transition:none}}
+
+.open-links{display:flex;flex-direction:column;gap:12px;align-self:center}.open-links .button{text-decoration:none;text-align:center}
